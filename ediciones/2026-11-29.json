@@ -1,0 +1,365 @@
+{
+  "fecha": "2026-11-29",
+  "numero": 17,
+  "minutos": 6,
+  "titular": "Edición especial 29N: hoy se vota. Cómo, hasta cuándo y cuándo sabremos los resultados.",
+  "entradilla": "Hoy no hay más noticia que esta. Te contamos qué se elige, qué llevar al colegio, a qué hora llegan los datos y qué pasa después. Sin encuestas, sin opinión. Y para la tarde: la final de la Davis y la última carrera de Márquez.",
+  "dato": {
+    "seccion": "espana",
+    "cifra": "38,6 millones",
+    "frase": "de personas están llamadas hoy a votar: 35,9 millones que viven en España y 2,7 millones en el extranjero.",
+    "detalle": "Votarán en 61.033 mesas repartidas en 22.493 colegios. Fuente: Oficina del Censo Electoral, vía El Folio."
+  },
+  "noticias": [
+    {
+      "seccion": "espana",
+      "titulo": "Los colegios ya están abiertos: se vota hasta las 20:00",
+      "partidos": [],
+      "resumen": "Las elecciones generales empezaron a las 9:00 con normalidad. Según el Ministerio del Interior, a primera hora estaban constituidas 60.952 de las 61.033 mesas (el 99,86%) y ninguna se había suspendido. Los colegios cierran a las 20:00, hora local.",
+      "porque": "si todavía no has votado, tienes hasta las 20:00. En Canarias, hasta las 20:00 hora canaria.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Cada mesa la forman un presidente y dos vocales, elegidos por sorteo entre los vecinos. En total hacen falta más de 183.000 personas, que reciben una dieta de 75 euros por el día.",
+          "Si falta algún titular, lo sustituye uno de los suplentes, que también fueron elegidos por sorteo.",
+          "Si no sabes dónde te toca votar, puedes consultarlo en la web del INE (Oficina del Censo Electoral). No hace falta llevar la tarjeta censal que llegó por correo.",
+          "Las papeletas del Congreso son blancas y las del Senado, de color sepia. Se meten en urnas distintas."
+        ],
+        "claves": [
+          "9:00 a 20:00",
+          "99,86% de mesas al arrancar",
+          "Tarjeta censal: no hace falta"
+        ],
+        "ahora": "Interior dará los datos de participación de las 14:00 y las 18:00."
+      },
+      "fuentes": [
+        {
+          "nombre": "ESdiario: la jornada en directo",
+          "url": "https://www.esdiario.com/nacional/261129/204250/elecciones-generales-29n-directo-ultima-hora-noticias.html"
+        },
+        {
+          "nombre": "El Folio: el 29N en directo",
+          "url": "https://elfolio.es/elecciones-generales-29n-en-directo/"
+        },
+        {
+          "nombre": "La Moncloa: guía básica del 29N",
+          "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/paginas/guia-dudas-elecciones-generales-29n.aspx"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-11-29-jornada.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "Qué se elige hoy: 350 diputados y más de 200 senadores",
+      "partidos": [],
+      "resumen": "Se renuevan las dos cámaras de las Cortes. Para el Congreso se eligen 350 diputados por provincias. Para gobernar en solitario hacen falta 176. En el Senado, más de 200 senadores se eligen directamente hoy; el resto los nombran después los parlamentos autonómicos.",
+      "porque": "del reparto de escaños del Congreso depende quién puede ser investido presidente del Gobierno.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Congreso. Cada provincia es una circunscripción y reparte sus escaños con el sistema D'Hondt. Solo entran en el reparto las listas con al menos el 3% de los votos válidos de esa provincia. Madrid elige 38 diputados, Barcelona 32, Valencia 16, y Sevilla y Alicante 12 cada una.",
+          "Cambio respecto a 2023. Según El Folio, Andalucía elige este año 60 diputados, uno menos que en las anteriores generales, por los cambios de población.",
+          "Senado. Las listas son abiertas: en cada provincia peninsular se eligen cuatro senadores y puedes marcar hasta tres nombres, de un mismo partido o de varios.",
+          "Las listas de cada candidatura son cerradas y bloqueadas en el Congreso: se vota a un partido, no a una persona."
+        ],
+        "claves": [
+          "350 diputados",
+          "Mayoría absoluta: 176",
+          "Senado: listas abiertas"
+        ],
+        "ahora": "Los escaños se conocerán esta noche con el escrutinio provisional."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N en directo",
+          "url": "https://elfolio.es/elecciones-generales-29n-en-directo/"
+        },
+        {
+          "nombre": "La Moncloa: guía básica del 29N",
+          "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/paginas/guia-dudas-elecciones-generales-29n.aspx"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-11-29-hemiciclo.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "Qué llevar para votar: el DNI caducado vale, y por primera vez el móvil",
+      "partidos": [],
+      "resumen": "Para votar hay que identificarse con el DNI, el pasaporte o el carné de conducir, en original y con fotografía. Valen aunque estén caducados. Por primera vez en unas generales también se acepta MiDNI, el DNI en el móvil.",
+      "porque": "es la duda más común en la cola del colegio, y una fotocopia o un pantallazo no sirven.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "MiDNI. La mesa comprueba un código QR temporal que genera la aplicación oficial. Por eso no vale una captura de pantalla.",
+          "Voto por correo. Si lo pediste, ya no puedes votar en la mesa, aunque no lo hayas enviado. Es una norma de la ley electoral.",
+          "Las papeletas. Puedes llevarlas de casa (las que llegaron por correo) o cogerlas en el colegio. Hay cabinas para elegir en privado.",
+          "Si alguien te ha dicho otra cosa en redes, consulta el bulo del día al final de esta edición."
+        ],
+        "claves": [
+          "DNI, pasaporte o carné",
+          "Caducado: vale",
+          "MiDNI sí, pantallazo no"
+        ],
+        "ahora": "Si tienes dudas en el colegio, pregunta al presidente de la mesa."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Independiente: documentos para votar",
+          "url": "https://www.elindependiente.com/espana/2026/11/24/guia-votar-29n-documentacion-horario-colegios-electorales/"
+        },
+        {
+          "nombre": "Estrella Digital: horario, DNI caducado y MiDNI",
+          "url": "https://www.estrelladigital.es/espana/como-votar-29n-horario-documentos-dni-caducado-midni-senado-voto-correo/20261127064500453952.html"
+        },
+        {
+          "nombre": "El Folio: el 29N en directo",
+          "url": "https://elfolio.es/elecciones-generales-29n-en-directo/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-11-29-dni.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "1,6 millones de jóvenes votan hoy por primera vez en unas generales",
+      "partidos": [],
+      "resumen": "Según el Ministerio del Interior, 1.615.127 personas que viven en España estrenan su voto en unas generales: son las que han cumplido 18 años desde las de julio de 2023. En total hay 38,6 millones de electores, 2,7 millones de ellos en el extranjero.",
+      "porque": "es la primera vez que esta generación elige Gobierno, y la abstención joven suele ser la más alta.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Del censo total, 35,95 millones de electores viven en España y 2,66 millones fuera. Los que viven en el extranjero votan por correo o en su consulado, en plazos que ya terminaron.",
+          "Para votar hay que tener nacionalidad española y estar inscrito en el censo. Estar empadronado no es suficiente."
+        ],
+        "claves": [
+          "1.615.127 nuevos votantes",
+          "38,6 millones en total",
+          "2,7 millones desde el extranjero"
+        ],
+        "ahora": "Si es tu primera vez: lleva el DNI y busca tu mesa en la web del INE."
+      },
+      "fuentes": [
+        {
+          "nombre": "La Moncloa: guía básica del 29N",
+          "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/paginas/guia-dudas-elecciones-generales-29n.aspx"
+        },
+        {
+          "nombre": "El Folio: el 29N en directo",
+          "url": "https://elfolio.es/elecciones-generales-29n-en-directo/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-11-29-censo.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "La noche, hora a hora: cuándo llegan la participación y los resultados",
+      "partidos": [],
+      "resumen": "El Gobierno dará dos avances de participación: con datos de las 14:00, a las 14:30, y con datos de las 18:00, a las 18:30. Los colegios cierran a las 20:00 y empieza el recuento. Los resultados provisionales empiezan a publicarse en torno a las 21:00, cuando cierran los colegios de Canarias.",
+      "porque": "saber cuándo llega cada dato ayuda a no fiarse de lo que circule antes por redes.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "14:30. Primer avance de participación.",
+          "18:30. Segundo avance de participación.",
+          "20:00. Cierran los colegios en la península, Baleares, Ceuta y Melilla, y empieza el recuento en cada mesa, en público.",
+          "21:00 (hora peninsular). Cierran en Canarias y empiezan a publicarse los resultados provisionales en la web y la app oficiales.",
+          "Hacia las 22:30. Está prevista la comparecencia del Gobierno, con la portavoz Elma Saiz y el ministro del Interior, Fernando Grande-Marlaska, para dar cuenta del escrutinio."
+        ],
+        "claves": [
+          "14:30 y 18:30: participación",
+          "20:00: cierre",
+          "21:00: primeros resultados"
+        ],
+        "ahora": "Mañana te lo contamos todo en una nueva edición."
+      },
+      "fuentes": [
+        {
+          "nombre": "Demócrata: avances de participación a las 14:00 y 18:00",
+          "url": "https://www.democrata.es/elecciones-generales-espana/el-gobierno-difundira-dos-avances-de-participacion-con-datos-de-las-14-00-y-las-18-00-horas/"
+        },
+        {
+          "nombre": "El Diario de Madrid: web y app de resultados",
+          "url": "https://www.eldiariodemadrid.es/politica/resultados-elecciones-generales-2026-directo-web-aplicacion/20261129093548148259.html"
+        },
+        {
+          "nombre": "El Folio: el 29N en directo",
+          "url": "https://elfolio.es/elecciones-generales-29n-en-directo/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-11-29-reloj.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "Los votos de 163.355 «nietos» nacionalizados se guardarán aparte y no se contarán",
+      "partidos": [
+        "vox"
+      ],
+      "resumen": "El Tribunal Supremo suspendió como medida cautelar el voto de 163.355 personas que obtuvieron la nacionalidad por la llamada ley de nietos, de las que 11.283 viven en España. Pueden entregar su voto, pero los sobres se guardan cerrados y separados, y no entran en el recuento.",
+      "porque": "es una situación inédita en unas generales, y afecta a votantes de toda España y del extranjero.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "El origen. Vox y la asociación Iustitia Europa recurrieron en septiembre la inclusión de estas personas en el censo. El Supremo adoptó la medida cautelar mientras estudia el fondo del asunto.",
+          "Las excepciones. Unas 901 personas de este grupo sí pueden votar con normalidad, tras acreditar que descienden de exiliados.",
+          "Qué pasa con los sobres. Se conservan sin abrir hasta que haya una decisión definitiva."
+        ],
+        "claves": [
+          "163.355 votos apartados",
+          "11.283 viven en España",
+          "Medida cautelar"
+        ],
+        "ahora": "El Supremo tiene que resolver el recurso."
+      },
+      "fuentes": [
+        {
+          "nombre": "Euronews: el Supremo confirma la medida",
+          "url": "https://es.euronews.com/2026/11/26/supremo-confirma-11283-nietos-nacionalizados-residen-espana-29n"
+        },
+        {
+          "nombre": "Galiciapress: entregarán votos que no contarán",
+          "url": "https://www.galiciapress.es/articulo/politica-espana/2026-11-29/6113204-163355-nacionalizados-entregaran-votos-no-contaran"
+        },
+        {
+          "nombre": "El Folio: votos suspendidos",
+          "url": "https://elfolio.es/ley-de-nietos-votos-suspendidos-29n/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-11-29-sobres.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "Ayer, jornada de reflexión; hoy, seguridad y ciberseguridad reforzadas",
+      "partidos": [],
+      "resumen": "El sábado no hubo actos de campaña: es la jornada de reflexión, en la que la ley prohíbe pedir el voto. Los candidatos la pasaron sobre todo en familia. Interior garantizó la seguridad de la jornada y reforzó la ciberseguridad.",
+      "porque": "hoy también está prohibido hacer propaganda electoral.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El Ministerio del Interior activó a principios de noviembre una red de coordinación para la seguridad del proceso electoral, con todos los cuerpos dependientes de la Secretaría de Estado de Seguridad.",
+          "El recuento lo hacen las mesas a mano y en público. Los datos que se publican esta noche son provisionales: los oficiales salen del escrutinio general de los próximos días."
+        ],
+        "claves": [
+          "Sábado sin campaña",
+          "Hoy, sin propaganda",
+          "Recuento manual y público"
+        ],
+        "ahora": "Cualquiera puede asistir al recuento de su mesa a partir de las 20:00."
+      },
+      "fuentes": [
+        {
+          "nombre": "Telecinco: la jornada de reflexión",
+          "url": "https://www.telecinco.es/noticias/espana/20261128/elecciones-generales-29n-jornada-reflexion-ultima-hora-directo-planes-candidatos_19_020840245.html"
+        },
+        {
+          "nombre": "Interior: Red de Coordinación para la Seguridad",
+          "url": "https://www.interior.gob.es/opencms/es/detalle/articulo/Interior-activa-la-Red-de-Coordinacion-para-la-Seguridad-de-las-elecciones-del-29N/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-11-29-reflexion.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "Y después de hoy: escrutinio, nuevas Cortes el 23 de diciembre e investidura",
+      "partidos": [],
+      "resumen": "Los resultados de esta noche son provisionales. En los días siguientes, las juntas electorales hacen el escrutinio general, que los convierte en oficiales. Las nuevas Cortes se constituyen el 23 de diciembre y, después, empieza el proceso de investidura.",
+      "porque": "que un partido gane las elecciones no le convierte automáticamente en Gobierno: hace falta la confianza del Congreso.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Investidura. Tras consultar a los grupos, el Rey propone un candidato. Para ser investido necesita mayoría absoluta (176) en la primera votación, o más síes que noes en la segunda, 48 horas después.",
+          "Si nadie lo logra. Si en dos meses desde la primera votación ningún candidato es investido, las Cortes se disuelven y se repiten las elecciones.",
+          "Mientras tanto. Tras las elecciones, el Gobierno actual pasa a estar en funciones hasta que se forme uno nuevo."
+        ],
+        "claves": [
+          "Escrutinio general",
+          "23 de diciembre: nuevas Cortes",
+          "Plazo de dos meses"
+        ],
+        "ahora": "Mañana te explicamos los resultados y las posibles mayorías."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Folio: el 29N en directo",
+          "url": "https://elfolio.es/elecciones-generales-29n-en-directo/"
+        },
+        {
+          "nombre": "La Moncloa: guía básica del 29N",
+          "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/paginas/guia-dudas-elecciones-generales-29n.aspx"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-11-29-calendario.svg"
+    },
+    {
+      "seccion": "deportes",
+      "titulo": "España juega hoy la final de la Copa Davis contra Italia",
+      "partidos": [],
+      "resumen": "España ganó el sábado 2-0 a Gran Bretaña en semifinales: Jaume Jódar venció a Cameron Norrie (6-2, 7-5) y Carlos Alcaraz a Arthur Fery (6-2, 6-1). Hoy, a las 15:00, juega la final en Bolonia contra Italia, la vigente campeona.",
+      "porque": "España busca su séptima Davis, la primera desde 2019.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Italia llegó a la final tras ganar 2-1 a Chequia.",
+          "La eliminatoria se juega al mejor de tres partidos: dos individuales y, si hace falta, un dobles."
+        ],
+        "claves": [
+          "15:00, en Bolonia",
+          "España-Italia",
+          "Séptima Davis en juego"
+        ],
+        "ahora": "Mañana te contamos cómo acabó."
+      },
+      "fuentes": [
+        {
+          "nombre": "Euronews: Italia y España, en la final",
+          "url": "https://es.euronews.com/2026/11/29/italia-y-espana-se-juegan-en-bolonia-la-final-de-la-copa-davis"
+        },
+        {
+          "nombre": "Vozpópuli: Alcaraz y Jódar meten a España en la final",
+          "url": "https://www.vozpopuli.com/amp/deportes/alcaraz-y-jodar-meten-a-espana-en-la-final-de-la-copa-davis-cuando-es-y-contra-quien-se-juega-el-trofeo.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-11-29-davis.svg"
+    },
+    {
+      "seccion": "deportes",
+      "titulo": "Marc Márquez corre hoy en Valencia su última carrera",
+      "partidos": [],
+      "resumen": "Marc Márquez anunció el viernes, a los 33 años, que se retira de MotoGP, cinco días después de ganar en Portugal su décimo título mundial. El Gran Premio de la Comunitat Valenciana de hoy es su última carrera.",
+      "porque": "se despide uno de los pilotos con más títulos de la historia del motociclismo.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Por qué lo deja. Explicó que en 2026 sufrió dos episodios de diplopía, una visión doble que ya había sufrido en otras etapas de su carrera, y dijo entre lágrimas que había «empezado a sentir el miedo».",
+          "Tenía contrato con Ducati hasta 2028."
+        ],
+        "claves": [
+          "10 títulos mundiales",
+          "Retirada a los 33",
+          "Última carrera: Valencia"
+        ],
+        "ahora": "Mañana te contamos cómo fue su despedida."
+      },
+      "fuentes": [
+        {
+          "nombre": "Euronews: Márquez anuncia su retirada",
+          "url": "https://es.euronews.com/2026/11/27/marc-marquez-anuncia-por-sorpresa-su-retirada-de-motogp"
+        },
+        {
+          "nombre": "Infobae: qué es la diplopía",
+          "url": "https://www.infobae.com/espana/deportes/2026/11/27/que-es-la-diplopia-la-lesion-ocular-que-ha-empujado-a-marc-marquez-a-la-retirada-tras-su-decimo-mundial-es-como-un-cable-pelado/"
+        },
+        {
+          "nombre": "Todocircuito: «He empezado a sentir el miedo»",
+          "url": "https://www.todocircuito.com/noticias/43622-he-empezado-a-sentir-el-miedo-marc-marquez-explica-entre-lagrimas-su-retirada-de-motogp.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-11-29-casco.svg"
+    }
+  ],
+  "bulo": {
+    "titulo": "«Los migrantes empadronados van a votar el 29N para hacer un pucherazo»",
+    "texto": "Falso. En unas elecciones generales solo pueden votar las personas con nacionalidad española inscritas en el censo. Estar empadronado no basta. Ni los migrantes en situación irregular ni quienes se acogieron a la regularización extraordinaria pueden votar hoy, y no han recibido tarjeta censal.",
+    "verificador": "Maldita.es",
+    "url": "https://maldita.es/prebunking/20261119/migrantes-elecciones-voto-pucherazo/",
+    "nota": "Maldita recuerda que sí se han detectado casos de padrones irregulares en los últimos años, pero eso no da derecho a votar en unas generales."
+  }
+}

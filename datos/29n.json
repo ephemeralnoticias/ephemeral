@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-27",
+  "actualizado": "2026-11-29",
   "votacion": "2026-11-29T09:00:00+01:00",
   "porque": {
     "titulo": "Por qué votamos ahora",
@@ -862,6 +862,26 @@
     }
   },
   "diario": [
+    {
+      "fecha": "2026-11-29",
+      "titulo": "Hoy se vota",
+      "partidos": [],
+      "texto": "Los colegios abrieron a las 9:00 y cierran a las 20:00. Interior informó de que a primera hora estaban constituidas el 99,86% de las mesas. Hay avances de participación a las 14:30 y 18:30, y los resultados provisionales empiezan a publicarse hacia las 21:00. Los votos de 163.355 nacionalizados por la ley de nietos se guardan aparte por decisión cautelar del Supremo.",
+      "fuentes": [
+        {
+          "nombre": "ESdiario: la jornada en directo",
+          "url": "https://www.esdiario.com/nacional/261129/204250/elecciones-generales-29n-directo-ultima-hora-noticias.html"
+        },
+        {
+          "nombre": "Demócrata: avances de participación a las 14:00 y 18:00",
+          "url": "https://www.democrata.es/elecciones-generales-espana/el-gobierno-difundira-dos-avances-de-participacion-con-datos-de-las-14-00-y-las-18-00-horas/"
+        },
+        {
+          "nombre": "El Folio: votos suspendidos",
+          "url": "https://elfolio.es/ley-de-nietos-votos-suspendidos-29n/"
+        }
+      ]
+    },
     {
       "fecha": "2026-11-27",
       "titulo": "El debate a cuatro y el último día de campaña",
