@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29",
+  "actualizado": "2026-11-30",
   "votacion": "2026-11-29T09:00:00+01:00",
   "porque": {
     "titulo": "Por qué votamos ahora",
@@ -56,6 +56,10 @@
     {
       "fecha": "2026-11-29",
       "texto": "Votación, desde las 9:00"
+    },
+    {
+      "fecha": "2026-12-04",
+      "texto": "Empieza el escrutinio general (con el voto exterior), hasta el 7"
     },
     {
       "fecha": "2026-12-23",
@@ -863,6 +867,31 @@
   },
   "diario": [
     {
+      "fecha": "2026-11-30",
+      "titulo": "Resultados: el PP gana y suma mayoría absoluta con Vox",
+      "partidos": [
+        "pp",
+        "psoe",
+        "vox",
+        "fa"
+      ],
+      "texto": "Con el 99,8% escrutado, el PP obtiene 132 escaños, el PSOE 116, Vox 52 y Frente Amplio 13. PP y Vox suman 184. La participación provisional es del 79,52%, la más alta del siglo. Sánchez reconoció la derrota y Feijóo dijo que intentará «gobernar para todos». Falta el escrutinio general, con el voto exterior, del 4 al 7 de diciembre.",
+      "fuentes": [
+        {
+          "nombre": "Madrid Actual: escrutinio al 99,80% (datos de Interior)",
+          "url": "https://www.madridactual.es/nacional/politica-nacional/elecciones-generales-29n-directo-participacion-escrutinio-resultados-20261129-8131110.html"
+        },
+        {
+          "nombre": "EFE (vía Infobae): la participación más alta del siglo",
+          "url": "https://www.infobae.com/espana/agencias/2026/11/30/el-29n-deja-la-participacion-electoral-mas-alta-del-siglo-el-7952/"
+        },
+        {
+          "nombre": "Estrella Digital: la noche en directo",
+          "url": "https://www.estrelladigital.es/espana/elecciones-generales-29-n-directo-ultima-hora-jornada-electoral/20261130011414454041.html"
+        }
+      ]
+    },
+    {
       "fecha": "2026-11-29",
       "titulo": "Hoy se vota",
       "partidos": [],
@@ -1489,5 +1518,90 @@
     "web": "Web del partido",
     "gobierno": "Medidas del Gobierno",
     "declaraciones": "Declaraciones en campaña"
+  },
+  "resultados": {
+    "cifra": "132",
+    "frase": "escaños para el PP, primera fuerza. PP y Vox suman 184, por encima de la mayoría absoluta (176).",
+    "detalle": "Datos provisionales de Interior con el 99,8% escrutado. Participación: 79,52%.",
+    "entradilla": "Ya hay resultados. El PP gana las elecciones y suma mayoría absoluta con Vox. Abajo, el reparto de escaños, el calendario de lo que viene, las propuestas de cada partido y el diario de la campaña.",
+    "enlace": "resultados-29n.html",
+    "escanos": [
+      {
+        "partido": "PP",
+        "siglas": "PP",
+        "color": "#1D84CE",
+        "valor": 132
+      },
+      {
+        "partido": "PSOE",
+        "siglas": "PSOE",
+        "color": "#E30613",
+        "valor": 116
+      },
+      {
+        "partido": "Vox",
+        "siglas": "VOX",
+        "color": "#63BE21",
+        "valor": 52
+      },
+      {
+        "partido": "Frente Amplio",
+        "siglas": "FA",
+        "color": "#E34A2B",
+        "valor": 13
+      },
+      {
+        "partido": "ERC",
+        "siglas": "ERC",
+        "color": "#FFB232",
+        "valor": 11
+      },
+      {
+        "partido": "EH Bildu",
+        "siglas": "BILDU",
+        "color": "#0B8F7E",
+        "valor": 7
+      },
+      {
+        "partido": "Junts",
+        "siglas": "JUNTS",
+        "color": "#00C3B2",
+        "valor": 5
+      },
+      {
+        "partido": "Adelante Andalucía",
+        "siglas": "AA",
+        "color": "#2FA84F",
+        "valor": 4
+      },
+      {
+        "partido": "BNG",
+        "siglas": "BNG",
+        "color": "#76B6E0",
+        "valor": 3
+      },
+      {
+        "partido": "PNV",
+        "siglas": "PNV",
+        "color": "#2E6B3A",
+        "valor": 3
+      },
+      {
+        "partido": "Coalición Canaria",
+        "siglas": "CC",
+        "color": "#F2C200",
+        "valor": 2
+      },
+      {
+        "partido": "UPN",
+        "siglas": "UPN",
+        "color": "#2C3E8F",
+        "valor": 2
+      }
+    ],
+    "fuente": {
+      "nombre": "Madrid Actual: escrutinio al 99,80% (datos de Interior)",
+      "url": "https://www.madridactual.es/nacional/politica-nacional/elecciones-generales-29n-directo-participacion-escrutinio-resultados-20261129-8131110.html"
+    }
   }
 }

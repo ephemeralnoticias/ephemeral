@@ -1,6 +1,15 @@
 {
   "ediciones": [
     {
+      "fecha": "2026-11-30",
+      "numero": 18,
+      "resumen": "Edición especial: resultados del 29N. El PP gana y suma mayoría con Vox, Sánchez reconoce la derrota y la participación roza el récord",
+      "secciones": [
+        "espana",
+        "deportes"
+      ]
+    },
+    {
       "fecha": "2026-11-29",
       "numero": 17,
       "resumen": "Edición especial 29N: qué se elige, cómo votar, cuándo llegan los datos y los votos apartados de la ley de nietos.",

@@ -337,3 +337,7 @@ h1.gran {
 .evento-enlace { color: #C9CCD3; font-size: 14px; }
 .evento-enlace:hover { color: #FFFEF4; }
 @media (max-width: 600px) { .evento-titulo { font-size: 25px; } .evento-29n { padding: 18px; } }
+
+/* Aviso de resultados 29N con mini bandera */
+.aviso-resultados { background: #FFF3C4; border: 1px solid #E9C23F; }
+.mini-bandera { display: inline-block; width: 26px; height: 18px; border-radius: 3px; background: linear-gradient(#C60B1E 0 25%, #FFC400 25% 75%, #C60B1E 75%); box-shadow: 0 1px 2px rgba(0,0,0,.2); }

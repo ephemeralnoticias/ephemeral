@@ -1,0 +1,439 @@
+{
+  "fecha": "2026-11-30",
+  "numero": 18,
+  "minutos": 7,
+  "titular": "El PP gana el 29N y suma mayoría absoluta con Vox. Sánchez reconoce la derrota. Y votó casi el 80%.",
+  "entradilla": "Edición especial con los resultados del 29N: quién gana, cómo queda el Congreso, qué dijo cada líder y qué pasa ahora. Datos provisionales de Interior con el 99,8% escrutado. Y en la web, el hemiciclo y el pactómetro interactivos.",
+  "dato": {
+    "seccion": "espana",
+    "cifra": "79,52%",
+    "frase": "de participación: la más alta de este siglo, a solo 0,45 puntos del récord de 1982 (79,97%).",
+    "detalle": "Es un dato provisional sin el voto exterior, que suele bajarlo algo. En 2023, el dato provisional fue del 70,40%. Fuente: Ministerio del Interior, vía EFE y Vozpópuli."
+  },
+  "noticias": [
+    {
+      "seccion": "espana",
+      "titulo": "El PP gana las elecciones y suma mayoría absoluta con Vox",
+      "partidos": [
+        "pp",
+        "psoe",
+        "vox"
+      ],
+      "resumen": "Con el 99,8% escrutado, el PP es la fuerza más votada: 132 escaños y el 32,53% de los votos, cinco diputados menos que en 2023. El PSOE queda segundo con 116, también cinco menos. Vox sube a 52. PP y Vox suman 184 escaños, ocho por encima de la mayoría absoluta (176).",
+      "porque": "con esa suma, PP y Vox podrían investir a Feijóo sin los votos de ningún otro partido.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Los votos. Al 99%, el PP suma unos 9,1 millones de votos, el PSOE unos 8 millones, Vox unos 4,4 millones y Frente Amplio unos 1,4 millones.",
+          "UPN. Se presentó con el PP en Navarra y obtiene dos escaños. Con ellos, el bloque llega a 186.",
+          "Cómo fue la noche. Desde los primeros datos, hacia las 21:30, el PP aparecía como primera fuerza y la suma con Vox superaba los 176. Ese reparto apenas se movió durante el recuento.",
+          "Todavía es provisional. Falta sumar el voto de los españoles que viven en el extranjero, que se cuenta en el escrutinio general del 4 al 7 de diciembre y puede cambiar algún escaño ajustado."
+        ],
+        "claves": [
+          "PP 132 · PSOE 116 · Vox 52",
+          "PP + Vox: 184",
+          "Mayoría absoluta: 176"
+        ],
+        "ahora": "El escrutinio general, con el voto exterior, del 4 al 7 de diciembre."
+      },
+      "fuentes": [
+        {
+          "nombre": "Madrid Actual: escrutinio al 99,80% (datos de Interior)",
+          "url": "https://www.madridactual.es/nacional/politica-nacional/elecciones-generales-29n-directo-participacion-escrutinio-resultados-20261129-8131110.html"
+        },
+        {
+          "nombre": "OKDIARIO: resultados al 99,17% y reacciones",
+          "url": "https://okdiario.com/espana/como-van-elecciones-generales-29-n-directo-resultados-definitivos-quien-va-ganando-elecciones-espana-escrutinio-cuando-salen-resultados-ultimas-encuestas-recuento-votos-re-21302381"
+        },
+        {
+          "nombre": "Canarias7: votos por partido",
+          "url": "https://www.canarias7.es/elecciones/generales/elecciones-generales-canarias-directo-votaciones-participacion-resultados-20261129164758-di.html"
+        },
+        {
+          "nombre": "El Diario de Madrid: los primeros datos",
+          "url": "https://www.eldiariodemadrid.es/politica/resultados-elecciones-generales-29n-pp-132-escanos-vox-49/20261129213858148295.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-11-30-bandera.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "Así queda el Congreso: 12 partidos con escaño",
+      "partidos": [
+        "pp",
+        "psoe",
+        "vox",
+        "fa",
+        "erc",
+        "junts"
+      ],
+      "resumen": "El nuevo Congreso tendrá diputados de 12 candidaturas. Además de PP (132), PSOE (116) y Vox (52): Frente Amplio 13, ERC 11, EH Bildu 7, Junts 5, Adelante Andalucía 4, BNG 3, PNV 3, Coalición Canaria 2 y UPN 2. En nuestra web puedes ver el hemiciclo escaño a escaño y sumar partidos en el pactómetro.",
+      "porque": "quién se sienta en el Congreso decide quién puede ser investido presidente y qué leyes salen adelante.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Quién sube. Vox (+19), ERC (+4), Adelante Andalucía (+4, entra por primera vez), BNG (+2), EH Bildu, Coalición Canaria y UPN (+1 cada uno).",
+          "Quién baja. PP y PSOE (−5 cada uno), Junts y PNV (−2 cada uno). Frente Amplio, con sus listas asociadas, obtiene 13 escaños; en 2023, Sumar tuvo 31.",
+          "Quién se queda fuera. Podemos, que en 2023 concurrió dentro de Sumar, no obtiene escaño.",
+          "El pactómetro. En la página interactiva puedes tocar partidos y ver si suman 176. Sumar escaños es aritmética: no significa que esos partidos vayan a pactar."
+        ],
+        "claves": [
+          "12 candidaturas",
+          "Entra Adelante Andalucía",
+          "Podemos, sin escaño"
+        ],
+        "ahora": "Pruébalo en ephemeralnoticias.com/resultados-29n."
+      },
+      "fuentes": [
+        {
+          "nombre": "ephemeral.: los resultados, en interactivo",
+          "url": "resultados-29n.html"
+        },
+        {
+          "nombre": "OKDIARIO: resultados al 99,17% y reacciones",
+          "url": "https://okdiario.com/espana/como-van-elecciones-generales-29-n-directo-resultados-definitivos-quien-va-ganando-elecciones-espana-escrutinio-cuando-salen-resultados-ultimas-encuestas-recuento-votos-re-21302381"
+        },
+        {
+          "nombre": "Demócrata: radiografía del escrutinio",
+          "url": "https://www.democrata.es/elecciones-generales-espana/radiografia-escrutinio-29n-pp-lidera-en-11-comunidades-autonomas-psoe-en-cinco/"
+        },
+        {
+          "nombre": "Madrid Actual: escrutinio al 99,80% (datos de Interior)",
+          "url": "https://www.madridactual.es/nacional/politica-nacional/elecciones-generales-29n-directo-participacion-escrutinio-resultados-20261129-8131110.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-11-30-hemiciclo.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "Votó el 79,52%: la participación más alta del siglo",
+      "partidos": [],
+      "resumen": "Según datos provisionales del Ministerio del Interior, votó el 79,52% del censo residente en España. Es la participación más alta de este siglo y se queda a unas décimas del récord de 1982 (79,97%). En 2023, el dato provisional fue del 70,40%.",
+      "porque": "es una de las movilizaciones más altas desde la llegada de la democracia.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Hora a hora. A las 14:00 había votado el 45,75%, unos 8,5 puntos más que en 2023. A las 18:00, el 68,02%: casi 15 puntos más y el dato más alto de la democracia a esa hora.",
+          "Por qué puede bajar. El dato no incluye el voto de quienes viven en el extranjero, donde la abstención es mucho mayor. Al sumarlo, la cifra suele corregirse a la baja."
+        ],
+        "claves": [
+          "79,52%",
+          "Récord: 79,97% en 1982",
+          "2023: 70,40%"
+        ],
+        "ahora": "La participación definitiva se conocerá tras el escrutinio general."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): la participación más alta del siglo",
+          "url": "https://www.infobae.com/espana/agencias/2026/11/30/el-29n-deja-la-participacion-electoral-mas-alta-del-siglo-el-7952/"
+        },
+        {
+          "nombre": "Vozpópuli: participación y récord de 1982",
+          "url": "https://www.vozpopuli.com/espana/elecciones-generales-29n-en-directo-resultado-quien-va-ganando-escrutinio-participacion-recuento-y-ultima-hora-del-ganador-hoy.html"
+        },
+        {
+          "nombre": "Canal Sur: récord a las 18:00",
+          "url": "https://canalsur.es/noticias/elecciones/elecciones-generales-29n-2026/participacion-alcanza-record-historico-68_1_1457212.html"
+        },
+        {
+          "nombre": "El Nacional: la noche en directo",
+          "url": "https://www.elnacional.cat/es/politica/elecciones-generales-2026-directo-resultados-ultima-hora-29n_13370_126.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-11-30-participacion.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "Feijóo: «Hemos conseguido derribar el muro»",
+      "partidos": [
+        "pp",
+        "vox"
+      ],
+      "resumen": "Alberto Núñez Feijóo celebró la victoria desde el balcón de la sede del PP en la calle Génova, ante cientos de simpatizantes. Dijo que el PP ha conseguido «derribar el muro» y que intentará «gobernar para todos». Felicitó a Abascal por el resultado de Vox y lo llamó su «máximo aliado».",
+      "porque": "Feijóo será, previsiblemente, el candidato a la investidura con más apoyos.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El calendario que maneja el PP. Según Infobae, en el PP creen que, por la cercanía de la Navidad, las consultas del Rey con los partidos llegarán después de Reyes."
+        ],
+        "claves": [
+          "Balcón de Génova",
+          "«Gobernar para todos»",
+          "Consultas, previsiblemente en enero"
+        ],
+        "ahora": "Las negociaciones entre PP y Vox."
+      },
+      "fuentes": [
+        {
+          "nombre": "Estrella Digital: la noche en directo",
+          "url": "https://www.estrelladigital.es/espana/elecciones-generales-29-n-directo-ultima-hora-jornada-electoral/20261130011414454041.html"
+        },
+        {
+          "nombre": "Infobae: la noche en Génova",
+          "url": "https://www.infobae.com/espana/2026/11/30/genova-estalla-en-vitores-ante-un-feijoo-euforico-que-ya-puede-sonar-con-ser-presidente-callaita-a-todo-volumen-en-una-noche-con-poco-suspense/"
+        },
+        {
+          "nombre": "OKDIARIO: resultados al 99,17% y reacciones",
+          "url": "https://okdiario.com/espana/como-van-elecciones-generales-29-n-directo-resultados-definitivos-quien-va-ganando-elecciones-espana-escrutinio-cuando-salen-resultados-ultimas-encuestas-recuento-votos-re-21302381"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-11-30-balcon.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "Sánchez reconoce la derrota y anuncia que el PSOE irá a la oposición",
+      "partidos": [
+        "psoe"
+      ],
+      "resumen": "Pedro Sánchez compareció en la sede del PSOE en Ferraz, arropado por sus ministros. Dijo que es «una noche triste para nuestro país», que el resultado «no es el que esperábamos» y que acepta la victoria del PP «sin sospechas ni teorías de la conspiración». Antes llamó a Feijóo para felicitarle.",
+      "porque": "tras ocho años en la Moncloa, Sánchez dejará de ser presidente cuando se forme el nuevo Gobierno.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Qué dijo de su futuro. Anunció que el PSOE ejercerá la oposición, pero no aclaró si seguirá como secretario general del partido, según ESdiario.",
+          "Hasta el nuevo Gobierno. Sánchez sigue al frente del Gobierno, en funciones, hasta que haya un nuevo presidente.",
+          "Hoy. La Ejecutiva Federal del PSOE se reúne este lunes para analizar los resultados."
+        ],
+        "claves": [
+          "«Noche triste»",
+          "Llamó a Feijóo",
+          "PSOE, a la oposición"
+        ],
+        "ahora": "La reunión de la Ejecutiva Federal del PSOE, hoy."
+      },
+      "fuentes": [
+        {
+          "nombre": "Interdiario: Sánchez acata la derrota",
+          "url": "https://interdiario.es/2026/11/29/sanchez-acata-la-derrota-del-29n-y-pide-a-la-espana-progresista-que-no-se-rinda/"
+        },
+        {
+          "nombre": "El Diario de Madrid: Sánchez anuncia que liderará la oposición",
+          "url": "https://www.eldiariodemadrid.es/politica/sanchez-discurso-derrota-psoe-oposicion-29n/20261130000127148318.html"
+        },
+        {
+          "nombre": "Infobae: la noche en Ferraz",
+          "url": "https://www.infobae.com/espana/2026/11/30/noche-triste-en-ferraz-el-psoe-encaja-la-derrota-entre-silencios-y-aplausos-a-sanchez/"
+        },
+        {
+          "nombre": "ESdiario: Sánchez no aclara si dejará el partido",
+          "url": "https://www.esdiario.com/nacional/261130/204313/sanchez-pierde-moncloa-aferra-psoe.html"
+        },
+        {
+          "nombre": "Estrella Digital: la noche en directo",
+          "url": "https://www.estrelladigital.es/espana/elecciones-generales-29-n-directo-ultima-hora-jornada-electoral/20261130011414454041.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-11-30-atril.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "Vox logra su mejor resultado: 52 escaños",
+      "partidos": [
+        "vox"
+      ],
+      "resumen": "Vox es el partido que más crece: pasa de 33 a 52 diputados, 19 más que en 2023, y obtiene unos 4,4 millones de votos. Es su mejor resultado en unas elecciones generales. Santiago Abascal celebró la derrota de Sánchez como «misión cumplida».",
+      "porque": "con sus 52 escaños, el PP supera la mayoría absoluta.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Abascal dijo que el «amor a España» había vencido a la corrupción y a la mentira, según OKDIARIO.",
+          "Vox celebró los resultados con su lema de campaña, «Prioridad nacional», según Infobae."
+        ],
+        "claves": [
+          "52 escaños (+19)",
+          "Unos 4,4 millones de votos",
+          "Mejor resultado de su historia"
+        ],
+        "ahora": "Qué pedirá Vox para apoyar a Feijóo."
+      },
+      "fuentes": [
+        {
+          "nombre": "OKDIARIO: resultados al 99,17% y reacciones",
+          "url": "https://okdiario.com/espana/como-van-elecciones-generales-29-n-directo-resultados-definitivos-quien-va-ganando-elecciones-espana-escrutinio-cuando-salen-resultados-ultimas-encuestas-recuento-votos-re-21302381"
+        },
+        {
+          "nombre": "Estrella Digital: la noche en directo",
+          "url": "https://www.estrelladigital.es/espana/elecciones-generales-29-n-directo-ultima-hora-jornada-electoral/20261130011414454041.html"
+        },
+        {
+          "nombre": "Infobae: la noche en Génova",
+          "url": "https://www.infobae.com/espana/2026/11/30/genova-estalla-en-vitores-ante-un-feijoo-euforico-que-ya-puede-sonar-con-ser-presidente-callaita-a-todo-volumen-en-una-noche-con-poco-suspense/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-11-30-barras.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "Frente Amplio se queda en 13 escaños y Montero deja la política",
+      "partidos": [
+        "fa",
+        "podemos"
+      ],
+      "resumen": "Frente Amplio, la coalición encabezada por Ada Colau, obtiene 13 escaños contando sus listas asociadas (Compromís, Comuns y otras), frente a los 31 que tuvo Sumar en 2023. Podemos se queda sin diputados e Irene Montero anunció que abandona la política institucional.",
+      "porque": "el espacio a la izquierda del PSOE pierde más de la mitad de sus escaños.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Colau. Prometió «ofrecer una alternativa de futuro» y pidió coordinar a las fuerzas de izquierda.",
+          "Montero. Dijo que es una noche «de tristeza, de rabia y de miedo». Dejará su escaño en el Parlamento Europeo y seguirá militando en Podemos."
+        ],
+        "claves": [
+          "FA: 13 escaños",
+          "Sumar tuvo 31 en 2023",
+          "Podemos: 0"
+        ],
+        "ahora": "Cómo se reorganiza la izquierda tras el 29N."
+      },
+      "fuentes": [
+        {
+          "nombre": "Demócrata: radiografía del escrutinio",
+          "url": "https://www.democrata.es/elecciones-generales-espana/radiografia-escrutinio-29n-pp-lidera-en-11-comunidades-autonomas-psoe-en-cinco/"
+        },
+        {
+          "nombre": "OKDIARIO: resultados al 99,17% y reacciones",
+          "url": "https://okdiario.com/espana/como-van-elecciones-generales-29-n-directo-resultados-definitivos-quien-va-ganando-elecciones-espana-escrutinio-cuando-salen-resultados-ultimas-encuestas-recuento-votos-re-21302381"
+        },
+        {
+          "nombre": "Estrella Digital: la noche en directo",
+          "url": "https://www.estrelladigital.es/espana/elecciones-generales-29-n-directo-ultima-hora-jornada-electoral/20261130011414454041.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-11-30-puzle.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "ERC y Bildu crecen; Junts y PNV retroceden",
+      "partidos": [
+        "erc",
+        "junts"
+      ],
+      "resumen": "ERC pasa de 7 a 11 escaños y EH Bildu de 6 a 7. Junts baja de 7 a 5 y el PNV de 5 a 3. Además, Adelante Andalucía entra con 4 diputados, el BNG sube a 3 y Coalición Canaria a 2.",
+      "porque": "si PP y Vox se ponen de acuerdo, no necesitan a ninguno de estos partidos para la investidura, a diferencia de lo que pasó en 2023.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Rufián (ERC): «Buena noche para Esquerra, pero mala noche para la democracia».",
+          "Nogueras (Junts) reconoció que «no son buenos resultados» para su partido, que pierde dos escaños aunque obtiene más votos, según El Nacional.",
+          "Euskadi. Según El Nacional, EH Bildu amplía su distancia con el PNV y se consolida como primera fuerza.",
+          "Canarias. El PSOE gana en las islas con seis diputados; el PP saca cuatro, Vox tres y CC dos, según Canarias7."
+        ],
+        "claves": [
+          "ERC 11 (+4)",
+          "Junts 5 (−2)",
+          "Bildu 7 · PNV 3"
+        ],
+        "ahora": "El escrutinio general puede mover algún escaño ajustado."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Nacional: la noche en directo",
+          "url": "https://www.elnacional.cat/es/politica/elecciones-generales-2026-directo-resultados-ultima-hora-29n_13370_126.html"
+        },
+        {
+          "nombre": "Vozpópuli: ERC y EH Bildu crecen",
+          "url": "https://www.vozpopuli.com/espana/cataluna/erc-y-eh-bildu-crecen-al-calor-de-sanchez-y-fagocitan-al-nacionalismo-de-derechas-en-cataluna-y-pais-vasco.html"
+        },
+        {
+          "nombre": "Canarias7: votos por partido",
+          "url": "https://www.canarias7.es/elecciones/generales/elecciones-generales-canarias-directo-votaciones-participacion-resultados-20261129164758-di.html"
+        },
+        {
+          "nombre": "OKDIARIO: resultados al 99,17% y reacciones",
+          "url": "https://okdiario.com/espana/como-van-elecciones-generales-29-n-directo-resultados-definitivos-quien-va-ganando-elecciones-espana-escrutinio-cuando-salen-resultados-ultimas-encuestas-recuento-votos-re-21302381"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-11-30-mapa.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "Y ahora, qué: del escrutinio a la investidura",
+      "partidos": [],
+      "resumen": "Los resultados son provisionales. Del 4 al 7 de diciembre, las juntas electorales hacen el escrutinio general y suman el voto exterior. El 23 de diciembre se constituyen las nuevas Cortes. Después, el Rey consulta a los partidos y propone un candidato a la investidura.",
+      "porque": "ganar las elecciones no da la presidencia automáticamente: hace falta la confianza del Congreso.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Investidura. El candidato necesita 176 síes en la primera votación o, 48 horas después, más síes que noes. Si en dos meses nadie lo logra, se repiten las elecciones.",
+          "Senado. Se eligieron 208 senadores. Según OKDIARIO, el PP repite mayoría absoluta, y PP y Vox se quedan a seis escaños de los tres quintos.",
+          "Los votos de la ley de nietos. Los 163.355 votos que el Supremo suspendió de forma cautelar siguen guardados sin contar hasta que haya una decisión definitiva."
+        ],
+        "claves": [
+          "4-7 dic: escrutinio",
+          "23 dic: nuevas Cortes",
+          "Investidura: 176 o mayoría simple"
+        ],
+        "ahora": "El escrutinio general, desde el viernes."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Folio: calendario e investidura",
+          "url": "https://elfolio.es/elecciones-generales-29n-en-directo/"
+        },
+        {
+          "nombre": "Estrella Digital: la noche en directo",
+          "url": "https://www.estrelladigital.es/espana/elecciones-generales-29-n-directo-ultima-hora-jornada-electoral/20261130011414454041.html"
+        },
+        {
+          "nombre": "OKDIARIO: resultados al 99,17% y reacciones",
+          "url": "https://okdiario.com/espana/como-van-elecciones-generales-29-n-directo-resultados-definitivos-quien-va-ganando-elecciones-espana-escrutinio-cuando-salen-resultados-ultimas-encuestas-recuento-votos-re-21302381"
+        },
+        {
+          "nombre": "Infobae: la noche en Génova",
+          "url": "https://www.infobae.com/espana/2026/11/30/genova-estalla-en-vitores-ante-un-feijoo-euforico-que-ya-puede-sonar-con-ser-presidente-callaita-a-todo-volumen-en-una-noche-con-poco-suspense/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-11-30-calendario.svg"
+    },
+    {
+      "seccion": "deportes",
+      "titulo": "Italia gana la Davis a España; Márquez se despide segundo",
+      "partidos": [],
+      "resumen": "Italia ganó 2-1 a España la final de la Copa Davis en Bolonia y suma su cuarta Davis seguida. Musetti venció a Jódar, Alcaraz empató ante Cobolli y la pareja Musetti-Vavassori ganó el dobles a Alcaraz y Granollers (6-2, 7-5). En Cheste, Marc Márquez terminó segundo en su última carrera, por detrás de Raúl Fernández.",
+      "porque": "fue un domingo de despedidas: la de Márquez y la de David Ferrer como capitán de la Davis.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "La Davis. Jódar perdió ante Musetti 7-6, 2-6 y 1-6. Alcaraz ganó a Cobolli 6-2 y 7-6. España buscaba su séptima Davis, la primera desde 2019.",
+          "Márquez. Se retira a los 33 años como vigente campeón del mundo, con diez títulos. Su última carrera terminó con un podio íntegramente español."
+        ],
+        "claves": [
+          "Italia 2-1 España",
+          "Cuarta Davis seguida de Italia",
+          "Márquez, 2.º en su adiós"
+        ],
+        "ahora": "La próxima temporada de MotoGP, ya sin Márquez."
+      },
+      "fuentes": [
+        {
+          "nombre": "COPE: la final, punto a punto",
+          "url": "https://www.cope.es/programas/tiempo-de-juego/noticias/final-copa-david-italia-espana-29-20261129_3484460.html"
+        },
+        {
+          "nombre": "La Nación: Italia, cuarta Davis seguida",
+          "url": "https://www.lanacion.com.ar/deportes/italia-vencio-a-espana-y-gano-la-copa-davis-por-cuarta-vez-consecutiva-nid29112026/"
+        },
+        {
+          "nombre": "OKDIARIO: la última Davis de Ferrer",
+          "url": "https://okdiario.com/deportes/sigue-directo-final-copa-davis-espana-italia-21299613"
+        },
+        {
+          "nombre": "El Folio: Márquez, segundo en su despedida",
+          "url": "https://elfolio.es/marc-marquez-retirada-motogp-valencia-2026/"
+        },
+        {
+          "nombre": "La Cerca: un podio español",
+          "url": "https://www.lacerca.com/noticias/espana/marc-marquez-motociclismo-alto-campeon-mundo-leyenda-deporte-839180-1.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-11-30-deportes.svg"
+    }
+  ],
+  "bulo": {
+    "titulo": "«En España no hay recuento: los resultados los decide Indra»",
+    "texto": "Falso. Los votos los cuentan a mano y en público las mesas electorales, papeleta a papeleta. La empresa contratada solo transmite los datos provisionales que le envían las mesas. El resultado oficial sale del escrutinio general, en el que las juntas electorales revisan las actas en papel.",
+    "verificador": "Maldita.es",
+    "url": "https://maldita.es/malditateexplica/20261119/escrutinio-definitivo-elecciones-actas-junta-electoral",
+    "nota": "Este año, el escrutinio general será del 4 al 7 de diciembre. Cualquier elector puede asistir al recuento de su mesa."
+  }
+}

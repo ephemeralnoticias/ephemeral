@@ -229,7 +229,9 @@ async function portada() {
         "</aside>";
     }
     html += "</section>";
-    html += '<a class="aviso-29n" href="29n.html"><span class="punto" style="background:#E9C23F"></span><b>Especial 29N</b> Qué propone cada partido y el diario de la campaña →</a>';
+    html += (Date.now() >= Date.parse("2026-11-29T21:00:00+01:00")
+      ? '<a class="aviso-29n aviso-resultados" href="resultados-29n.html"><span class="mini-bandera" aria-hidden="true"></span><b>Resultados 29N, en interactivo</b> El hemiciclo escaño a escaño, el pactómetro y lo que pasa ahora →</a>'
+      : '<a class="aviso-29n" href="29n.html"><span class="punto" style="background:#E9C23F"></span><b>Especial 29N</b> Qué propone cada partido y el diario de la campaña →</a>');
     html += navFiltro(usadas);
     html += '<section class="noticias">' + noticias.map(tarjetaNoticia).join("") + "</section>";
 
@@ -426,20 +428,28 @@ async function especial29n() {
     const hoy = hoyISO();
     const s = seccion("espana");
     const ca = cuentaAtras(d.votacion);
+    const R = d.resultados;
     const proximo = d.calendario.find((c) => c.fecha >= hoy);
 
     let html = '<section class="portada">' +
       '<div class="portada-texto">' +
         '<span class="meta">Elecciones generales · Domingo 29 de noviembre de 2026 · Actualizado el ' + esc(fechaCorta(d.actualizado)) + "</span>" +
         '<h1 class="gran">29N.</h1>' +
-        '<p class="entradilla">Todo lo que necesitas para votar informado: qué propone cada partido, tema a tema, y lo que pasa cada día de la campaña. Cada propuesta enlaza a su fuente. No recomendamos el voto.</p>' +
+        '<p class="entradilla">' + (R ? esc(R.entradilla) : "Todo lo que necesitas para votar informado: qué propone cada partido, tema a tema, y lo que pasa cada día de la campaña. Cada propuesta enlaza a su fuente. No recomendamos el voto.") + "</p>" +
+        (R ? '<a class="enlace-serif" href="' + esc(R.enlace) + '">Los resultados, en interactivo →</a>' : "") +
       "</div>" +
+      (R ? '<aside class="caja dato" style="background:' + s.fondo + '">' +
+        '<span class="etiqueta" style="color:' + s.tinta + '">Resultados provisionales</span>' +
+        '<span class="cifra">' + esc(R.cifra) + "</span>" +
+        '<span class="frase">' + esc(R.frase) + "</span>" +
+        '<span class="detalle">' + esc(R.detalle) + "</span>" +
+      "</aside>" :
       '<aside class="caja dato" style="background:' + s.fondo + '">' +
         '<span class="etiqueta" style="color:' + s.tinta + '">Cuenta atrás</span>' +
         '<span class="cifra" id="cuenta">' + esc(ca.cifra) + "</span>" +
         '<span class="frase">' + esc(ca.texto) + "</span>" +
         '<span class="detalle">Votación de 9:00 a 20:00. Consulta tu colegio en la <a href="https://29neleccionesgenerales.es" target="_blank" rel="noopener">web oficial</a>.</span>' +
-      "</aside>" +
+      "</aside>") +
     "</section>";
 
     // Calendario
@@ -463,7 +473,16 @@ async function especial29n() {
         '<a class="enlace-serif" href="' + esc(d.porque.enlace) + '">La historia completa, en 2026 explicado →</a>' +
         '<span class="fuentes">' + enlacesFuentes(d.porque.fuentes) + "</span>" +
       "</article>" +
-      (enVeda
+      (R
+      ? (() => { const mx = Math.max.apply(null, R.escanos.map((e) => e.valor)); return '<article class="caja encuestas">' +
+        '<span class="etiqueta">Resultados</span>' +
+        "<h2>Escaños en el Congreso</h2>" +
+        '<ul class="barras">' + R.escanos.map((e) =>
+          '<li style="--partido:' + esc(e.color) + '"><span class="nombre">' + chapa(e.siglas, e.color, e.partido) + '<span class="visualmente-oculto">' + esc(e.partido) + '</span></span><span class="pista"><span style="width:' + (e.valor / mx * 100).toFixed(1) + '%"></span></span><span class="valor">' + e.valor + "</span></li>").join("") +
+        "</ul>" +
+        '<span class="fuentes">Mayoría absoluta: 176. Datos provisionales. ' + enlacesFuentes([R.fuente], "Fuente: ") + ' · <a href="' + esc(R.enlace) + '">Ver el hemiciclo interactivo</a></span>' +
+      "</article>"; })()
+      : enVeda
       ? '<article class="caja encuestas veda">' +
         '<span class="etiqueta">Encuestas</span>' +
         "<h2>Periodo sin encuestas</h2>" +
