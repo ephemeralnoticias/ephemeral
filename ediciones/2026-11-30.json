@@ -2,8 +2,8 @@
   "fecha": "2026-11-30",
   "numero": 18,
   "minutos": 7,
-  "titular": "El PP gana el 29N y suma mayoría absoluta con Vox. Sánchez reconoce la derrota. Y votó casi el 80%.",
-  "entradilla": "Edición especial con los resultados del 29N: quién gana, cómo queda el Congreso, qué dijo cada líder y qué pasa ahora. Datos provisionales de Interior con el 99,8% escrutado. Y en la web, el hemiciclo y el pactómetro interactivos.",
+  "titular": "El PP gana el 29N y suma mayoría absoluta con Vox. Sánchez dimite como líder del PSOE. Y votó casi el 80%.",
+  "entradilla": "Edición especial con los resultados del 29N, actualizada con la dimisión de Sánchez como líder del PSOE: quién gana, cómo queda el Congreso, qué dijo cada líder y qué pasa ahora. Datos provisionales de Interior con el 99,8% escrutado. Y en la web, el hemiciclo y el pactómetro interactivos.",
   "dato": {
     "seccion": "espana",
     "cifra": "79,52%",
@@ -55,6 +55,52 @@
         }
       ],
       "ilustracion": "assets/ilustraciones/2026-11-30-bandera.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "Última hora: Sánchez dimite como secretario general del PSOE",
+      "partidos": [
+        "psoe"
+      ],
+      "resumen": "Pedro Sánchez ha comunicado este lunes a la Ejecutiva Federal del PSOE, reunida a las 11:00 en Ferraz, que deja la secretaría general del partido, un día después de perder las elecciones. Una gestora dirigirá el PSOE hasta después de las municipales y autonómicas de mayo de 2027. Sánchez sigue siendo presidente del Gobierno en funciones hasta que tome posesión el nuevo.",
+      "porque": "se cierra una etapa de doce años: Sánchez lideraba el PSOE desde 2014, con una interrupción entre 2016 y 2017.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Ojo: no dimite como presidente. Deja el liderazgo del partido, pero sigue al frente del Gobierno en funciones hasta que haya un nuevo presidente, como marca la Constitución.",
+          "Qué pasa en el PSOE. No se elegirá sucesor de inmediato. Una gestora llevará el partido hasta después de las elecciones de mayo de 2027. Las primeras informaciones no detallan quién la presidirá.",
+          "Anoche. En Ferraz, Sánchez dijo que era «una noche triste para nuestro país», llamó a Feijóo para felicitarle y anunció que el PSOE iría a la oposición, sin aclarar entonces si seguiría al frente del partido."
+        ],
+        "claves": [
+          "Deja la secretaría general",
+          "Sigue como presidente en funciones",
+          "Gestora hasta mayo de 2027"
+        ],
+        "ahora": "Quién presidirá la gestora y cuándo se elegirá al nuevo líder del PSOE."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Diario de Madrid: Sánchez deja la secretaría general",
+          "url": "https://www.eldiariodemadrid.es/politica/pedro-sanchez-deja-secretaria-general-psoe-elecciones-29n-2026/20261130114529148364.html"
+        },
+        {
+          "nombre": "Andalucía Información: dimite ante la Ejecutiva Federal",
+          "url": "https://www.andaluciainformacion.es/espana/fin-era-psoe-pedro-sanchez-dimite-dia-despues-perder-elecciones/202611301139583552933.html"
+        },
+        {
+          "nombre": "El Constitucional: una gestora hasta las elecciones de mayo",
+          "url": "https://www.elconstitucional.es/es/nacional/pedro-sanchez-presenta-su-dimision-como-secretario-general-psoe-gestora-dirigira-partido_10944_102.html"
+        },
+        {
+          "nombre": "Interdiario: Sánchez acata la derrota",
+          "url": "https://interdiario.es/2026/11/29/sanchez-acata-la-derrota-del-29n-y-pide-a-la-espana-progresista-que-no-se-rinda/"
+        },
+        {
+          "nombre": "Infobae: la noche en Ferraz",
+          "url": "https://www.infobae.com/espana/2026/11/30/noche-triste-en-ferraz-el-psoe-encaja-la-derrota-entre-silencios-y-aplausos-a-sanchez/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-11-30-atril.svg"
     },
     {
       "seccion": "espana",
@@ -179,52 +225,6 @@
         }
       ],
       "ilustracion": "assets/ilustraciones/2026-11-30-balcon.svg"
-    },
-    {
-      "seccion": "espana",
-      "titulo": "Sánchez reconoce la derrota y anuncia que el PSOE irá a la oposición",
-      "partidos": [
-        "psoe"
-      ],
-      "resumen": "Pedro Sánchez compareció en la sede del PSOE en Ferraz, arropado por sus ministros. Dijo que es «una noche triste para nuestro país», que el resultado «no es el que esperábamos» y que acepta la victoria del PP «sin sospechas ni teorías de la conspiración». Antes llamó a Feijóo para felicitarle.",
-      "porque": "tras ocho años en la Moncloa, Sánchez dejará de ser presidente cuando se forme el nuevo Gobierno.",
-      "minutosMas": 1,
-      "detalle": {
-        "parrafos": [
-          "Qué dijo de su futuro. Anunció que el PSOE ejercerá la oposición, pero no aclaró si seguirá como secretario general del partido, según ESdiario.",
-          "Hasta el nuevo Gobierno. Sánchez sigue al frente del Gobierno, en funciones, hasta que haya un nuevo presidente.",
-          "Hoy. La Ejecutiva Federal del PSOE se reúne este lunes para analizar los resultados."
-        ],
-        "claves": [
-          "«Noche triste»",
-          "Llamó a Feijóo",
-          "PSOE, a la oposición"
-        ],
-        "ahora": "La reunión de la Ejecutiva Federal del PSOE, hoy."
-      },
-      "fuentes": [
-        {
-          "nombre": "Interdiario: Sánchez acata la derrota",
-          "url": "https://interdiario.es/2026/11/29/sanchez-acata-la-derrota-del-29n-y-pide-a-la-espana-progresista-que-no-se-rinda/"
-        },
-        {
-          "nombre": "El Diario de Madrid: Sánchez anuncia que liderará la oposición",
-          "url": "https://www.eldiariodemadrid.es/politica/sanchez-discurso-derrota-psoe-oposicion-29n/20261130000127148318.html"
-        },
-        {
-          "nombre": "Infobae: la noche en Ferraz",
-          "url": "https://www.infobae.com/espana/2026/11/30/noche-triste-en-ferraz-el-psoe-encaja-la-derrota-entre-silencios-y-aplausos-a-sanchez/"
-        },
-        {
-          "nombre": "ESdiario: Sánchez no aclara si dejará el partido",
-          "url": "https://www.esdiario.com/nacional/261130/204313/sanchez-pierde-moncloa-aferra-psoe.html"
-        },
-        {
-          "nombre": "Estrella Digital: la noche en directo",
-          "url": "https://www.estrelladigital.es/espana/elecciones-generales-29-n-directo-ultima-hora-jornada-electoral/20261130011414454041.html"
-        }
-      ],
-      "ilustracion": "assets/ilustraciones/2026-11-30-atril.svg"
     },
     {
       "seccion": "espana",
