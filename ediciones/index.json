@@ -1,6 +1,19 @@
 {
   "ediciones": [
     {
+      "fecha": "2026-12-01",
+      "numero": 19,
+      "resumen": "Sánchez deja el escaño, Vox pone condiciones a Feijóo, el Gobierno en funciones, el euríbor en máximos y la carrera por la ONU",
+      "secciones": [
+        "espana",
+        "economia",
+        "internacional",
+        "sociedad",
+        "ciencia",
+        "deportes"
+      ]
+    },
+    {
       "fecha": "2026-11-30",
       "numero": 18,
       "resumen": "Edición especial: resultados del 29N. El PP gana y suma mayoría con Vox, Sánchez dimite como líder del PSOE y la participación roza el récord",

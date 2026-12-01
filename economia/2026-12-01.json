@@ -1,0 +1,237 @@
+{
+  "fecha": "2026-12-01",
+  "numero": 11,
+  "minutos": 8,
+  "titular": "El euríbor cierra su mes más caro del año, la Bolsa ni se inmuta con las elecciones y sin Presupuestos hasta nuevo Gobierno.",
+  "entradilla": "Las noticias económicas del día, explicadas desde cero. Pulsa «Abrir» en cada una para la versión larga, con un glosario y lo que significa para tu bolsillo.",
+  "dato": {
+    "cifra": "3,314%",
+    "frase": "es la media del euríbor de noviembre: la más alta desde julio de 2024.",
+    "detalle": "Son 1,097 puntos más que hace un año. El Banco de España lo confirma hoy a las 14:30. Fuente: Rankia."
+  },
+  "noticias": [
+    {
+      "tema": "Hipotecas",
+      "titulo": "El euríbor cierra noviembre en el 3,314%",
+      "cifra": {
+        "valor": "3,314%",
+        "texto": "media del euríbor a 12 meses en noviembre"
+      },
+      "resumen": "El índice al que están ligadas la mayoría de las hipotecas variables cerró noviembre con una media del 3,314%. Es el mes más caro de 2026 y el nivel más alto desde julio de 2024. Hace un año estaba en el 2,217%.",
+      "porque": "las cuotas de las hipotecas variables se recalculan con este dato.",
+      "teAfecta": "Si tienes una hipoteca variable que se revisa ahora, tu cuota subirá. Según Rankia, unos 98 euros al mes en una hipoteca media con revisión anual.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Mes a mes. Octubre cerró en el 3,239%, así que noviembre sube 0,075 puntos. El dato diario más alto del año fue el 3,376% del 24 de noviembre.",
+          "Hacia dónde va. Según Rankia, el mercado da por hecho que el BCE volverá a subir los tipos, lo que empuja el euríbor hacia arriba."
+        ],
+        "claves": [
+          "3,314% de media",
+          "+1,097 puntos en un año",
+          "Mes más caro de 2026"
+        ],
+        "glosario": [
+          {
+            "termino": "Euríbor",
+            "definicion": "El tipo de interés al que se prestan dinero los bancos europeos. Es la referencia de casi todas las hipotecas variables en España."
+          },
+          {
+            "termino": "Revisión de la hipoteca",
+            "definicion": "El momento (cada seis o doce meses) en que el banco recalcula tu cuota con el euríbor del momento."
+          }
+        ],
+        "ahora": "El dato oficial del Banco de España, hoy a las 14:30."
+      },
+      "fuentes": [
+        {
+          "nombre": "Rankia: noviembre cierra en máximos desde 2024",
+          "url": "https://www.rankia.com/blog/mejores-hipotecas/7573287-euribor-hoy-1-diciembre-2026"
+        },
+        {
+          "nombre": "Hoy Aragón: el máximo del año",
+          "url": "https://www.hoyaragon.es/bolsillo/euribor-noviembre-331-1031-euros-hipoteca-aragon/20261130085956154336.html"
+        },
+        {
+          "nombre": "HelpMyCash: valores diarios",
+          "url": "https://www.helpmycash.com/hipotecas/euribor-actual/"
+        }
+      ]
+    },
+    {
+      "tema": "Mercados",
+      "titulo": "El Ibex cierra casi plano tras las elecciones",
+      "cifra": {
+        "valor": "+0,04%",
+        "texto": "variación del Ibex 35 el lunes"
+      },
+      "resumen": "El Ibex 35 empezó el lunes subiendo más del 1,5% tras conocerse los resultados del 29N, pero se fue desinflando y cerró con +0,04%, en 19.384,1 puntos. En noviembre ha subido un 3,97% y en lo que va de año, un 12,05%.",
+      "porque": "muestra cómo reciben los inversores el resultado electoral.",
+      "teAfecta": "Si tienes un fondo indexado al Ibex, las elecciones apenas lo han movido; en el año acumulas una subida de alrededor del 12%.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Los que más subieron. Puig, Repsol e Indra. Los que más bajaron: Telefónica e Inditex.",
+          "Un dato histórico. Según El Nacional, en los últimos 30 años solo dos de las once elecciones generales han sido seguidas de un cierre positivo del Ibex.",
+          "Fuera de España. El petróleo superó los 92 dólares por barril y el índice surcoreano Kospi subió un 6,21%."
+        ],
+        "claves": [
+          "19.384,1 puntos",
+          "+3,97% en noviembre",
+          "+12,05% en el año"
+        ],
+        "glosario": [
+          {
+            "termino": "Ibex 35",
+            "definicion": "El índice que agrupa a las 35 empresas con más peso de la Bolsa española."
+          },
+          {
+            "termino": "Recoger beneficios",
+            "definicion": "Vender acciones después de una subida para asegurar la ganancia, lo que frena el alza."
+          }
+        ],
+        "ahora": "La sesión de hoy, con el dato del euríbor oficial."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): el cierre",
+          "url": "https://www.infobae.com/espana/agencias/2026/11/30/la-bolsa-espanola-cierra-practicamente-plana-004-tras-las-elecciones-generales/"
+        },
+        {
+          "nombre": "Valencia Noticias: valores destacados",
+          "url": "https://valencianoticias.com/el-ibex-35-enfria-su-euforia-inicial-tras-las-elecciones-del-29n/"
+        },
+        {
+          "nombre": "El Nacional: el Ibex tras las elecciones",
+          "url": "https://www.elnacional.cat/oneconomia/es/mercados/ibex-35-ignora-resultado-electoral-cierra-plano-cerca-19400-puntos_1733594_102.html"
+        },
+        {
+          "nombre": "El Folio: las bolsas del mundo",
+          "url": "https://elfolio.es/bolsa-30-noviembre-2026-ibex-35-europa-wall-street-asia/"
+        },
+        {
+          "nombre": "DiarioFinanciero: el petróleo",
+          "url": "https://diariofinanciero.com/el-ibex-35-cierra-plano-al-borde-de-los-19-400-puntos"
+        }
+      ]
+    },
+    {
+      "tema": "Cuentas públicas",
+      "titulo": "Sin Presupuestos nuevos hasta que haya Gobierno",
+      "cifra": {
+        "valor": "0",
+        "texto": "proyectos de Presupuestos que puede presentar un Gobierno en funciones"
+      },
+      "resumen": "La Ley del Gobierno prohíbe a un Gobierno en funciones aprobar el proyecto de Presupuestos. Así que los de 2027 tendrán que esperar al próximo Gobierno. Mientras, la Constitución prevé que se prorroguen automáticamente los últimos aprobados.",
+      "porque": "los Presupuestos deciden cuánto se gasta en pensiones, sueldos públicos, becas o infraestructuras.",
+      "teAfecta": "Las partidas que dependen de los Presupuestos se mantienen como estaban hasta que se aprueben unos nuevos; las medidas nuevas tienen que esperar.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Qué es una prórroga. Si el 1 de enero no hay Presupuestos nuevos, siguen valiendo los anteriores, con las mismas cantidades.",
+          "Cuándo podrían llegar. Después de la investidura, el nuevo Gobierno tiene que elaborarlos y el Congreso, aprobarlos. Suele llevar meses."
+        ],
+        "claves": [
+          "Prohibido en funciones",
+          "Prórroga automática",
+          "Esperan al nuevo Gobierno"
+        ],
+        "glosario": [
+          {
+            "termino": "Presupuestos Generales del Estado",
+            "definicion": "La ley que fija cada año cuánto ingresa y cuánto gasta el Estado y en qué."
+          },
+          {
+            "termino": "Gobierno en funciones",
+            "definicion": "El Gobierno que sigue tras unas elecciones hasta que toma posesión el nuevo, con poderes limitados."
+          }
+        ],
+        "ahora": "La investidura del próximo presidente."
+      },
+      "fuentes": [
+        {
+          "nombre": "BOE: Ley del Gobierno, artículo 21",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336"
+        },
+        {
+          "nombre": "BOE: Constitución, artículo 134",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+        }
+      ]
+    },
+    {
+      "tema": "Mundo",
+      "titulo": "La industria china crece, pero al menor ritmo en tres meses",
+      "cifra": {
+        "valor": "51,6",
+        "texto": "PMI manufacturero de China en noviembre"
+      },
+      "resumen": "La actividad de las fábricas chinas siguió creciendo en noviembre por duodécimo mes seguido, pero el índice PMI bajó de 52 a 51,6 puntos, su nivel más bajo en tres meses, por una demanda y unos precios más moderados, según la consultora RatingDog.",
+      "porque": "China es la gran fábrica del mundo: si se frena, se nota en los precios y en las exportaciones de otros países.",
+      "teAfecta": "De forma indirecta: muchos productos que compras se fabrican en China o llevan piezas chinas.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Cómo se lee. Por encima de 50, la industria crece; por debajo, se contrae. 51,6 es crecimiento, pero más lento."
+        ],
+        "claves": [
+          "51,6 puntos",
+          "12 meses creciendo",
+          "Mínimo en tres meses"
+        ],
+        "glosario": [
+          {
+            "termino": "PMI",
+            "definicion": "Un índice que sale de encuestas a directores de compras de empresas. Por encima de 50 indica crecimiento."
+          }
+        ],
+        "ahora": "El PMI de los servicios en China, en los próximos días."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): la industria china",
+          "url": "https://www.infobae.com/america/agencias/2026/12/01/consultora-manufactura-china-tiene-un-2026-de-expansion-pero-al-peor-ritmo-en-tres-meses/"
+        }
+      ]
+    },
+    {
+      "tema": "Agenda",
+      "titulo": "Mañana, el paro de noviembre",
+      "cifra": {
+        "valor": "2.422.633",
+        "texto": "parados registrados en octubre"
+      },
+      "resumen": "Mañana miércoles se publican el paro registrado y la afiliación a la Seguridad Social de noviembre. En octubre, el paro subió en 43.128 personas, hasta 2.422.633, y la afiliación superó los 22,6 millones, en parte por la regularización de inmigrantes.",
+      "porque": "es el primer termómetro del empleo de cada mes.",
+      "teAfecta": "Si buscas trabajo, noviembre suele ser un mes flojo por el fin de la temporada turística.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Hoy. El Banco de España confirma el euríbor a las 14:30 y las patronales del automóvil publican las ventas de coches de noviembre."
+        ],
+        "claves": [
+          "Paro: mañana",
+          "Euríbor oficial: hoy",
+          "Ventas de coches: hoy"
+        ],
+        "glosario": [
+          {
+            "termino": "Paro registrado",
+            "definicion": "Las personas apuntadas como demandantes de empleo en las oficinas públicas. No es lo mismo que la tasa de paro de la EPA."
+          }
+        ],
+        "ahora": "Los datos de mañana."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Salto: los datos de octubre",
+          "url": "https://www.elsaltodiario.com/desempleo/afiliacion-bate-nuevo-record-octubre-impulsado-regularizacion-paro-sube-43-128-personas"
+        },
+        {
+          "nombre": "EFE (vía Infobae): agenda del martes",
+          "url": "https://www.infobae.com/espana/agencias/2026/11/30/temas-del-dia-de-efe-espana-del-martes-1-de-diciembre-de-2026/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,393 @@
+{
+  "fecha": "2026-12-01",
+  "numero": 19,
+  "minutos": 5,
+  "titular": "Sánchez deja también el escaño, Vox pone condiciones a Feijóo y el euríbor cierra su mes más caro del año.",
+  "entradilla": "El día después del día después: el PSOE prepara su gestora, PP y Vox empiezan a medirse y el Gobierno sigue en funciones. Además, el euríbor, la carrera por dirigir la ONU y el Barça-Atlético de mañana.",
+  "dato": {
+    "seccion": "sociedad",
+    "cifra": "3.263",
+    "frase": "nuevos diagnósticos de VIH se notificaron en España en 2025, un 2,3% menos que el año anterior.",
+    "detalle": "Son datos provisionales del Ministerio de Sanidad. Casi la mitad se detectan tarde. Hoy es el Día Mundial del Sida. Fuente: Sanidad, vía Qué!."
+  },
+  "noticias": [
+    {
+      "seccion": "espana",
+      "titulo": "Sánchez deja también el escaño y el PSOE elegirá su gestora el sábado",
+      "partidos": [
+        "psoe"
+      ],
+      "resumen": "Además de la secretaría general del PSOE, Pedro Sánchez renunció ayer a la presidencia de la Internacional Socialista y no recogerá su acta de diputado por Madrid, según Estrella Digital. El Comité Federal del partido se reunirá previsiblemente el sábado 5 para nombrar la gestora que dirigirá el PSOE hasta después de las elecciones de mayo de 2027.",
+      "porque": "la gestora llevará el partido mientras se decide el sucesor y la posición del PSOE ante la investidura.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Quién la propone. La secretaria de Organización, Rebeca Torró, hablará con todas las federaciones y llevará una propuesta a la Ejecutiva. Después la tiene que ratificar el Comité Federal, el máximo órgano entre congresos.",
+          "Quién podría presidirla. Según El Constitucional, Patxi López gana peso para dirigirla. Para la sucesión, algunos medios citan nombres como Salvador Illa, Emiliano García-Page o Félix Bolaños, pero ninguno se ha postulado.",
+          "En el Gobierno, nada cambia de momento. Sánchez sigue como presidente en funciones y hoy preside el Consejo de Ministros."
+        ],
+        "claves": [
+          "Sin escaño ni Internacional Socialista",
+          "Comité Federal: sábado 5",
+          "Gestora hasta mayo de 2027"
+        ],
+        "ahora": "La propuesta de gestora de Rebeca Torró."
+      },
+      "fuentes": [
+        {
+          "nombre": "Estrella Digital: gestora y sucesión",
+          "url": "https://www.estrelladigital.es/espana/quien-dirigira-psoe-dimision-sanchez-gestora-sucesores-illa-garcia-page-bolanos/20261130145708454372.html"
+        },
+        {
+          "nombre": "Teleprensa: Comité Federal el sábado",
+          "url": "https://www.teleprensa.com/nacional-3/psoe-baraja-celebrar-comite-federal-sabado-elegir-nueva-gestora/202611301222272571455.html"
+        },
+        {
+          "nombre": "El Constitucional: quién puede presidir la gestora",
+          "url": "https://www.elconstitucional.es/es/nacional/patxi-lopez-gana-peso-dirigir-gestora-psoe-dimision-sanchez-ferraz-busca-acuerdo-con-federaciones-antes-comite-federal_10991_102.html"
+        },
+        {
+          "nombre": "El Diario de Madrid: Sánchez deja la secretaría general",
+          "url": "https://www.eldiariodemadrid.es/politica/pedro-sanchez-deja-secretaria-general-psoe-elecciones-29n-2026/20261130114529148364.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-01-silla.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "Vox pone condiciones a Feijóo, pero no aclara si quiere entrar en el Gobierno",
+      "partidos": [
+        "vox",
+        "pp"
+      ],
+      "resumen": "Santiago Abascal presentó ayer lo que llama su «programa de mínimos» para apoyar a Feijóo: «prioridad nacional, desregulación de la economía, remigración y rebajas fiscales». Sobre si Vox pedirá ministerios, dijo que «son muchas las fórmulas posibles». Hoy la Junta Directiva Nacional del PP analiza los resultados.",
+      "porque": "de esta negociación depende cómo será el próximo Gobierno: solo del PP o de coalición.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Qué es la «prioridad nacional». Según El Constitucional, Vox la define como dar preferencia a los españoles en la vivienda pública, las guarderías, las ayudas de comedor y los servicios sociales.",
+          "El primer contacto. Abascal confirmó que había hablado con Feijóo para negociar «pronto». Desde el PP precisaron que fue solo un intercambio de felicitaciones, según El Folio.",
+          "Hoy en Génova. La Junta Directiva Nacional del PP se reúne a las 12:00 con Aznar y Rajoy, según El Folio."
+        ],
+        "claves": [
+          "«Programa de mínimos» de Vox",
+          "¿Coalición? Sin aclarar",
+          "Junta Directiva del PP, hoy"
+        ],
+        "ahora": "Qué dice Feijóo ante la Junta Directiva."
+      },
+      "fuentes": [
+        {
+          "nombre": "elDiario.es: el «programa de mínimos» de Vox",
+          "url": "https://www.eldiario.es/politica/abascal-evita-desvelar-si-pedira-entrar-gobierno-reclama-feijoo-prioridad-nacional-remigracion-rebajas-fiscales_1_13705192.html"
+        },
+        {
+          "nombre": "El Constitucional: qué es la «prioridad nacional»",
+          "url": "https://www.elconstitucional.es/es/nacional/abascal-exige-feijoo-prioridad-nacional-remigracion-rebajas-fiscales-29n-evita-aclarar-si-ultraderecha-vox-pedira-entrar-en-gobierno_10954_102.html"
+        },
+        {
+          "nombre": "infoLibre: Abascal no entra en hipótesis",
+          "url": "https://www.infolibre.es/politica/tres-escenarios-vox-29n-gobernar-condicionar-feijoo-entrar-abascal_1_2241593.html"
+        },
+        {
+          "nombre": "El Folio: Feijóo reúne al PP",
+          "url": "https://elfolio.es/feijoo-reune-al-pp-tras-el-29n-para-negociar-con-vox/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-01-mesa.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "Qué puede hacer un Gobierno en funciones (y qué no)",
+      "partidos": [],
+      "resumen": "Desde las elecciones, el Gobierno de Sánchez está en funciones. La Ley del Gobierno lo limita al «despacho ordinario de los asuntos públicos»: puede seguir gestionando el día a día, pero no puede aprobar los Presupuestos ni presentar proyectos de ley al Congreso.",
+      "porque": "durante semanas, quizá meses, habrá un Gobierno que no puede tomar grandes decisiones nuevas.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Lo que sí puede. Reunir al Consejo de Ministros, como hoy, llevar la gestión ordinaria y, solo si hay urgencia o interés general justificados, tomar otras medidas.",
+          "Lo que no puede. Aprobar el proyecto de Presupuestos, presentar proyectos de ley, plantear una cuestión de confianza o proponer al Rey disolver las Cortes.",
+          "Hasta cuándo. Hasta que tome posesión el nuevo presidente, después de la investidura."
+        ],
+        "claves": [
+          "Solo gestión ordinaria",
+          "Sin Presupuestos ni leyes",
+          "Hasta la investidura"
+        ],
+        "ahora": "La rueda de prensa del Consejo de Ministros, hoy."
+      },
+      "fuentes": [
+        {
+          "nombre": "BOE: Ley del Gobierno, artículo 21",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336"
+        },
+        {
+          "nombre": "EFE (vía Infobae): agenda del martes",
+          "url": "https://www.infobae.com/espana/agencias/2026/11/30/martes-1-de-diciembre-de-2026/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-01-reloj-arena.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "El euríbor cierra noviembre en el 3,314%, su mes más caro del año",
+      "partidos": [],
+      "resumen": "La media del euríbor a 12 meses, el índice al que están ligadas la mayoría de las hipotecas variables, quedó en noviembre en el 3,314%. Es la más alta desde julio de 2024 y 1,097 puntos más que hace un año. El Banco de España lo confirma hoy.",
+      "porque": "las hipotecas que se revisen ahora subirán de cuota.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Cuánto más se paga. Según los cálculos de Rankia, una hipoteca media que se revise ahora con la referencia anual pagará unos 98 euros más al mes.",
+          "El máximo del año. El dato diario más alto de 2026 se marcó el 24 de noviembre, con un 3,376%.",
+          "Por qué sube. Según Rankia, el mercado da por hecho que el BCE volverá a subir los tipos de interés."
+        ],
+        "claves": [
+          "3,314% de media",
+          "+1,097 puntos en un año",
+          "Unos 98 €/mes más"
+        ],
+        "ahora": "El dato oficial del Banco de España, a las 14:30."
+      },
+      "fuentes": [
+        {
+          "nombre": "Rankia: noviembre cierra en máximos desde 2024",
+          "url": "https://www.rankia.com/blog/mejores-hipotecas/7573287-euribor-hoy-1-diciembre-2026"
+        },
+        {
+          "nombre": "Hoy Aragón: el máximo del año",
+          "url": "https://www.hoyaragon.es/bolsillo/euribor-noviembre-331-1031-euros-hipoteca-aragon/20261130085956154336.html"
+        },
+        {
+          "nombre": "Rankia: el BCE prepara otra subida",
+          "url": "https://www.rankia.com/blog/mejores-hipotecas/7555429-euribor-hoy-18-noviembre-2026"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-01-casa.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "La Bolsa apenas se mueve tras las elecciones",
+      "partidos": [],
+      "resumen": "El Ibex 35 abrió ayer con subidas de más del 1,5% tras conocerse los resultados, pero fue perdiendo fuerza y cerró casi plano: +0,04%, en 19.384,1 puntos. Cierra noviembre con una subida del 3,97% y gana un 12,05% en el año.",
+      "porque": "es la primera reacción de los mercados al resultado del 29N.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Quién subió y quién bajó. Puig, Repsol e Indra lideraron las ganancias; Telefónica e Inditex, las caídas.",
+          "Un dato curioso. En los últimos 30 años, es solo la segunda vez en once elecciones generales que el Ibex cierra en positivo el día después, según El Nacional.",
+          "El petróleo. El crudo superó los 92 dólares por el conflicto en Oriente Próximo."
+        ],
+        "claves": [
+          "+0,04%",
+          "19.384,1 puntos",
+          "+12,05% en 2026"
+        ],
+        "ahora": "Más detalles en la edición de economía."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): el cierre",
+          "url": "https://www.infobae.com/espana/agencias/2026/11/30/la-bolsa-espanola-cierra-practicamente-plana-004-tras-las-elecciones-generales/"
+        },
+        {
+          "nombre": "Valencia Noticias: valores destacados",
+          "url": "https://valencianoticias.com/el-ibex-35-enfria-su-euforia-inicial-tras-las-elecciones-del-29n/"
+        },
+        {
+          "nombre": "El Nacional: el Ibex tras las elecciones",
+          "url": "https://www.elnacional.cat/oneconomia/es/mercados/ibex-35-ignora-resultado-electoral-cierra-plano-cerca-19400-puntos_1733594_102.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-01-bolsa.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "Netanyahu llama a protestar contra un Gobierno sin él en Israel",
+      "partidos": [],
+      "resumen": "El primer ministro israelí en funciones, Benjamín Netanyahu, ha convocado hoy a las 19:30 (18:30 en España) una manifestación frente a la Knéset. Protesta contra la «locura» de la oposición, a la que acusa de ceder ante los partidos árabes para formar Gobierno.",
+      "porque": "la oposición intenta formar un Gobierno sin Netanyahu que dependería del apoyo de partidos árabes.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Quién intenta formar Gobierno. Gadi Eisenkot, líder del partido centrista Yashar, que rechazó las condiciones del Likud de Netanyahu. Tiene hasta el domingo, ampliable hasta el 20 de diciembre.",
+          "Qué podría pasar. Según los medios israelíes, Eisenkot podría intentar un Gobierno en minoría con el apoyo de partidos árabes.",
+          "La reacción. El líder de la Lista Conjunta, Yusef Jabarin, acusó a Netanyahu de convocar una protesta «de odio y racismo»."
+        ],
+        "claves": [
+          "Manifestación hoy, 18:30 en España",
+          "Plazo de Eisenkot: domingo",
+          "Ampliable al 20 de diciembre"
+        ],
+        "ahora": "Si Eisenkot logra los apoyos antes del domingo."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Unitel): la convocatoria",
+          "url": "https://unitel.bo/noticias/agencias/netanyahu-convoca-una-manifestacion-frente-a-la-kneset-contra-la-locura-de-la-oposicion-DP25193167"
+        },
+        {
+          "nombre": "Demócrata: la reacción de la Lista Conjunta",
+          "url": "https://www.democrata.es/internacional/netanyahu-insta-a-protestar-en-la-kneset-contra-un-gobierno-respaldado-por-partidos-arabes-israelies/"
+        },
+        {
+          "nombre": "El Nuevo Diario: el mensaje de Netanyahu",
+          "url": "https://elnuevodiario.com.do/netanyahu-convoca-una-manifestacion-frente-a-la-kneset-contra-la-locura-de-la-oposicion/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-01-megafono.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "Rebeca Grynspan lidera la carrera para dirigir la ONU, pero tiene dos vetos",
+      "partidos": [],
+      "resumen": "La costarricense Rebeca Grynspan, que dirige la agencia de la ONU para comercio y desarrollo (UNCTAD), volvió a ser ayer la candidata más votada en el décimo sondeo informal del Consejo de Seguridad: 11 votos a favor y 4 en contra. Pero dos de los votos en contra son de miembros permanentes, con derecho a veto.",
+      "porque": "el sucesor de António Guterres debe estar elegido antes de que termine su mandato, el 31 de diciembre.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Cómo se elige. El Consejo de Seguridad recomienda un nombre y la Asamblea General lo ratifica. Cualquiera de los cinco miembros permanentes (EE UU, Rusia, China, Francia y Reino Unido) puede bloquearlo.",
+          "Su relación con España. Grynspan dirigió desde Madrid la Secretaría General Iberoamericana entre 2014 y 2021.",
+          "El contexto. América Latina reclama el puesto por turno geográfico y muchos países quieren que por primera vez lo ocupe una mujer."
+        ],
+        "claves": [
+          "11 a favor, 4 en contra",
+          "Dos vetos",
+          "Guterres se va el 31 de diciembre"
+        ],
+        "ahora": "Diciembre es el último mes para que el Consejo proponga un nombre."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Unitel): el décimo sondeo",
+          "url": "https://unitel.bo/noticias/agencias/grynspan-continua-al-frente-de-la-carrera-por-la-onu-pero-sigue-sin-haber-consenso-NP25196821"
+        },
+        {
+          "nombre": "Infobae: los vetos",
+          "url": "https://www.infobae.com/costa-rica/2026/12/01/rebeca-grynspan-vuelve-a-liderar-votacion-para-dirigir-la-onu-pero-dos-potencias-mundiales-mantienen-bloqueada-su-candidatura/"
+        },
+        {
+          "nombre": "Moncloa.com: su paso por Madrid",
+          "url": "https://www.moncloa.com/2026/11/20/secretario-general-onu-votacion-consejo-seguridad-3471428"
+        },
+        {
+          "nombre": "El Nacional: la batalla por la ONU",
+          "url": "https://www.elnacional.cat/es/internacional/onu-sin-relieve-batalla-grandes-potencias-proximo-secretario-general_1731128_102.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-01-globo.svg"
+    },
+    {
+      "seccion": "sociedad",
+      "titulo": "Día Mundial del Sida: bajan los diagnósticos, pero la mitad llegan tarde",
+      "partidos": [],
+      "resumen": "España notificó 3.263 nuevos diagnósticos de VIH en 2025, un 2,3% menos que en 2024, según datos provisionales de Sanidad. Casi la mitad se detectan tarde, cuando el virus ya ha avanzado. Hoy, Día Mundial del Sida, ONUSIDA centra su campaña en el acceso a la prevención y el tratamiento.",
+      "porque": "detectar el VIH a tiempo permite tratarlo y evita que se transmita.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "En el mundo. Desde 2010, las nuevas infecciones han bajado un 42% y las muertes un 57%, según ONUSIDA. Pero una encuesta de 2026 a 79 organizaciones de 47 países detectó una caída del 50% en la distribución de la PrEP, el tratamiento que previene la infección.",
+          "En España. Unas 150.000 personas viven con el VIH. La tasa de nuevos diagnósticos sigue por encima de la media de la UE.",
+          "Qué hacer. La prueba es gratuita y confidencial en centros de salud y en muchas ONG."
+        ],
+        "claves": [
+          "3.263 diagnósticos (−2,3%)",
+          "Casi la mitad, tardíos",
+          "PrEP: −50% de distribución"
+        ],
+        "ahora": "El acto del Ministerio de Sanidad, hoy a las 11:00."
+      },
+      "fuentes": [
+        {
+          "nombre": "Qué!: los datos de 2025",
+          "url": "https://www.que.es/2026/11/06/diagnosticos-vih-espana-casos/"
+        },
+        {
+          "nombre": "ONUSIDA: Día Mundial del Sida 2026",
+          "url": "https://www.unaids.org/es/2026-world-aids-day_es"
+        },
+        {
+          "nombre": "Sanidad: datos de 2024",
+          "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6802"
+        },
+        {
+          "nombre": "RTVC: personas que viven con el VIH",
+          "url": "https://rtvc.es/dia-mundial-del-sida-01-diciembre-2025/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-01-lazo.svg"
+    },
+    {
+      "seccion": "ciencia",
+      "titulo": "Una planta de tabaco fabrica uno de los fármacos más usados contra el cáncer",
+      "partidos": [],
+      "resumen": "Investigadores de la Universidad de Copenhague han conseguido que una planta de tabaco produzca paclitaxel, un fármaco contra el cáncer de mama, ovario y pulmón que se obtiene de la corteza del tejo. Le introdujeron más de 20 genes del tejo. El estudio se publica en Nature Chemical Biology.",
+      "porque": "podría abaratar un medicamento caro y difícil de fabricar.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Cuánto produce. Según los autores, cantidades comparables a las que tiene la corteza del tejo.",
+          "Lo que falta. Integrar los genes de forma permanente en la planta para poder cultivarla en invernaderos. Antes de producirlo a escala industrial hace falta más investigación."
+        ],
+        "claves": [
+          "Paclitaxel",
+          "Más de 20 genes del tejo",
+          "Aún no es industrial"
+        ],
+        "ahora": "Los siguientes pasos para cultivarla a gran escala."
+      },
+      "fuentes": [
+        {
+          "nombre": "La Cara Buena del Mundo: el estudio",
+          "url": "https://lacarabuenadelmundo.com/descubren-que-una-planta-de-tabaco-puede-producir-uno-de-los-farmacos-mas-importantes-contra-el-cancer/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-01-planta.svg"
+    },
+    {
+      "seccion": "deportes",
+      "titulo": "Barça-Atlético, el primero contra el segundo, mañana en el Camp Nou",
+      "partidos": [],
+      "resumen": "El Barcelona, líder de LaLiga con 39 puntos, recibe mañana miércoles a las 21:30 al Atlético de Madrid, segundo con 34, en un partido adelantado de la jornada 23. El Real Madrid es tercero con 33.",
+      "porque": "si gana el Barça, se escapa a ocho puntos; si gana el Atlético, la Liga se aprieta.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Cómo llegan. El Barça ganó 5-1 al Deportivo el fin de semana y solo ha perdido un partido en 14 jornadas. El Atlético viene de ganar 2-3 en Elche.",
+          "La ida. El Barça ya ganó 1-2 en el Metropolitano esta temporada."
+        ],
+        "claves": [
+          "39 vs 34 puntos",
+          "Jornada 23 adelantada",
+          "Miércoles, Camp Nou"
+        ],
+        "ahora": "La rueda de prensa de Flick, hoy."
+      },
+      "fuentes": [
+        {
+          "nombre": "LaLiga: clasificación",
+          "url": "https://www.laliga.com/laliga-easports/clasificacion"
+        },
+        {
+          "nombre": "DSN: la tabla tras la jornada 14",
+          "url": "https://dsn.pe/tabla-de-posiciones-de-laliga-hoy-barcelona-amplia-su-ventaja-real-madrid-cae-al-tercer-puesto-y-se-enciende-el-descenso/"
+        },
+        {
+          "nombre": "FC Barcelona: clasificación y resultados",
+          "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/clasificacion"
+        },
+        {
+          "nombre": "DirecTV Sports: la previa",
+          "url": "https://www.directvsports.com/futbol/barcelona-vs.-atletico-de-madrid-todo-lo-que-tenes-que-saber-del-duelo-de-la-liga-20261129-0013.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-01-balon.svg"
+    }
+  ],
+  "bulo": {
+    "titulo": "«Rufián votó al revés: metió la papeleta del Senado en la urna del Congreso y anuló su voto»",
+    "texto": "Falso. El vídeo está manipulado y lo publicó una cuenta que se define como «parodia». Las grabaciones del momento en su colegio de Badalona, como una difundida por Europa Press, muestran que Rufián metió cada papeleta en la urna correcta. Él mismo respondió con una foto votando.",
+    "verificador": "Maldita.es",
+    "url": "https://maldita.es/desinfo/20261130/un-video-muestra-a-gabriel-rufian-diputado-de-erc-votar-con-los-sobres-del-senado-y-del-congreso-intercambiados-y-emitir-votos-nulos/",
+    "nota": "Antes de compartir un vídeo llamativo, mira quién lo publicó: muchas cuentas de humor avisan en su perfil de que son parodia."
+  }
+}
