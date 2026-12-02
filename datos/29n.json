@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01",
+  "actualizado": "2026-12-02",
   "votacion": "2026-11-29T09:00:00+01:00",
   "porque": {
     "titulo": "Por qué votamos ahora",
@@ -866,6 +866,30 @@
     }
   },
   "diario": [
+    {
+      "fecha": "2026-12-02",
+      "titulo": "Feijóo pide «humildad» y promete un Gobierno estable",
+      "partidos": [
+        "pp",
+        "vox",
+        "psoe"
+      ],
+      "texto": "Ante la Junta Directiva Nacional del PP, Feijóo dijo que desde hoy sus votos «son cero», prometió un Gobierno «estable» y gobernar «para todos», sin mencionar a Vox ni aclarar si gobernará en solitario o en coalición. El PSOE descarta facilitar su investidura.",
+      "fuentes": [
+        {
+          "nombre": "El Español: «Desde hoy nuestros votos son cero»",
+          "url": "https://www.elespanol.com/espana/politica/20261201/feijoo-cero-votos-hoy-empezamos-ganarnos-confianza-reciben-dudas/1003744479152_0.html"
+        },
+        {
+          "nombre": "El Cotidiano: la fórmula, abierta",
+          "url": "https://elcotidiano.es/feijoo-gobierno-estable-negociacion-vox-1-diciembre-2026/"
+        },
+        {
+          "nombre": "Infobae: la jornada en directo",
+          "url": "https://www.infobae.com/espana/2026/12/01/primer-discurso-de-feijoo-tras-el-29-n-en-directo-ultima-hora-de-la-negociacion-entre-pp-y-vox-y-la-dimision-de-pedro-sanchez-del-psoe/"
+        }
+      ]
+    },
     {
       "fecha": "2026-12-01",
       "titulo": "El día después: gestora en el PSOE y condiciones de Vox",

@@ -1,0 +1,319 @@
+{
+  "fecha": "2026-12-02",
+  "numero": 20,
+  "minutos": 5,
+  "titular": "Muere Warren Buffett, el inversor más famoso del mundo. Y Feijóo avisa a su partido: «Desde hoy, nuestros votos son cero».",
+  "entradilla": "Hoy, especial Buffett: quién era, qué pasa con su fortuna y qué ideas suyas siguen sirviendo. Además, el primer discurso de Feijóo tras el 29N, el paro de noviembre y el Barça-Atlético de esta noche.",
+  "dato": {
+    "seccion": "economia",
+    "cifra": "72.000 M$",
+    "frase": "es lo que Warren Buffett donó en vida, según Forbes: probablemente más que ningún otro filántropo de la historia.",
+    "detalle": "Casi toda su fortuna restante, unos 157.500 millones de dólares, irá también a fundaciones. Fuente: Forbes."
+  },
+  "noticias": [
+    {
+      "seccion": "economia",
+      "titulo": "Muere Warren Buffett, el «Oráculo de Omaha», a los 96 años",
+      "partidos": [],
+      "resumen": "Warren Buffett, considerado uno de los mejores inversores de la historia, murió ayer «en paz» a los 96 años, según anunció Berkshire Hathaway, el conglomerado que dirigió durante seis décadas. No se ha informado de la causa. Era la séptima persona más rica del mundo, con unos 157.500 millones de dólares, según Forbes.",
+      "porque": "cambió la forma de invertir de millones de personas y donó más dinero que casi nadie en la historia.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "De dónde salió. Nació en Omaha (Nebraska) en 1930, en plena Gran Depresión. Empezó a comprar acciones de Berkshire Hathaway, una fábrica textil en declive de Nueva Inglaterra, en 1962, y tomó el control en 1965.",
+          "Qué construyó. Convirtió aquella textil en un gigante que hoy vale unos 1,2 billones de dólares. Compró aseguradoras como GEICO y usó su dinero para invertir en empresas como Coca-Cola, American Express o Apple.",
+          "Cómo vivía. Siguió viviendo en la casa que compró en 1958 por 31.500 dólares, conducía un Cadillac modesto y desayunaba en McDonald's, según Forbes.",
+          "Las reacciones. «Hoy, nuestra familia perdió a un padre, abuelo y bisabuelo», dijo su hijo Howard Buffett, que preside Berkshire. Bill Gates se declaró «desconsolado»."
+        ],
+        "claves": [
+          "96 años",
+          "Seis décadas al frente de Berkshire",
+          "157.500 M$ de fortuna"
+        ],
+        "ahora": "La primera sesión de Wall Street sin Buffett."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Yahoo): el comunicado de Berkshire",
+          "url": "https://es-us.noticias.yahoo.com/muere-warren-buffett-exdirector-ejecutivo-001235665.html"
+        },
+        {
+          "nombre": "AP (vía Yahoo): de una textil a Berkshire",
+          "url": "https://es-us.noticias.yahoo.com/muere-legendario-inversionista-estadounidense-warren-235000420.html"
+        },
+        {
+          "nombre": "BBC (vía Yahoo): las reacciones",
+          "url": "https://es-us.noticias.yahoo.com/muere-reconocido-inversor-fil%C3%A1ntropo-estadounidense-233422546.html"
+        },
+        {
+          "nombre": "Forbes: su fortuna y su legado",
+          "url": "https://forbes.es/obituario/1078888/muere-warren-buffett-96-anos-millonario-legado"
+        },
+        {
+          "nombre": "El Folio: así levantó Berkshire",
+          "url": "https://elfolio.es/muere-warren-buffett-a-los-96-anos-el-oraculo-de-omaha/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-02-teletipo.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "Qué pasa ahora con Berkshire y con su fortuna",
+      "partidos": [],
+      "resumen": "En la empresa no cambia nada de inmediato: Greg Abel es consejero delegado desde el 1 de enero de 2026 y Howard Buffett preside el consejo desde septiembre. Sus acciones, valoradas en unos 156.600 millones de dólares, irán a cuatro fundaciones familiares antes del 31 de diciembre de 2034.",
+      "porque": "es uno de los mayores paquetes de acciones de Berkshire: qué se haga con él importa a todo el mercado.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "En Bolsa. Las acciones de clase B de Berkshire cayeron alrededor de un 1% en la negociación posterior al cierre del martes. Cuando anunció su retirada, en mayo de 2025, las de clase A bajaron un 4,9% en una sesión.",
+          "La «prima Buffett». Los analistas debaten si los inversores seguirán pagando un extra por las acciones de Berkshire sin él.",
+          "Su última donación. El 16 de noviembre convirtió 6.150 acciones de clase A en 9.225.000 de clase B y las donó a cuatro fundaciones. Greg Abel escribió que confía en que sus hijos usarán esa riqueza «para beneficiar a la humanidad».",
+          "Dinero en caja. Berkshire tiene más de 350.000 millones de dólares en efectivo para invertir."
+        ],
+        "claves": [
+          "Greg Abel, CEO",
+          "Acciones a 4 fundaciones",
+          "Plazo: 2034"
+        ],
+        "ahora": "Cómo cotiza hoy Berkshire en su primera sesión completa sin Buffett."
+      },
+      "fuentes": [
+        {
+          "nombre": "Yahoo Finanzas: la «prima Buffett»",
+          "url": "https://es.finance.yahoo.com/noticias/warren-buffett-muere-96-a%C3%B1os-005509128.html"
+        },
+        {
+          "nombre": "Rankia: qué pasa con las acciones",
+          "url": "https://www.rankia.cl/blog/analisis-ipsa/7574651-muere-warren-buffett-96-anos-que-pasa-ahora-acciones-berkshire-hathaway"
+        },
+        {
+          "nombre": "El Cronista: quién se queda con su fortuna",
+          "url": "https://www.cronista.com/finanzas-mercados/la-herencia-de-warren-buffett-quien-se-queda-con-su-fortuna-y-como-impacta-la-sucesion-en-berkshire/"
+        },
+        {
+          "nombre": "Startup Fortune: la reacción de la acción",
+          "url": "https://startupfortune.com/berkshire-hathaway-shares-barely-move-after-warren-buffetts-death-at-96/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-02-herencia.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "Cinco ideas de Buffett que siguen sirviendo",
+      "partidos": [],
+      "resumen": "Más allá de su fortuna, Buffett se hizo famoso por explicar de forma sencilla cómo pensaba. Repasamos cinco de sus ideas más citadas. No son consejos de inversión: son las reglas con las que él decía guiarse.",
+      "porque": "muchas de sus frases se repiten en redes y en clase, y conviene saber de dónde salen.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "1. «Invierta en usted mismo». Para él, la mejor inversión era la que uno hace en su propia formación.",
+          "2. Mejor una empresa maravillosa a un precio justo que una empresa normal a un precio maravilloso. Es la base de la llamada inversión en valor: fijarse en el negocio, no solo en el precio.",
+          "3. Pensar a largo plazo. Fue uno de los grandes defensores de la inversión pasiva, como los fondos que replican un índice entero, frente a intentar adivinar el mercado.",
+          "4. Gastar menos de lo que ganas. Siguió viviendo en la casa que compró en 1958 y desayunaba a menudo en McDonald's.",
+          "5. Devolver la fortuna. En 2010 fundó con Bill y Melinda Gates The Giving Pledge, el compromiso de donar al menos la mitad de la fortuna. En su última carta a los accionistas escribió: «El padre tiempo siempre gana»."
+        ],
+        "claves": [
+          "Invertir en uno mismo",
+          "Largo plazo",
+          "Donar la fortuna"
+        ],
+        "ahora": "Más sobre cómo invertía, explicado desde cero, en la edición de economía."
+      },
+      "fuentes": [
+        {
+          "nombre": "Forbes: su fortuna y su legado",
+          "url": "https://forbes.es/obituario/1078888/muere-warren-buffett-96-anos-millonario-legado"
+        },
+        {
+          "nombre": "EFE (vía Yahoo): el comunicado de Berkshire",
+          "url": "https://es-us.noticias.yahoo.com/muere-warren-buffett-exdirector-ejecutivo-001235665.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-02-lecciones.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "Feijóo: «Desde hoy, nuestros votos son cero»",
+      "partidos": [
+        "pp",
+        "vox",
+        "psoe"
+      ],
+      "resumen": "En su primer discurso tras el 29N, ante la Junta Directiva Nacional del PP, Alberto Núñez Feijóo pidió a su partido ganarse la confianza «también de quienes nos reciben con dudas» y prometió un Gobierno «estable». No mencionó a Vox, cuyos votos necesita para la investidura, ni aclaró si gobernará en solitario o en coalición.",
+      "porque": "marca el tono con el que el PP afronta la negociación con Vox.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Qué dijo. «Ahora empieza lo más importante: gobernar bien y cumplir nuestra palabra». También pidió «lealtad» al Gobierno en funciones y aseguró que «ningún español honrado tiene que sentirse derrotado».",
+          "Cómo negociará. Según El Independiente de Granada, quiere cerrar primero las ideas y después los cargos.",
+          "El acto. Aznar, Rajoy y los presidentes autonómicos del PP le hicieron un pasillo de honor en Génova.",
+          "Y el PSOE. Descarta facilitar la investidura de Feijóo: «Es un debate que no existe», según recoge Infobae."
+        ],
+        "claves": [
+          "«Gobierno estable»",
+          "Sin mencionar a Vox",
+          "Primero ideas, luego cargos"
+        ],
+        "ahora": "Cuándo se sientan a negociar PP y Vox."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Español: «Desde hoy nuestros votos son cero»",
+          "url": "https://www.elespanol.com/espana/politica/20261201/feijoo-cero-votos-hoy-empezamos-ganarnos-confianza-reciben-dudas/1003744479152_0.html"
+        },
+        {
+          "nombre": "Diario de Santiago: «Gobernar bien»",
+          "url": "https://www.diariodesantiago.es/espana/feijoo-ahora-empieza-lo-mas-importante-gobernar-bien-y-cumplir-nuestra-palabra/"
+        },
+        {
+          "nombre": "El Independiente de Granada: ideas y cargos",
+          "url": "https://www.elindependientedegranada.es/politica/feijoo-apela-gobierno-estable-sin-citar-vox-que-quiere-cerrar-ideas-luego-cargos"
+        },
+        {
+          "nombre": "El Cotidiano: la fórmula, abierta",
+          "url": "https://elcotidiano.es/feijoo-gobierno-estable-negociacion-vox-1-diciembre-2026/"
+        },
+        {
+          "nombre": "Infobae: la jornada en directo",
+          "url": "https://www.infobae.com/espana/2026/12/01/primer-discurso-de-feijoo-tras-el-29-n-en-directo-ultima-hora-de-la-negociacion-entre-pp-y-vox-y-la-dimision-de-pedro-sanchez-del-psoe/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-02-contador.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "El paro baja en noviembre, pero menos que otros años",
+      "partidos": [],
+      "resumen": "El paro registrado bajó en noviembre en 4.234 personas, hasta 2.418.399. Es la cifra más baja en un mes de noviembre desde 2007, pero también el menor descenso en este mes de los últimos seis años. La afiliación a la Seguridad Social perdió 11.036 cotizantes, hasta 22,61 millones, por el fin de la temporada en la hostelería.",
+      "porque": "el mercado laboral pierde fuerza: en un año, el paro solo ha bajado en 6.562 personas.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Quién encontró trabajo. Sobre todo mujeres y jóvenes, en el comercio por el Black Friday y la campaña de Navidad. El paro bajó en 6.424 mujeres y subió en 2.190 hombres.",
+          "Los jóvenes. Aunque en noviembre bajó, el paro juvenil es un 7,6% más alto que hace un año, según El Debate.",
+          "La regularización. Aportó 54.224 afiliados en noviembre, según El Español."
+        ],
+        "claves": [
+          "Paro: 2.418.399",
+          "−4.234 en el mes",
+          "Afiliados: 22,61 millones"
+        ],
+        "ahora": "El dato de diciembre, a principios de enero."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): afiliación y paro",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/02/el-empleo-pierde-11036-afiliados-en-noviembre-mientras-el-paro-baja-en-4234-personas/"
+        },
+        {
+          "nombre": "Europa Press (vía Infobae): el menor descenso en seis años",
+          "url": "https://www.infobae.com/america/agencias/2026/12/02/el-paro-cae-en-4234-personas-en-noviembre-su-menor-descenso-en-este-mes-de-los-ultimos-seis-anos/"
+        },
+        {
+          "nombre": "Crónica del Henares: en un año",
+          "url": "https://www.cronicadelhenares.com/2026/12/afiliacion-seguridad-social-noviembre-2026-madrid.html"
+        },
+        {
+          "nombre": "El Debate: el paro juvenil",
+          "url": "https://www.eldebate.com/economia/20261202/espana-apenas-reduce-paro-6500-personas-ano-mientras-desempleo-juvenil-crece-76_487538.html"
+        },
+        {
+          "nombre": "El Español: la hostelería",
+          "url": "https://www.elespanol.com/invertia/economia/empleo/20261202/afiliacion-cae-mes-noviembre-personas-destruccion-contratos-hosteleria/1003744479945_0.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-02-maletin.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "Los ministros de Exteriores de la OTAN se reúnen hoy en Bruselas",
+      "partidos": [],
+      "resumen": "Los jefes de la diplomacia de los países de la OTAN se reúnen hoy en la sede de la Alianza, en Bruselas. En la agenda, el reparto de cargas entre aliados y reforzar la industria de defensa a ambos lados del Atlántico, con la guerra de Ucrania de fondo.",
+      "porque": "la OTAN marca cuánto gastan en defensa sus miembros, España incluida.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El contexto. Según la agenda de EFE, la reunión se produce en plena cooperación entre Rusia, Corea del Norte, China e Irán, que preocupa a los aliados.",
+          "Otra cita europea. En Bruselas, Ceuta ocupa hoy por primera vez un asiento permanente en el pleno del Comité Europeo de las Regiones, con la asistencia del rey Felipe VI."
+        ],
+        "claves": [
+          "Reparto de cargas",
+          "Industria de defensa",
+          "Ceuta, en el Comité de las Regiones"
+        ],
+        "ahora": "Las conclusiones de la reunión."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Unitel): agenda internacional",
+          "url": "https://unitel.bo/noticias/agencias/miercoles-2-de-diciembre-de-2026-2030-gmt-JH25225149"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-02-mesa-redonda.svg"
+    },
+    {
+      "seccion": "deportes",
+      "titulo": "Esta noche, Barça-Atlético: el primero contra el segundo",
+      "partidos": [],
+      "resumen": "El Barcelona, líder con 39 puntos, recibe hoy a las 21:30 al Atlético de Madrid, segundo con 34, en un partido adelantado de la jornada 23 de LaLiga. El Real Madrid es tercero con 33.",
+      "porque": "si gana el Barça, se escapa a ocho puntos; si gana el Atlético, se queda a dos.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Cómo llegan. El Barça solo ha perdido un partido en 14 jornadas y viene de golear 5-1 al Deportivo. El Atlético ganó 2-3 en Elche.",
+          "La ida. El Barça ya ganó 1-2 en el Metropolitano esta temporada."
+        ],
+        "claves": [
+          "21:30",
+          "39 vs 34 puntos",
+          "Jornada 23 adelantada"
+        ],
+        "ahora": "El resultado, mañana."
+      },
+      "fuentes": [
+        {
+          "nombre": "LaLiga: clasificación",
+          "url": "https://www.laliga.com/laliga-easports/clasificacion"
+        },
+        {
+          "nombre": "DirecTV Sports: la previa",
+          "url": "https://www.directvsports.com/futbol/barcelona-vs.-atletico-de-madrid-todo-lo-que-tenes-que-saber-del-duelo-de-la-liga-20261129-0013.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-02-noche-futbol.svg"
+    },
+    {
+      "seccion": "sociedad",
+      "titulo": "Nueva York enciende hoy el árbol de Navidad del Rockefeller Center",
+      "partidos": [],
+      "resumen": "El encendido del árbol del Rockefeller Center, en Manhattan, abre oficialmente esta noche la temporada navideña en Nueva York. Es una de las tradiciones más vistas del mundo y se retransmite en directo por televisión en Estados Unidos.",
+      "porque": "marca el arranque oficioso de la Navidad en medio mundo, y en redes.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Hora española. La ceremonia es por la tarde-noche en Nueva York, ya de madrugada en España."
+        ],
+        "claves": [
+          "Rockefeller Center",
+          "Esta noche",
+          "Temporada navideña"
+        ],
+        "ahora": "Las primeras imágenes, mañana."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Unitel): agenda del día",
+          "url": "https://unitel.bo/noticias/agencias/miercoles-2-de-diciembre-de-2026-2030-gmt-JH25225149"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-02-arbol.svg"
+    }
+  ],
+  "bulo": {
+    "titulo": "Vídeos de «trabajadores de Indra» metiendo votos en un saco o de carteros cambiando el voto de abuelas",
+    "texto": "Falso. Maldita.es identificó más de una decena de vídeos creados con inteligencia artificial que circularon en Instagram, Facebook, TikTok y X para alimentar la idea de un «pucherazo» en el voto por correo del 29N. Ninguno muestra hechos reales.",
+    "verificador": "Maldita.es",
+    "url": "https://maldita.es/investigaciones/20261007/campana-desinformacion-ia-narrativa-pucherazo-29n/",
+    "nota": "Pistas de que un vídeo es de IA: manos o textos deformados, movimientos raros y cuentas sin historial. Y si nadie más lo publica, desconfía."
+  }
+}

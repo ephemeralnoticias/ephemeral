@@ -1,0 +1,211 @@
+{
+  "fecha": "2026-12-02",
+  "numero": 12,
+  "minutos": 8,
+  "titular": "Muere Warren Buffett: quién era, qué pasa con Berkshire y cómo invertía, explicado desde cero. Además, el paro de noviembre.",
+  "entradilla": "Las noticias económicas del día, explicadas desde cero. Pulsa «Abrir» en cada una para la versión larga, con un glosario y lo que significa para tu bolsillo.",
+  "dato": {
+    "cifra": "157.500 M$",
+    "frase": "era la fortuna de Warren Buffett al morir, según Forbes: la séptima mayor del mundo.",
+    "detalle": "Casi toda irá a fundaciones. En vida ya había donado más de 72.000 millones. Fuente: Forbes."
+  },
+  "noticias": [
+    {
+      "tema": "Mercados",
+      "titulo": "Muere Warren Buffett, el inversor más famoso del mundo",
+      "cifra": {
+        "valor": "96",
+        "texto": "años tenía al morir"
+      },
+      "resumen": "Warren Buffett murió ayer a los 96 años, según Berkshire Hathaway. Convirtió una fábrica textil en declive en un conglomerado de 1,2 billones de dólares con aseguradoras, ferrocarriles, energía y participaciones en empresas como Apple o Coca-Cola.",
+      "porque": "es el inversor de referencia para millones de personas: sus cartas anuales a los accionistas se estudian en las facultades de economía.",
+      "teAfecta": "Si tienes un fondo que invierte en Bolsa estadounidense, es muy probable que lleve acciones de Berkshire.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Su método. Compraba empresas con negocios sólidos y fáciles de entender, a buen precio, y las mantenía durante años.",
+          "El «float». Las aseguradoras cobran las primas antes de pagar los siniestros. Buffett invertía ese dinero mientras tanto, y así financió buena parte del crecimiento de Berkshire."
+        ],
+        "claves": [
+          "1930-2026",
+          "Berkshire: 1,2 billones $",
+          "Seis décadas al mando"
+        ],
+        "glosario": [
+          {
+            "termino": "Conglomerado",
+            "definicion": "Una empresa que es dueña de muchos negocios distintos."
+          },
+          {
+            "termino": "Float",
+            "definicion": "El dinero que una aseguradora cobra por adelantado y que puede invertir hasta que tenga que pagar los siniestros."
+          }
+        ],
+        "ahora": "La primera sesión completa de Berkshire sin Buffett, hoy en Wall Street."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Yahoo): el comunicado",
+          "url": "https://es-us.noticias.yahoo.com/muere-warren-buffett-exdirector-ejecutivo-001235665.html"
+        },
+        {
+          "nombre": "Forbes: su legado",
+          "url": "https://forbes.es/obituario/1078888/muere-warren-buffett-96-anos-millonario-legado"
+        },
+        {
+          "nombre": "Yahoo Finanzas: la acción",
+          "url": "https://es.finance.yahoo.com/noticias/warren-buffett-muere-96-a%C3%B1os-005509128.html"
+        }
+      ]
+    },
+    {
+      "tema": "Empresas",
+      "titulo": "Qué pasa ahora con Berkshire y con sus acciones",
+      "cifra": {
+        "valor": "−1%",
+        "texto": "caída de la acción B de Berkshire tras el cierre del martes"
+      },
+      "resumen": "Las acciones de Berkshire apenas bajaron alrededor de un 1% después del cierre. La empresa ya funciona sin él: Greg Abel es consejero delegado desde enero y Howard Buffett preside el consejo desde septiembre. Sus acciones irán a cuatro fundaciones familiares antes del final de 2034.",
+      "porque": "cuándo y cómo vendan esas fundaciones las acciones puede mover la cotización durante años.",
+      "teAfecta": "Si tienes acciones de Berkshire o un fondo que las incluye, nada cambia de forma automática.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "La «prima Buffett». Es el extra que los inversores pagaban por la confianza en su criterio. El mercado vigilará si se mantiene.",
+          "La caja. Berkshire acumula más de 350.000 millones de dólares en efectivo, lo que le da margen para comprar empresas."
+        ],
+        "claves": [
+          "CEO: Greg Abel",
+          "4 fundaciones",
+          "Plazo: 2034"
+        ],
+        "glosario": [
+          {
+            "termino": "Acciones clase A y B",
+            "definicion": "Berkshire tiene dos tipos de acciones: las A, muy caras y con más votos, y las B, más baratas y pensadas para pequeños inversores."
+          },
+          {
+            "termino": "Negociación fuera de horario",
+            "definicion": "Compraventas que se hacen después del cierre oficial de la Bolsa, normalmente con menos volumen."
+          }
+        ],
+        "ahora": "Qué hacen las fundaciones con las acciones."
+      },
+      "fuentes": [
+        {
+          "nombre": "Rankia: qué pasa con las acciones",
+          "url": "https://www.rankia.cl/blog/analisis-ipsa/7574651-muere-warren-buffett-96-anos-que-pasa-ahora-acciones-berkshire-hathaway"
+        },
+        {
+          "nombre": "El Cronista: la herencia",
+          "url": "https://www.cronista.com/finanzas-mercados/la-herencia-de-warren-buffett-quien-se-queda-con-su-fortuna-y-como-impacta-la-sucesion-en-berkshire/"
+        },
+        {
+          "nombre": "Startup Fortune: la caja de Berkshire",
+          "url": "https://startupfortune.com/berkshire-hathaway-shares-barely-move-after-warren-buffetts-death-at-96/"
+        }
+      ]
+    },
+    {
+      "tema": "Aprende",
+      "titulo": "Cómo invertía Buffett, explicado desde cero",
+      "cifra": {
+        "valor": "1958",
+        "texto": "año en que compró la casa en la que vivió toda su vida, por 31.500 dólares"
+      },
+      "resumen": "Buffett popularizó la «inversión en valor»: comprar empresas buenas cuando su precio está por debajo de lo que valen y quedárselas mucho tiempo. También defendía que la mayoría de la gente invirtiera en fondos indexados baratos en lugar de intentar ganar al mercado.",
+      "porque": "son las dos ideas en las que se basan muchas apps y fondos que usan los jóvenes para empezar a invertir.",
+      "teAfecta": "Entender estas ideas te ayuda a distinguir una inversión a largo plazo de una apuesta. Esto no es una recomendación de inversión.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Su frase más citada. Es «mucho mejor comprar una empresa maravillosa a un precio justo» que una empresa normal a un precio maravilloso.",
+          "El largo plazo. Para Buffett, el tiempo era el gran aliado del inversor paciente, porque las ganancias se reinvierten y generan nuevas ganancias.",
+          "Gastar poco. Vivió siempre en la misma casa de Omaha y desayunaba en McDonald's."
+        ],
+        "claves": [
+          "Inversión en valor",
+          "Fondos indexados",
+          "Paciencia"
+        ],
+        "glosario": [
+          {
+            "termino": "Inversión en valor",
+            "definicion": "Comprar acciones de empresas que cotizan por debajo de lo que vale su negocio, según el análisis del inversor."
+          },
+          {
+            "termino": "Fondo indexado",
+            "definicion": "Un fondo que copia un índice entero, como el S&P 500, en lugar de elegir acciones una a una. Suele tener comisiones bajas."
+          },
+          {
+            "termino": "Interés compuesto",
+            "definicion": "Cuando las ganancias se reinvierten y generan a su vez nuevas ganancias."
+          }
+        ],
+        "ahora": "Su última carta a los accionistas: «El padre tiempo siempre gana»."
+      },
+      "fuentes": [
+        {
+          "nombre": "Forbes: sus frases y su forma de vivir",
+          "url": "https://forbes.es/obituario/1078888/muere-warren-buffett-96-anos-millonario-legado"
+        },
+        {
+          "nombre": "EFE (vía Yahoo): defensor de la inversión pasiva",
+          "url": "https://es-us.noticias.yahoo.com/muere-warren-buffett-exdirector-ejecutivo-001235665.html"
+        }
+      ]
+    },
+    {
+      "tema": "Empleo",
+      "titulo": "El paro baja en 4.234 personas en noviembre",
+      "cifra": {
+        "valor": "2.418.399",
+        "texto": "parados registrados en noviembre"
+      },
+      "resumen": "El paro registrado bajó en noviembre en 4.234 personas, su menor descenso en este mes de los últimos seis años, aunque la cifra total es la más baja en un noviembre desde 2007. La afiliación perdió 11.036 cotizantes por el fin de temporada en la hostelería y se queda en 22,61 millones.",
+      "porque": "el empleo sigue en máximos, pero crece cada vez más despacio.",
+      "teAfecta": "Si buscas trabajo, el comercio (Black Friday y Navidad) fue el sector que más contrató en noviembre, sobre todo a mujeres y jóvenes.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "En un año. El paro solo ha bajado en 6.562 personas. El juvenil ha subido un 7,6%, según El Debate.",
+          "Extranjeros. La afiliación de extranjeros subió en 17.288 personas, en parte por la regularización."
+        ],
+        "claves": [
+          "Paro: −4.234",
+          "Afiliación: −11.036",
+          "22,61 millones de cotizantes"
+        ],
+        "glosario": [
+          {
+            "termino": "Afiliación",
+            "definicion": "El número de personas dadas de alta en la Seguridad Social, es decir, que trabajan y cotizan."
+          },
+          {
+            "termino": "Desestacionalizado",
+            "definicion": "El dato corregido para quitar los efectos que se repiten cada año en las mismas fechas, como el verano o la Navidad."
+          }
+        ],
+        "ahora": "La EPA del cuarto trimestre, a finales de enero."
+      },
+      "fuentes": [
+        {
+          "nombre": "Europa Press (vía Infobae): el paro",
+          "url": "https://www.infobae.com/america/agencias/2026/12/02/el-paro-cae-en-4234-personas-en-noviembre-su-menor-descenso-en-este-mes-de-los-ultimos-seis-anos/"
+        },
+        {
+          "nombre": "EFE (vía Infobae): la afiliación",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/02/el-empleo-pierde-11036-afiliados-en-noviembre-mientras-el-paro-baja-en-4234-personas/"
+        },
+        {
+          "nombre": "El Español: hostelería y extranjeros",
+          "url": "https://www.elespanol.com/invertia/economia/empleo/20261202/afiliacion-cae-mes-noviembre-personas-destruccion-contratos-hosteleria/1003744479945_0.html"
+        },
+        {
+          "nombre": "El Debate: el paro juvenil",
+          "url": "https://www.eldebate.com/economia/20261202/espana-apenas-reduce-paro-6500-personas-ano-mientras-desempleo-juvenil-crece-76_487538.html"
+        }
+      ]
+    }
+  ]
+}

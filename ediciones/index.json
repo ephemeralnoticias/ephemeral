@@ -1,6 +1,18 @@
 {
   "ediciones": [
     {
+      "fecha": "2026-12-02",
+      "numero": 20,
+      "resumen": "Muere Warren Buffett, el primer discurso de Feijóo tras el 29N, el paro de noviembre y el Barça-Atlético",
+      "secciones": [
+        "espana",
+        "economia",
+        "internacional",
+        "sociedad",
+        "deportes"
+      ]
+    },
+    {
       "fecha": "2026-12-01",
       "numero": 19,
       "resumen": "Sánchez deja el escaño, Vox pone condiciones a Feijóo, el Gobierno en funciones, el euríbor en máximos y la carrera por la ONU",
