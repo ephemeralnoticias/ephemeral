@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-03",
   "votacion": "2026-11-29T09:00:00+01:00",
   "porque": {
     "titulo": "Por qué votamos ahora",
@@ -866,6 +866,30 @@
     }
   },
   "diario": [
+    {
+      "fecha": "2026-12-03",
+      "titulo": "La UCO pide investigar a Sánchez y Armengol dirigirá el PSOE",
+      "partidos": [
+        "psoe",
+        "pp",
+        "vox"
+      ],
+      "texto": "La Guardia Civil pide investigar al presidente en funciones por el caso Leire; Sánchez lo niega y el PSOE califica el informe de «inaceptable», mientras el PP habla de «un rosario de pruebas». Francina Armengol presidirá la gestora socialista, que el Comité Federal ratificará el sábado. PP y Vox siguen sin anunciar la fórmula de Gobierno. Mañana arranca el escrutinio general, con el voto del extranjero.",
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): lo que dice el informe",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/02/la-uco-pide-investigar-a-sanchez-al-ver-indicios-de-su-papel-relevante-en-el-caso-leire/"
+        },
+        {
+          "nombre": "Público: la respuesta de Sánchez, el PSOE y el PP",
+          "url": "https://www.publico.es/politica/gobierno/sanchez-psoe-estallan-informe-uco-cuestionan-investigacion-garantias-judiciales.html"
+        },
+        {
+          "nombre": "Estrella Digital: Armengol presidirá la gestora",
+          "url": "https://www.estrelladigital.es/espana/garcia-page-sucesion-sanchez-tribunales-agrupacion-armengol-gestora-psoe/20261202225320454535.html"
+        }
+      ]
+    },
     {
       "fecha": "2026-12-02",
       "titulo": "Feijóo pide «humildad» y promete un Gobierno estable",

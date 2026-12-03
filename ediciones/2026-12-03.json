@@ -1,0 +1,393 @@
+{
+  "fecha": "2026-12-03",
+  "numero": 21,
+  "minutos": 6,
+  "titular": "La Guardia Civil pide investigar a Sánchez por el caso Leire, y él lo niega. Además, Armengol dirigirá el PSOE tras su salida.",
+  "entradilla": "Hoy, el informe de la UCO sobre Sánchez y lo que responde cada uno, quién manda ahora en el PSOE y cómo va la negociación entre PP y Vox. Además, el récord de Inditex, el petróleo por encima de 95 dólares y la victoria del Barça ante el Atlético.",
+  "dato": {
+    "seccion": "economia",
+    "cifra": "2.002 M€",
+    "frase": "es lo que ganó Inditex entre agosto y octubre: la primera vez que supera los 2.000 millones en un solo trimestre.",
+    "detalle": "En los nueve primeros meses de su año fiscal, el dueño de Zara ha ganado 4.982 millones, un 7,8% más. Fuente: Inditex."
+  },
+  "noticias": [
+    {
+      "seccion": "espana",
+      "titulo": "La UCO pide investigar a Sánchez por el caso Leire; él lo niega",
+      "partidos": [
+        "psoe",
+        "pp"
+      ],
+      "resumen": "La Unidad Central Operativa (UCO) de la Guardia Civil ha pedido «iniciar una investigación» sobre el presidente en funciones, Pedro Sánchez, porque ve «indicios» de que tuvo un «papel relevante y de responsabilidad» en la presunta trama del caso Leire. Sánchez lo niega: asegura que nunca se ha reunido con las personas que cita el informe y que está «muy tranquilo».",
+      "porque": "pone al presidente en funciones en el centro de una investigación judicial solo dos días después de dejar el liderazgo del PSOE.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Qué es el caso Leire. La Audiencia Nacional investiga una presunta trama para boicotear causas judiciales que afectaban al PSOE y al Gobierno. Los principales investigados son Leire Díez, exmilitante socialista, y el empresario Javier Pérez Dolset.",
+          "Qué dice el informe. Según la UCO, el exsecretario de Organización del PSOE Santos Cerdán habría sido el «nexo de unión» entre el grupo y Sánchez. Los investigados se referían a él como «el one». El informe, de 156 páginas, recoge mensajes y habla de tres reuniones, en Moncloa, en Ferraz y en un restaurante, aunque admite que no puede determinar con exactitud quién participó en cada una, según EFE.",
+          "Quién decide. Un informe policial no es una imputación. La UCO lo ha enviado al juez Santiago Pedraz, de la Audiencia Nacional. Como Sánchez está aforado, solo el Tribunal Supremo podría investigarle.",
+          "Lo que responde Sánchez. En un comunicado, dijo que nunca conoció ni aceptó esos «supuestos planes o estrategias» y denunció una «investigación policial sin ninguna garantía ni control». El PSOE calificó el informe de «inaceptable». El ministro en funciones Óscar López dijo que se basa en «especulaciones y ninguna prueba».",
+          "Lo que dice el PP. El dirigente popular Miguel Tellado habló de «un rosario de pruebas» y avisó: «No habrá indultos, no habrá amnistía»."
+        ],
+        "claves": [
+          "Lo pide la UCO, no un juez",
+          "Sánchez lo niega",
+          "Decidiría el Supremo"
+        ],
+        "ahora": "Si el juez Pedraz envía el caso al Tribunal Supremo."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): lo que dice el informe",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/02/la-uco-pide-investigar-a-sanchez-al-ver-indicios-de-su-papel-relevante-en-el-caso-leire/"
+        },
+        {
+          "nombre": "Segre: la petición de la UCO",
+          "url": "https://www.segre.com/es/nacional-internacional/261202/uco-pide-investigar-sanchez-ver-indicios-papel-relevante-caso-leire_1418957.html"
+        },
+        {
+          "nombre": "Público: la respuesta de Sánchez, el PSOE y el PP",
+          "url": "https://www.publico.es/politica/gobierno/sanchez-psoe-estallan-informe-uco-cuestionan-investigacion-garantias-judiciales.html"
+        },
+        {
+          "nombre": "El Plural: «absoluta tranquilidad» en el PSOE",
+          "url": "https://www.elplural.com/politica/espana/psoe-muestra-absoluta-tranquilidad-informe-uco-senala-sanchez-caso-leire_806058102"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-03-lupa.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "Francina Armengol dirigirá el PSOE hasta que elija nuevo líder",
+      "partidos": [
+        "psoe"
+      ],
+      "resumen": "Francina Armengol, secretaria general de los socialistas de Baleares, presidirá la gestora que dirigirá el PSOE tras la dimisión de Pedro Sánchez. Se lo pidieron por unanimidad todos los secretarios generales de las federaciones, y el Comité Federal debe ratificarlo este sábado 5.",
+      "porque": "la gestora decide cuándo y cómo elige el PSOE a su próximo líder.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El equipo. La actual secretaria de Organización, Rebeca Torró, será la coordinadora de la gestora, según Diario Red.",
+          "El debate de los plazos. Según El Español, el entorno de Sánchez quería elegir al sucesor antes de las elecciones municipales y autonómicas de 2027, y ocho federaciones prefieren esperar. El presidente de Castilla-La Mancha, Emiliano García-Page, ha pedido no precipitar las primarias, según Estrella Digital.",
+          "Qué es una gestora. Es una dirección provisional que sustituye a la Ejecutiva cuando el partido se queda sin secretario general."
+        ],
+        "claves": [
+          "Armengol, presidenta",
+          "Comité Federal: sábado 5",
+          "Fecha de primarias, en el aire"
+        ],
+        "ahora": "El Comité Federal del sábado."
+      },
+      "fuentes": [
+        {
+          "nombre": "Estrella Digital: Armengol presidirá la gestora",
+          "url": "https://www.estrelladigital.es/espana/garcia-page-sucesion-sanchez-tribunales-agrupacion-armengol-gestora-psoe/20261202225320454535.html"
+        },
+        {
+          "nombre": "Diario Red: Torró, coordinadora",
+          "url": "https://www.diario-red.com/espana/armengol-acepta-presidir-comision-gestora-psoe-que-elija-nuevo-lider-partido/20261203071608081369.html"
+        },
+        {
+          "nombre": "El Español: el debate sobre los plazos",
+          "url": "https://www.elespanol.com/espana/politica/20261203/federaciones-frenan-prisas-sanchistas-querian-relevar-sanchez-elecciones-municipales/1003744481676_0.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-03-timon.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "PP y Vox ya hablan: ¿Gobierno de coalición o en solitario?",
+      "partidos": [
+        "pp",
+        "vox"
+      ],
+      "resumen": "Feijóo y Abascal ya han tenido un primer contacto tras el 29N, pero a 2 de diciembre no hay acuerdo anunciado ni fórmula decidida. Según fuentes del PP citadas por Estrella Digital, Feijóo quiere que Vox entre en el Consejo de Ministros y busca la investidura en enero. Vox no lo ha confirmado: Abascal dice que «son muchas las fórmulas posibles».",
+      "porque": "de esta negociación depende quién gobierna y con qué programa.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Lo que se publica. Estrella Digital asegura que el PP baraja cuatro ministerios para Vox y que se reservaría Defensa e Interior. El PP no lo ha confirmado oficialmente.",
+          "Dentro del PP. Hay dirigentes partidarios de una coalición, porque Vox «se tiene que mojar», y otros que prefieren un Gobierno del PP en solitario con apoyo de Vox en el Congreso, según Servimedia.",
+          "Lo que pide Vox. Abascal ha puesto sobre la mesa cambios en inmigración, economía e impuestos.",
+          "Los números. PP (132) y Vox (52) suman 184 escaños, por encima de la mayoría absoluta de 176."
+        ],
+        "claves": [
+          "184 escaños",
+          "Fórmula, sin cerrar",
+          "Investidura: ¿enero?"
+        ],
+        "ahora": "La primera reunión formal entre los equipos de PP y Vox."
+      },
+      "fuentes": [
+        {
+          "nombre": "Estrella Digital: los ministerios que se barajan",
+          "url": "https://www.estrelladigital.es/espana/negociacion-pp-vox-feijoo-abascal-cuatro-ministerios-investidura-enero/20261201193523454457.html"
+        },
+        {
+          "nombre": "El Diario de Madrid (Servimedia): dos escenarios",
+          "url": "https://www.eldiariodemadrid.es/politica/pp-vox-gobierno-feijoo-coalicion-apoyo-parlamentario-29n/20261202100513148574.html"
+        },
+        {
+          "nombre": "El Diario de Madrid: lo que dijo Abascal",
+          "url": "https://www.eldiariodemadrid.es/politica/abascal-feijoo-negociacion-gobierno-vox-52-escanos-29n/20261130144820148391.html"
+        },
+        {
+          "nombre": "Diario de Avisos: cómo está el tablero",
+          "url": "https://diariodeavisos.elespanol.com/2026/12/pactos-elecciones-29n-pp-vox-psoe-ultima-hora/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-03-puzle.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "Inditex gana casi 5.000 millones en nueve meses, otro récord",
+      "partidos": [],
+      "resumen": "Inditex, dueña de Zara, Pull&Bear, Bershka o Massimo Dutti, ganó 4.982 millones de euros entre febrero y octubre, un 7,8% más que un año antes. Vendió por valor de 30.525 millones, un 8,4% más. Solo entre agosto y octubre ganó 2.002 millones, la primera vez que supera esa cifra en un trimestre.",
+      "porque": "es la mayor empresa de la Bolsa española y su marcha dice mucho del consumo en el mundo.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Por qué el beneficio sube menos que las ventas. Han subido los costes de transporte, según la compañía.",
+          "En Bolsa. Sus acciones subieron cerca de un 2% y tiraron del Ibex 35, que cerró en 19.647 puntos (+0,91%).",
+          "Su año fiscal. Inditex no cuenta de enero a diciembre, sino de febrero a enero. Por eso estos son sus «nueve meses»."
+        ],
+        "claves": [
+          "4.982 M€ de beneficio",
+          "+8,4% en ventas",
+          "Récord trimestral"
+        ],
+        "ahora": "Cómo le va en la campaña de Navidad. Lo explicamos desde cero en ephemeral economía."
+      },
+      "fuentes": [
+        {
+          "nombre": "Infobae: el récord del trimestre",
+          "url": "https://www.infobae.com/espana/2026/12/02/inditex-rompe-otro-record-historico-y-gana-mas-de-2000-millones-en-el-tercer-trimestre/"
+        },
+        {
+          "nombre": "idealista/news: las cifras",
+          "url": "https://www.idealista.com/news/inmobiliario/empresas/2026/12/02/927248-inditex-gana-casi-5-000-millones-hasta-octubre-y-eleva-un-8-4-sus-ventas"
+        },
+        {
+          "nombre": "Pressdigital: el Ibex, en el día de Inditex",
+          "url": "https://www.pressdigital.es/articulo/economia/2026-12-02/6118685-ibex-35-sostiene-19600-puntos-alza-091-dia-inditex"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-03-percha.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "El petróleo sigue por encima de 95 dólares por las minas en Ormuz",
+      "partidos": [],
+      "resumen": "El barril de Brent, el petróleo de referencia en Europa, cerró el miércoles en 95,33 dólares. Irán informó de que tres petroleros se incendiaron tras chocar con minas navales en el estrecho de Ormuz, por donde pasa buena parte del crudo del golfo Pérsico.",
+      "porque": "si el petróleo sube, tarde o temprano lo notan la gasolina, el transporte y los precios.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El contexto. Irán denuncia un bloqueo naval de Estados Unidos, en el marco de la guerra que comenzó en febrero. El presidente del Parlamento iraní, Mohammad Bagher Ghalibaf, advirtió el martes que si Irán no puede exportar petróleo, «nadie más» del Golfo podrá hacerlo.",
+          "Cuántos incidentes. Solo en noviembre hubo al menos 31 incidentes con barcos en la zona, según la agencia marítima británica UKMTO, citada por EFE.",
+          "La otra cara. En noviembre, el Brent bajó más de un 13%, según EFE."
+        ],
+        "claves": [
+          "Brent: 95,33 $",
+          "3 petroleros incendiados",
+          "Ormuz, en tensión"
+        ],
+        "ahora": "Si los ataques afectan al suministro real de crudo."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): el cierre del Brent",
+          "url": "https://www.infobae.com/america/agencias/2026/12/02/el-brent-sube-un-057-hasta-los-9533-dolares-tras-los-crecientes-ataques-en-ormuz/"
+        },
+        {
+          "nombre": "EFE (vía La Prensa): los petroleros incendiados",
+          "url": "https://www.prensa.com/mundo/tes-petroleros-se-incendiaron-tras-chocar-con-minas-navales-en-ormuz-el-hecho-impacta-el-precio-del-petroleo/"
+        },
+        {
+          "nombre": "Aurora: la amenaza de Ghalibaf",
+          "url": "https://www.aurora-israel.co.il/iran-amenaza-bloquear-exportaciones-de-petroleo-golfo/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-03-barril.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "Rusia ataca Ucrania a plena luz del día: 17 muertos",
+      "partidos": [],
+      "resumen": "Los bombardeos rusos con drones y misiles mataron el miércoles a 17 personas en Kiev, Járkov y otras ciudades de Ucrania. En Kiev, la embajada de Alemania resultó dañada, según el presidente Volodímir Zelenski. Fue el segundo ataque de día contra la capital en dos días.",
+      "porque": "los ataques llegan mientras la OTAN discute cómo responder a los misiles y drones rusos que entran en países aliados.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "En Kiev. Las autoridades de la ciudad elevaron el balance local a nueve muertos y 49 heridos. En Járkov, un ataque contra la estación de autobuses mató a seis personas.",
+          "La OTAN, sin acuerdo. Los ministros de Exteriores de la Alianza cerraron su reunión en Bruselas sin consenso sobre la propuesta de Polonia de derribar misiles rusos cuando aún sobrevuelan Ucrania. «Por el momento no hay consenso», admitió el secretario general, Mark Rutte.",
+          "El aviso de EE. UU. El secretario de Estado, Marco Rubio, alertó de que el riesgo de que la guerra se extienda a otros países ha crecido «de una manera alarmante»."
+        ],
+        "claves": [
+          "17 muertos",
+          "Embajada alemana dañada",
+          "OTAN: sin consenso"
+        ],
+        "ahora": "La respuesta de Alemania y de la UE."
+      },
+      "fuentes": [
+        {
+          "nombre": "AFP (vía CRHoy): el balance",
+          "url": "https://crhoy.com/mundo/ataques-rusos-dejan-17-muertos-en-ucrania-y-danan-la-embajada-alemana/"
+        },
+        {
+          "nombre": "Infobae: Kiev, Járkov y otras ciudades",
+          "url": "https://www.infobae.com/america/mundo/2026/12/02/ascendio-a-17-la-cifra-de-muertos-por-los-ataques-rusos-con-drones-y-misiles-contra-kiev-kharkiv-y-otras-ciudades-de-ucrania/"
+        },
+        {
+          "nombre": "Infobae: la OTAN, sin consenso",
+          "url": "https://www.infobae.com/america/mundo/2026/12/02/la-otan-sigue-sin-consenso-para-derribar-misiles-rusos-sobre-ucrania-pese-al-aumento-de-las-incursiones/"
+        },
+        {
+          "nombre": "EFE (vía Yahoo): el aviso de Rubio",
+          "url": "https://es-us.noticias.yahoo.com/otan-discute-bruselas-pasos-ucrania-145722979.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-03-ciudad.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "Kim Jong-un, en Pekín: primera visita de Estado norcoreana desde 1982",
+      "partidos": [],
+      "resumen": "El líder norcoreano, Kim Jong-un, está de visita de Estado en China, la primera de un gobernante de Corea del Norte desde 1982. El presidente chino, Xi Jinping, dijo haber alcanzado «importantes acuerdos» con él, aunque no ha dado detalles.",
+      "porque": "China es el principal aliado de Corea del Norte, y cualquier acercamiento entre ambos se mira con lupa en Asia y en Washington.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Cómo llegó. Kim llegó el martes a Pekín en su tren blindado y fue recibido con honores de Estado. Ya había viajado a China seis veces, pero en visitas menos formales.",
+          "La devolución. Xi visitó Pionyang en junio, y esta visita es la respuesta, según medios estatales chinos.",
+          "Qué se sabe. Según la agencia norcoreana, ambos acordaron ampliar la cooperación política, económica y cultural y coordinarse más en seguridad."
+        ],
+        "claves": [
+          "Primera desde 1982",
+          "«Importantes acuerdos»",
+          "Sin detalles"
+        ],
+        "ahora": "Si se publican los acuerdos."
+      },
+      "fuentes": [
+        {
+          "nombre": "AFP (vía Unitel): los «importantes acuerdos»",
+          "url": "https://unitel.bo/noticias/agencias/xi-anuncia-importantes-acuerdos-con-corea-del-norte-durante-visita-historica-de-kim-EB25247298"
+        },
+        {
+          "nombre": "Primicias: la visita, en contexto",
+          "url": "https://www.primicias.ec/internacional/kim-jong-corea-norte-visita-estado-china-xi-jinping-138463/"
+        },
+        {
+          "nombre": "El Imparcial: el encuentro en Zhongnanhai",
+          "url": "https://www.elimparcial.com/mundo/2026/12/02/xi-jinping-afirma-que-alcanzo-acuerdos-importantes-con-kim-jong-un-en-historica-visita-de-estado-a-pekin/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-03-tren.svg"
+    },
+    {
+      "seccion": "sociedad",
+      "titulo": "Llega a España Dots, el agente de ChatGPT que hace tareas por ti",
+      "partidos": [],
+      "resumen": "OpenAI ha empezado a desplegar en España Dots, un agente de inteligencia artificial que no solo responde, sino que completa tareas por el usuario, como gestiones o reservas, y sigue trabajando aunque cierres la conversación. Está disponible de forma gradual para quienes pagan ChatGPT Plus o Pro y tienen al menos 18 años.",
+      "porque": "es un paso de los chatbots que contestan a los «agentes» que actúan en tu nombre, con lo que eso supone para tus datos y tus cuentas.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Qué puede hacer. Trabaja desde un ordenador propio en la nube y puede conectarse a las aplicaciones que el usuario autorice, según OpenAI.",
+          "Quién no lo tiene. Queda fuera del plan gratuito y del plan Go, según Moncloa.com. En Estados Unidos funciona desde septiembre.",
+          "Antes de usarlo. Conviene revisar a qué apps le das acceso y qué puede hacer en tu nombre, como pagar o enviar mensajes."
+        ],
+        "claves": [
+          "Solo Plus y Pro",
+          "Mayores de 18",
+          "Trabaja en segundo plano"
+        ],
+        "ahora": "Cuándo llega a todos los usuarios de pago en España."
+      },
+      "fuentes": [
+        {
+          "nombre": "Europa Press (vía Infobae): el lanzamiento",
+          "url": "https://www.infobae.com/america/agencias/2026/12/02/openai-lanza-dots-en-espana-un-agente-de-ia-proactivo-que-gestiona-tareas-personales-y-de-trabajo/"
+        },
+        {
+          "nombre": "Capital: cómo funciona",
+          "url": "https://capital.es/empresas/openai-lanza-en-espana-dots-su-agente-de-ia-para-gestionar-tareas-personales-y-laborales/240118"
+        },
+        {
+          "nombre": "Moncloa.com: quién puede usarlo",
+          "url": "https://www.moncloa.com/2026/12/02/dots-chatgpt-espana-plus-pro-3479722"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-03-agente.svg"
+    },
+    {
+      "seccion": "ciencia",
+      "titulo": "El secreto de la cáscara de huevo: dura por fuera, fácil de romper por dentro",
+      "partidos": [],
+      "resumen": "Un estudio de las universidades de Princeton y Pensilvania, publicado en Nature, explica cómo la cáscara aguanta el peso de un ave incubando y, a la vez, deja salir al polluelo. La clave está en unos diminutos «conos» que unen la parte dura de la cáscara con una membrana elástica.",
+      "porque": "la naturaleza resolvió un problema de ingeniería que podría inspirar nuevos materiales.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Cómo funciona. La cáscara mide solo un cuarto de milímetro. Los conos reparten la presión que llega desde fuera, pero cuando el golpe viene desde dentro, ayudan a que la grieta avance y el polluelo pueda salir.",
+          "La prueba. En huevos artificiales sin conos, la membrana se rompió casi de inmediato. Los investigadores empezaron con huevos de emú y después analizaron más de 60 especies de aves.",
+          "Para qué sirve. Según los autores, ayudaría a diseñar materiales que resistan golpes en una dirección y se rompan con facilidad en la otra."
+        ],
+        "claves": [
+          "Revista Nature",
+          "0,25 mm de cáscara",
+          "Más de 60 especies"
+        ],
+        "ahora": "Sus aplicaciones en nuevos materiales."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Crónica del Quindío): el estudio",
+          "url": "https://cronicadelquindio.com/actualidad/novedades/ciencia/ciencia-descifra-mecanica-cascara-huevo-nuevos-materiales/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-03-huevo.svg"
+    },
+    {
+      "seccion": "deportes",
+      "titulo": "El Barça gana al Atlético (2-1) y se escapa en LaLiga",
+      "partidos": [],
+      "resumen": "El Barcelona ganó 2-1 al Atlético de Madrid en el Spotify Camp Nou, en el partido adelantado de la jornada 23 de LaLiga. Marcaron Raphinha, de penalti, y Lamine Yamal. Jonathan David recortó para el Atlético a dos minutos del final.",
+      "porque": "era el primero contra el segundo, y el Barça deja al Atlético a ocho puntos.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Los goles. Raphinha marcó de penalti en el minuto 27, Lamine Yamal hizo el segundo en el 50 y Jonathan David marcó en el 88.",
+          "La tabla. El Barça suma 42 puntos y el Atlético se queda con 34. Según ESPN, el equipo de Hansi Flick tiene seis puntos de ventaja sobre su perseguidor más cercano.",
+          "La racha. El Barça lleva siete victorias seguidas en todas las competiciones."
+        ],
+        "claves": [
+          "Barça 2-1 Atlético",
+          "42 puntos",
+          "7 victorias seguidas"
+        ],
+        "ahora": "La próxima jornada de LaLiga, este fin de semana."
+      },
+      "fuentes": [
+        {
+          "nombre": "ESPN: la crónica",
+          "url": "https://www.espn.com/soccer/report/_/gameId/401882700"
+        },
+        {
+          "nombre": "Noticia al Minuto: el partido",
+          "url": "https://noticiaalminuto.com/barcelona-vence-2-1-al-atletico-de-madrid-en-el-camp-nou-laliga/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-03-marcador.svg"
+    }
+  ],
+  "bulo": {
+    "titulo": "«Comienza la deportación de inmigrantes ilegales en Ceuta: la primera orden de Feijóo»",
+    "texto": "Falso. Maldita.es comprobó que el vídeo que circula en X no es de después del 29N: se grabó el 18 de septiembre de 2026, durante un traslado de migrantes desde las playas de Ceuta a los campamentos del puerto. La Cadena SER y RTVE grabaron las mismas imágenes. Además, Feijóo todavía no es presidente: ni siquiera se ha presentado a la investidura.",
+    "verificador": "Maldita.es",
+    "url": "https://maldita.es/desinfo/20261202/este-video-muestra-a-migrantes-siendo-desalojados-de-los-centros-temporales-de-acogida-tras-las-elecciones-generales-del-29n/",
+    "nota": "Antes de compartir un vídeo «de hoy», busca si ya circuló antes y comprueba si los hechos encajan con lo que sabes: un presidente no puede dar órdenes antes de ser investido."
+  }
+}

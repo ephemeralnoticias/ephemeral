@@ -1,0 +1,265 @@
+{
+  "fecha": "2026-12-03",
+  "numero": 13,
+  "minutos": 7,
+  "titular": "Inditex bate su récord, el petróleo sigue caro por Ormuz y Grifols se hunde en Bolsa tras perder a su jefe. Así lo explicamos desde cero.",
+  "entradilla": "Las noticias económicas del día, explicadas desde cero. Pulsa «Abrir» en cada una para la versión larga, con un glosario y lo que significa para tu bolsillo.",
+  "dato": {
+    "cifra": "+5,3%",
+    "frase": "ha subido el Ibex 35 en sus últimas cinco sesiones, todas al alza.",
+    "detalle": "El miércoles cerró en 19.647 puntos, un 0,91% más, empujado por Inditex. Fuente: Estrategias de Inversión."
+  },
+  "noticias": [
+    {
+      "tema": "Empresas",
+      "titulo": "Inditex gana 4.982 millones en nueve meses: qué significa",
+      "cifra": {
+        "valor": "4.982 M€",
+        "texto": "de beneficio entre febrero y octubre, un 7,8% más"
+      },
+      "resumen": "El dueño de Zara ganó 4.982 millones de euros entre febrero y octubre y vendió por 30.525 millones, un 8,4% más. Entre agosto y octubre ganó 2.002 millones: es la primera vez que pasa de 2.000 millones en un trimestre.",
+      "porque": "Inditex es la mayor empresa de la Bolsa española y uno de los grandes termómetros del consumo mundial.",
+      "teAfecta": "Si tienes un fondo que sigue al Ibex 35, Inditex es uno de los valores que más pesan en él.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Ventas frente a beneficio. Las ventas son lo que ingresa la empresa. El beneficio es lo que le queda después de pagar todos los gastos. Este año el beneficio ha crecido algo menos que las ventas porque ha subido el coste del transporte, según la compañía.",
+          "El margen. De cada 100 euros que vende, a Inditex le quedan casi 60 después de pagar lo que le cuesta fabricar o comprar la ropa (margen bruto del 59,9%).",
+          "Un año que empieza en febrero. Su ejercicio fiscal va de febrero a enero, para cerrar las cuentas después de las rebajas de invierno."
+        ],
+        "claves": [
+          "Ventas: 30.525 M€",
+          "Margen bruto: 59,9%",
+          "Récord trimestral"
+        ],
+        "glosario": [
+          {
+            "termino": "Beneficio neto",
+            "definicion": "Lo que gana una empresa después de restar todos sus gastos e impuestos."
+          },
+          {
+            "termino": "Margen bruto",
+            "definicion": "La parte de cada venta que queda después de pagar lo que cuesta el producto, antes de otros gastos como sueldos o alquileres."
+          },
+          {
+            "termino": "Tipo de cambio constante",
+            "definicion": "Un cálculo que elimina el efecto de las subidas y bajadas de las monedas para comparar mejor un año con otro. A tipo de cambio constante, las ventas de Inditex crecieron un 9,3%."
+          }
+        ],
+        "ahora": "Las ventas de la campaña de Navidad."
+      },
+      "fuentes": [
+        {
+          "nombre": "Infobae: el récord",
+          "url": "https://www.infobae.com/espana/2026/12/02/inditex-rompe-otro-record-historico-y-gana-mas-de-2000-millones-en-el-tercer-trimestre/"
+        },
+        {
+          "nombre": "Bilbao Hiria: el margen bruto",
+          "url": "https://bilbaohiria.com/actualidad/inditex-resultados-beneficio-record-nueve-meses-2026"
+        },
+        {
+          "nombre": "Rankia: qué dicen los resultados",
+          "url": "https://www.rankia.com/blog/bolsa-al-dia/7574657-resultados-inditex-nueve-meses-2026-que-hago-si-tengo-acciones"
+        }
+      ]
+    },
+    {
+      "tema": "Energía",
+      "titulo": "El petróleo, por encima de 95 dólares: por qué importa Ormuz",
+      "cifra": {
+        "valor": "95,33 $",
+        "texto": "precio del barril de Brent al cierre del miércoles"
+      },
+      "resumen": "El Brent, el petróleo de referencia en Europa, cerró el miércoles en 95,33 dólares por barril. Irán informó de que tres petroleros se incendiaron al chocar con minas en el estrecho de Ormuz, un paso clave para el crudo del golfo Pérsico.",
+      "porque": "el petróleo está en el precio de casi todo: la gasolina, el transporte de mercancías y la fabricación de muchos productos.",
+      "teAfecta": "Si el barril se mantiene caro, la gasolina, el diésel y la calefacción pueden subir en las próximas semanas.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Qué es Ormuz. Es un estrecho entre Irán y Omán por el que sale buena parte del petróleo del golfo Pérsico. Cuando hay ataques allí, los mercados temen que llegue menos crudo y el precio sube.",
+          "Un matiz. Parte de la subida de estos días se debe al cambio de contrato: desde esta semana, el precio de referencia es el del barril que se entregará en febrero, según EFE. En noviembre, el Brent había bajado más de un 13%.",
+          "El contexto. Irán denuncia un bloqueo naval de EE. UU. y su Parlamento ha amenazado con que, si Irán no puede exportar, «nadie más» del Golfo lo hará."
+        ],
+        "claves": [
+          "Brent: 95,33 $",
+          "31 incidentes en noviembre",
+          "Gasolina, en el punto de mira"
+        ],
+        "glosario": [
+          {
+            "termino": "Brent",
+            "definicion": "El petróleo del mar del Norte que sirve de precio de referencia en Europa."
+          },
+          {
+            "termino": "Futuros",
+            "definicion": "Contratos para comprar o vender algo, como un barril, en una fecha futura a un precio fijado hoy. El precio del Brent que se publica es el de estos contratos."
+          },
+          {
+            "termino": "Prima de riesgo geopolítico",
+            "definicion": "Lo que sube un precio por miedo a que un conflicto corte el suministro, aunque todavía no falte el producto."
+          }
+        ],
+        "ahora": "El precio de la gasolina en las próximas semanas."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): el cierre del Brent",
+          "url": "https://www.infobae.com/america/agencias/2026/12/02/el-brent-sube-un-057-hasta-los-9533-dolares-tras-los-crecientes-ataques-en-ormuz/"
+        },
+        {
+          "nombre": "EFE (vía ABC Color): el cambio de contrato",
+          "url": "https://www.abc.com.py/internacionales/2026/12/02/el-brent-sube-un-057-hasta-los-9533-dolares-tras-los-crecientes-ataques-en-ormuz/"
+        },
+        {
+          "nombre": "EFE (vía La Prensa): los petroleros",
+          "url": "https://www.prensa.com/mundo/tes-petroleros-se-incendiaron-tras-chocar-con-minas-navales-en-ormuz-el-hecho-impacta-el-precio-del-petroleo/"
+        }
+      ]
+    },
+    {
+      "tema": "Mercados",
+      "titulo": "Grifols cae un 9% en Bolsa tras anunciar la salida de su consejero delegado",
+      "cifra": {
+        "valor": "−9,17%",
+        "texto": "caída de las acciones de Grifols el miércoles"
+      },
+      "resumen": "Las acciones de Grifols cayeron un 9,17%, hasta 9,81 euros, después de que la empresa anunciara que su consejero delegado, José Ignacio Abia, dejará el cargo. Su contrato vence el 31 de marzo y, según la empresa, ha cumplido los objetivos que se le fijaron en 2024.",
+      "porque": "muestra cuánto puede pesar en Bolsa la confianza en una sola persona al frente de una empresa.",
+      "teAfecta": "Si tienes acciones de Grifols o un fondo del Ibex, el miércoles lo notaste. Esto no es una recomendación de inversión.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Qué hace Grifols. Es una multinacional catalana que fabrica medicamentos a partir del plasma de la sangre.",
+          "Por qué cae tanto. La empresa dice que buscará un nuevo perfil para seguir creciendo. Los inversores castigaron la incertidumbre sobre quién vendrá después.",
+          "Ojo con el dividendo. Parte de la caída se explica porque ese día la acción descontó el dividendo de 0,15 euros por acción."
+        ],
+        "claves": [
+          "−9,17%",
+          "CEO hasta marzo",
+          "Dividendo: 0,15 €"
+        ],
+        "glosario": [
+          {
+            "termino": "Consejero delegado (CEO)",
+            "definicion": "La persona que dirige la empresa en el día a día."
+          },
+          {
+            "termino": "Ex-dividendo",
+            "definicion": "El día en que la acción deja de incluir el derecho a cobrar el próximo dividendo. Ese día su precio suele bajar en una cantidad parecida."
+          }
+        ],
+        "ahora": "Quién sustituirá a Abia."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Demócrata: el cierre",
+          "url": "https://www.democrata.es/economia/grifols-se-desploma-un-9-en-bolsa-tras-la-salida-de-su-consejero-delegado-jose-ignacio-abia/"
+        },
+        {
+          "nombre": "Capital: el anuncio",
+          "url": "https://capital.es/economia/mercados-e-inversion/grifols-se-desploma-mas-de-un-5-en-bolsa-tras-anunciar-la-salida-de-su-consejero-delegado/239962/"
+        },
+        {
+          "nombre": "El Folio: la sesión",
+          "url": "https://elfolio.es/bolsa-hoy-2-diciembre-2026/"
+        }
+      ]
+    },
+    {
+      "tema": "Bolsa",
+      "titulo": "El Ibex encadena cinco días de subidas",
+      "cifra": {
+        "valor": "19.647",
+        "texto": "puntos al cierre del miércoles"
+      },
+      "resumen": "El Ibex 35 subió el miércoles un 0,91%, hasta 19.647 puntos, y acumula un 5,3% en cinco sesiones seguidas al alza. Inditex, Indra y Ferrovial han sido de los valores que más han tirado del índice.",
+      "porque": "el Ibex resume cómo les va a las 35 mayores empresas de la Bolsa española.",
+      "teAfecta": "Si tienes un plan de pensiones o un fondo con acciones españolas, es probable que haya subido estos días.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Cerca del máximo del año. En el último año, el Ibex se ha movido entre 16.247 y 20.356 puntos, según Investing.com.",
+          "Paciencia. Cinco días de subidas no dicen mucho del largo plazo. Las bolsas suben y bajan, y lo que importa es la tendencia en años."
+        ],
+        "claves": [
+          "+0,91% el miércoles",
+          "+5,3% en cinco días",
+          "Inditex, Indra, Ferrovial"
+        ],
+        "glosario": [
+          {
+            "termino": "Ibex 35",
+            "definicion": "El índice que agrupa a las 35 empresas más negociadas de la Bolsa española."
+          },
+          {
+            "termino": "Sesión",
+            "definicion": "Cada día en que la Bolsa abre para comprar y vender acciones."
+          }
+        ],
+        "ahora": "Si la racha continúa."
+      },
+      "fuentes": [
+        {
+          "nombre": "Estrategias de Inversión: la racha",
+          "url": "https://www.estrategiasdeinversion.com/actualidad/la-bolsa-hoy-en-directo/02-12-2026"
+        },
+        {
+          "nombre": "Bolsamania: el cierre",
+          "url": "https://www.bolsamania.com/noticias/mercados-ultima-hora/el-ibex-35-cierra-con-subidas-del-091-hasta-1964710-puntos--24353328.html"
+        },
+        {
+          "nombre": "Investing.com: el histórico",
+          "url": "https://es.investing.com/indices/spain-35-historical-data"
+        }
+      ]
+    },
+    {
+      "tema": "Mercados",
+      "titulo": "Berkshire, en su primer día sin Buffett: apenas se mueve",
+      "cifra": {
+        "valor": "+0,39%",
+        "texto": "subida de Berkshire Hathaway el miércoles"
+      },
+      "resumen": "Las acciones de Berkshire Hathaway, la empresa que dirigió Warren Buffett, subieron un 0,39% en su primera sesión completa tras su muerte, después de abrir con caídas. Su capitalización ronda los 1,2 billones de dólares.",
+      "porque": "muestra que el mercado ya había asumido la sucesión: Greg Abel dirige la empresa desde enero.",
+      "teAfecta": "Si tienes un fondo que sigue al S&P 500, probablemente tienes algo de Berkshire.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Lo que él predijo. En 2017, Buffett dijo que las acciones de Berkshire subirían tras su muerte, recuerda Forbes.",
+          "Comparación. Cuando anunció su retirada, en mayo de 2025, la acción llegó a caer más de un 6% durante la sesión."
+        ],
+        "claves": [
+          "+0,39%",
+          "Abel, al mando",
+          "1,2 billones $"
+        ],
+        "glosario": [
+          {
+            "termino": "Capitalización bursátil",
+            "definicion": "Lo que vale una empresa en Bolsa: el precio de su acción multiplicado por el número de acciones."
+          },
+          {
+            "termino": "S&P 500",
+            "definicion": "El índice que agrupa a 500 de las mayores empresas de Estados Unidos."
+          }
+        ],
+        "ahora": "Qué hacen las fundaciones con las acciones de Buffett."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía El Comercio): el cierre de Wall Street",
+          "url": "https://elcomercio.pe/economia/mercados/wall-street-cierra-mixto-y-el-dow-jones-sube-063-con-caidas-de-nvidia-y-macys-l-wall-street-l-ultimas-noticia"
+        },
+        {
+          "nombre": "Forbes México: la predicción de Buffett",
+          "url": "https://forbes.com.mx/acciones-de-berkshire-hathaway-caen-tras-el-fallecimiento-de-warren-buffett/"
+        },
+        {
+          "nombre": "Ecosistema Startup: la apertura",
+          "url": "https://ecosistemastartup.com/berkshire-cae-034-tras-la-muerte-de-warren-buffett/"
+        }
+      ]
+    }
+  ]
+}

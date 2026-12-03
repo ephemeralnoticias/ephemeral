@@ -1,6 +1,19 @@
 {
   "ediciones": [
     {
+      "fecha": "2026-12-03",
+      "numero": 21,
+      "resumen": "La UCO pide investigar a Sánchez, Armengol al frente del PSOE, el récord de Inditex y el Barça-Atlético",
+      "secciones": [
+        "espana",
+        "economia",
+        "internacional",
+        "sociedad",
+        "ciencia",
+        "deportes"
+      ]
+    },
+    {
       "fecha": "2026-12-02",
       "numero": 20,
       "resumen": "Muere Warren Buffett, el primer discurso de Feijóo tras el 29N, el paro de noviembre y el Barça-Atlético",
