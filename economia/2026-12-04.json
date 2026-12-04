@@ -2,11 +2,11 @@
   "fecha": "2026-12-04",
   "numero": 14,
   "minutos": 9,
-  "titular": "El euro cae a mínimos de 20 meses, el Ibex frena su racha y Wall Street se divide entre la IA y la ciberseguridad. Además, el bitcóin se hunde un 13%.",
+  "titular": "El euro cae a mínimos de 20 meses, el IBEX 35 frena su racha y Wall Street se divide entre la IA y la ciberseguridad. Además, Bitcoin se hunde un 13%.",
   "entradilla": "Las noticias económicas del día, explicadas desde cero. Pulsa «Abrir» en cada una para la versión larga, con un glosario y lo que significa para tu bolsillo.",
   "dato": {
     "cifra": "1,0827 $",
-    "frase": "valía un euro el jueves, según el cambio de referencia del BCE: su nivel más bajo en 20 meses.",
+    "frase": "Es lo que valía un euro el jueves, según el cambio de referencia del BCE: su nivel más bajo en 20 meses.",
     "detalle": "Hace falta menos dinero en dólares para comprar un euro, y por tanto lo que se paga en dólares sale más caro. Fuente: EFE."
   },
   "noticias": [
@@ -15,10 +15,10 @@
       "titulo": "Euro-dólar: el euro cae a su nivel más bajo en 20 meses",
       "cifra": {
         "valor": "1,0827",
-        "texto": "dólares por euro, cambio de referencia del BCE el jueves"
+        "texto": "Dólares por euro, cambio de referencia del BCE el jueves"
       },
       "resumen": "El euro cayó el jueves a su mínimo en 20 meses frente al dólar, cerca de 1,08 dólares. El Banco Central Europeo (BCE) fijó el cambio de referencia en 1,0827 dólares. La caída se explica por los buenos datos de la economía estadounidense, que refuerzan la idea de que la Reserva Federal subirá los tipos de interés.",
-      "porque": "el euro-dólar es el precio más importante del mundo entre dos monedas: marca lo que pagamos por todo lo que se compra en dólares.",
+      "porque": "El euro-dólar es el precio más importante del mundo entre dos monedas: marca lo que pagamos por todo lo que se compra en dólares.",
       "teAfecta": "Si viajas a EE. UU., compras en webs que cobran en dólares o pagas suscripciones en dólares, todo te sale algo más caro. También el petróleo, que se paga en dólares, y eso acaba llegando a la gasolina.",
       "minutosMas": 2,
       "detalle": {
@@ -65,22 +65,22 @@
       ]
     },
     {
-      "tema": "Ibex 35",
-      "titulo": "El Ibex 35 cae un 0,29% y corta cinco días de subidas",
+      "tema": "IBEX 35",
+      "titulo": "El IBEX 35 cae un 0,29% y corta cinco días de subidas",
       "cifra": {
         "valor": "19.590",
-        "texto": "puntos al cierre del jueves (−0,29%)"
+        "texto": "Puntos al cierre del jueves (−0,29%)"
       },
-      "resumen": "El Ibex 35 cerró el jueves en 19.590 puntos, 57 menos que el día anterior. Los bancos tiraron a la baja, en una jornada marcada por las dudas sobre el cifrado. Así terminó una racha de cinco sesiones seguidas de subidas.",
-      "porque": "el Ibex 35 es el termómetro de las grandes empresas españolas: cuando baja, baja el valor de muchos ahorros y planes de pensiones.",
-      "teAfecta": "Si tienes un fondo o un plan de pensiones con acciones españolas, el jueves perdió algo de valor. Un día de bajada no cambia el balance del año: el Ibex sigue subiendo más de un 12% en 2026.",
+      "resumen": "El IBEX 35 cerró el jueves en 19.590 puntos, 57 menos que el día anterior. Los bancos tiraron a la baja, en una jornada marcada por las dudas sobre el cifrado. Así terminó una racha de cinco sesiones seguidas de subidas.",
+      "porque": "El IBEX 35 es el termómetro de las grandes empresas españolas: cuando baja, baja el valor de muchos ahorros y planes de pensiones.",
+      "teAfecta": "Si tienes un fondo o un plan de pensiones con acciones españolas, el jueves perdió algo de valor. Un día de bajada no cambia el balance del año: el IBEX 35 sigue subiendo más de un 12% en 2026.",
       "minutosMas": 2,
       "detalle": {
         "parrafos": [
           "Cómo fue la sesión. Abrió en 19.626 puntos, llegó a un máximo de 19.709 y a un mínimo de 19.476, y cerró en 19.590, según datos de Yahoo Finance recogidos por Teleceuta.",
           "Quién bajó. Todos los bancos cayeron. Según El Folio, la alerta sobre el cifrado afectó al sector financiero. Fluidra también bajó, después de que el banco JP Morgan rebajara su opinión sobre la empresa.",
           "Un aplazamiento. Aena, la empresa que gestiona los aeropuertos, aplazó tras las elecciones la presentación de su plan estratégico 2027-2031, según Bolsamanía.",
-          "Lejos del récord del año. El Ibex está cerca de un 4% por debajo de su máximo de las últimas 52 semanas (20.356 puntos), según Investing.com."
+          "Lejos del récord del año. El IBEX 35 está cerca de un 4% por debajo de su máximo de las últimas 52 semanas (20.356 puntos), según Investing.com."
         ],
         "claves": [
           "19.590 puntos",
@@ -89,7 +89,7 @@
         ],
         "glosario": [
           {
-            "termino": "Ibex 35",
+            "termino": "IBEX 35",
             "definicion": "El índice que agrupa a las 35 empresas más negociadas de la Bolsa española. Si sube, en general han subido sus acciones."
           },
           {
@@ -127,7 +127,7 @@
       "titulo": "Wall Street cierra mixto: suben la ciberseguridad y el Nasdaq, baja el Dow Jones",
       "cifra": {
         "valor": "+13,5%",
-        "texto": "subida de CrowdStrike, empresa de ciberseguridad, el jueves"
+        "texto": "Subida de CrowdStrike, empresa de ciberseguridad, el jueves"
       },
       "resumen": "Las bolsas de Nueva York cerraron el jueves sin una dirección clara. El Nasdaq subió un 0,34%, hasta 24.773 puntos. El S&P 500 apenas se movió (+0,06%, 7.405 puntos) y el Dow Jones bajó un 0,2%, hasta 51.156. Las empresas de ciberseguridad se dispararon tras el aviso de la NSA sobre el cifrado.",
       "porque": "Wall Street es la mayor bolsa del mundo: lo que pasa allí suele marcar el tono de las demás al día siguiente.",
@@ -186,20 +186,20 @@
     },
     {
       "tema": "Criptomonedas",
-      "titulo": "El bitcóin se hunde un 13% por el miedo al fin del cifrado actual",
+      "titulo": "Bitcoin se hunde un 13% por el miedo al fin del cifrado actual",
       "cifra": {
         "valor": "51.922 $",
-        "texto": "precio del bitcóin el jueves por la tarde (hora de Nueva York)"
+        "texto": "Precio de Bitcoin el jueves por la tarde (hora de Nueva York)"
       },
-      "resumen": "El bitcóin cayó el jueves un 13%, por debajo de 52.000 dólares, su precio más bajo en dos años. La caída llegó un día después de que la NSA y otros organismos de EE. UU. pidieran acelerar el cambio a un cifrado nuevo, porque varias empresas de IA les han comunicado hallazgos que afectan a parte del cifrado actual.",
-      "porque": "el bitcóin depende por completo del cifrado: si su seguridad se pone en duda, los inversores venden.",
-      "teAfecta": "Si tienes criptomonedas, el jueves perdieron valor. Son inversiones muy volátiles: en lo que va de año, el bitcóin ha caído alrededor de un 40%. Esto no es una recomendación de inversión.",
+      "resumen": "Bitcoin cayó el jueves un 13%, por debajo de 52.000 dólares, su precio más bajo en dos años. La caída llegó un día después de que la NSA y otros organismos de EE. UU. pidieran acelerar el cambio a un cifrado nuevo, porque varias empresas de IA les han comunicado hallazgos que afectan a parte del cifrado actual.",
+      "porque": "Bitcoin depende por completo del cifrado: si su seguridad se pone en duda, los inversores venden.",
+      "teAfecta": "Si tienes criptomonedas, el jueves perdieron valor. Son inversiones muy volátiles: en lo que va de año, Bitcoin ha caído alrededor de un 40%. Esto no es una recomendación de inversión.",
       "minutosMas": 2,
       "detalle": {
         "parrafos": [
-          "Por qué afecta al bitcóin. Cada transferencia de bitcóin se firma con una clave secreta, usando un tipo de cifrado llamado «de curva elíptica». El jefe de Cloudflare dijo que convenía dar por afectado ese método, según Euronews.",
+          "Por qué afecta a Bitcoin. Cada transferencia de Bitcoin se firma con una clave secreta, usando un tipo de cifrado llamado «de curva elíptica». El jefe de Cloudflare dijo que convenía dar por afectado ese método, según Euronews.",
           "Calma en los organismos. La NSA y las demás agencias aclaran que los avances de la IA no son una amenaza «inmediata y generalizada».",
-          "Lejos del máximo. En octubre de 2025, el bitcóin superó los 126.000 dólares. Desde entonces ha perdido cerca de un 58%, según EFE.",
+          "Lejos del máximo. En octubre de 2025, Bitcoin superó los 126.000 dólares. Desde entonces ha perdido cerca de un 58%, según EFE.",
           "Lo que se discute. Si la red de Bitcoin podrá cambiar a tiempo a un cifrado más seguro."
         ],
         "claves": [
@@ -229,7 +229,7 @@
       },
       "fuentes": [
         {
-          "nombre": "EFE (vía Infobae): la caída del bitcóin",
+          "nombre": "EFE (vía Infobae): la caída de Bitcoin",
           "url": "https://www.infobae.com/america/agencias/2026/12/03/el-bitcoin-cae-13-hasta-su-minimo-en-dos-anos-ante-alerta-de-seguridad-criptografica/"
         },
         {
@@ -247,10 +247,10 @@
       "titulo": "BBVA Research: España crecerá un 2,6% este año, pero frenará hasta 2028",
       "cifra": {
         "valor": "2,6%",
-        "texto": "crecimiento previsto del PIB español en 2026"
+        "texto": "Crecimiento previsto del PIB español en 2026"
       },
       "resumen": "El servicio de estudios del BBVA mantiene que la economía española crecerá un 2,6% en 2026 y prevé un 2,2% en 2027 y un 2% en 2028. Avisa de que la energía cara y los tipos de interés más altos frenarán el consumo y la inversión, y de que la inflación seguirá por encima de la de la zona euro.",
-      "porque": "estas previsiones anticipan si habrá más o menos empleo y cómo evolucionarán los precios y los sueldos.",
+      "porque": "Estas previsiones anticipan si habrá más o menos empleo y cómo evolucionarán los precios y los sueldos.",
       "teAfecta": "Si BBVA acierta, los precios seguirán subiendo con fuerza (un 3,8% este año y un 3,6% el que viene) y los préstamos e hipotecas costarán más.",
       "minutosMas": 2,
       "detalle": {

@@ -7,7 +7,7 @@
   "dato": {
     "seccion": "economia",
     "cifra": "−13%",
-    "frase": "cayó el bitcóin el jueves, hasta su precio más bajo en dos años, tras la alerta de EE. UU. sobre el cifrado.",
+    "frase": "Es lo que cayó Bitcoin el jueves, hasta su precio más bajo en dos años, tras la alerta de EE. UU. sobre el cifrado.",
     "detalle": "Llegó a cotizar por debajo de 52.000 dólares. En lo que va de año pierde alrededor de un 40%. Fuente: EFE."
   },
   "noticias": [
@@ -18,7 +18,7 @@
         "psoe"
       ],
       "resumen": "La Fiscalía Anticorrupción no apoya, de momento, la petición de la UCO de investigar al presidente en funciones, Pedro Sánchez, en el caso Leire. Antes pide que declaren como investigados el exdirigente socialista Santos Cerdán, la exmilitante Leire Díez y el empresario Javier Pérez Dolset, las personas cuyos mensajes y conversaciones mencionan a Sánchez.",
-      "porque": "sin el apoyo de la Fiscalía es menos probable, por ahora, que el caso llegue al Tribunal Supremo.",
+      "porque": "Sin el apoyo de la Fiscalía es menos probable, por ahora, que el caso llegue al Tribunal Supremo.",
       "minutosMas": 2,
       "detalle": {
         "parrafos": [
@@ -59,7 +59,7 @@
         "psoe"
       ],
       "resumen": "Vox ha presentado una querella en el Tribunal Supremo contra Pedro Sánchez y el ministro en funciones Félix Bolaños, y pide que la Guardia Civil registre el Gabinete de la Presidencia en La Moncloa. El PP avisa de que «no habrá amnistía ni indultos». Sánchez lo niega todo y cree «muy peligroso» sacar conclusiones de hechos que, según él, son falsos.",
-      "porque": "los dos partidos que negocian el próximo Gobierno van a por Sánchez, mientras él mantiene que no hay pruebas contra él.",
+      "porque": "Los dos partidos que negocian el próximo Gobierno van a por Sánchez, mientras él mantiene que no hay pruebas contra él.",
       "minutosMas": 2,
       "detalle": {
         "parrafos": [
@@ -110,7 +110,7 @@
         "psoe"
       ],
       "resumen": "La Audiencia Nacional investiga si un grupo trató de boicotear causas judiciales que afectaban al PSOE y al Gobierno. La UCO cree que Sánchez tuvo un «papel relevante». Él lo niega y, de momento, no está investigado.",
-      "porque": "es el caso que más pesa sobre Sánchez justo cuando deja el liderazgo del PSOE.",
+      "porque": "Es el caso que más pesa sobre Sánchez justo cuando deja el liderazgo del PSOE.",
       "minutosMas": 2,
       "detalle": {
         "parrafos": [
@@ -152,7 +152,7 @@
       "titulo": "Una IA encuentra una grieta teórica en el cifrado del futuro",
       "partidos": [],
       "resumen": "Anthropic, la empresa que crea la IA Claude, ha publicado que sus modelos descubrieron un nuevo método matemático contra el cifrado «poscuántico», el que se está preparando para resistir a los futuros ordenadores cuánticos. La propia empresa y los expertos insisten en que hoy no pone en riesgo tus mensajes ni tu banco: con las claves reales, el método es más lento que los ataques que ya se conocen.",
-      "porque": "muestra que la IA ya puede encontrar fallos en las matemáticas que protegen internet, y obliga a revisar los candados del futuro.",
+      "porque": "Muestra que la IA ya puede encontrar fallos en las matemáticas que protegen internet, y obliga a revisar los candados del futuro.",
       "minutosMas": 2,
       "detalle": {
         "parrafos": [
@@ -189,19 +189,19 @@
       "titulo": "EE. UU. pide cambiar ya los «candados» de internet: qué consecuencias puede tener",
       "partidos": [],
       "resumen": "La NSA, la agencia de inteligencia de EE. UU., ha pedido acelerar «de inmediato» el paso al cifrado poscuántico, porque varias empresas de IA le han comunicado hallazgos que afectan a parte del cifrado actual. Ocho tecnológicas, como Apple, Google, Microsoft, Amazon, OpenAI y Anthropic, respaldan la llamada. Las agencias aclaran que no es una amenaza «inmediata y generalizada».",
-      "porque": "si algún día se rompiera el cifrado, peligrarían los bancos, los mensajes y servicios básicos. Y el bitcóin ya lo ha notado.",
+      "porque": "Si algún día se rompiera el cifrado, peligrarían los bancos, los mensajes y servicios básicos. Y Bitcoin ya lo ha notado.",
       "minutosMas": 2,
       "detalle": {
         "parrafos": [
           "«Guarda ahora, descifra después». Según la NSA, hay adversarios que ya recogen datos cifrados para leerlos cuando tengan la tecnología para hacerlo. Por eso hay prisa por cambiar los candados antes de que se rompan.",
           "Lo que podría pasar. Si el cifrado se rompiera, serían más fáciles los ciberataques, costaría saber si un mensaje es auténtico y se podrían leer datos guardados durante años. Lo más vulnerable serían los sistemas difíciles de actualizar, como hospitales o el control del tráfico aéreo, según Infobae.",
-          "El primer golpe, en los mercados. El bitcóin cayó un 13% el jueves, hasta su mínimo en dos años. El jefe de Cloudflare dijo que convenía dar por afectados dos métodos de cifrado, uno de ellos el que usa Bitcoin para firmar las transferencias, según Euronews.",
+          "El primer golpe, en los mercados. Bitcoin cayó un 13% el jueves, hasta su mínimo en dos años. El jefe de Cloudflare dijo que convenía dar por afectados dos métodos de cifrado, uno de ellos el que usa Bitcoin para firmar las transferencias, según Euronews.",
           "Qué puedes hacer tú. Por ahora, nada distinto: tu banco y tus apps siguen protegidos. Mantén el móvil y las aplicaciones actualizados, porque los cambios de cifrado llegarán con las actualizaciones."
         ],
         "claves": [
           "Aviso de la NSA",
           "8 tecnológicas lo respaldan",
-          "Bitcóin: −13%"
+          "Bitcoin: −13%"
         ],
         "ahora": "Qué calendario fijan los bancos y los gobiernos para cambiar el cifrado."
       },
@@ -219,11 +219,11 @@
           "url": "https://www.infobae.com/america/mundo/2026/12/03/rumores-de-un-avance-clave-de-la-inteligencia-artificial-en-criptografia-desataron-alarma-en-la-comunidad-cientifica/"
         },
         {
-          "nombre": "EFE (vía Infobae): el desplome del bitcóin",
+          "nombre": "EFE (vía Infobae): el desplome de Bitcoin",
           "url": "https://www.infobae.com/america/agencias/2026/12/03/el-bitcoin-cae-13-hasta-su-minimo-en-dos-anos-ante-alerta-de-seguridad-criptografica/"
         },
         {
-          "nombre": "Euronews (en inglés): el bitcóin y Cloudflare",
+          "nombre": "Euronews (en inglés): Bitcoin y Cloudflare",
           "url": "https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography"
         }
       ],
@@ -239,7 +239,7 @@
         "fa"
       ],
       "resumen": "Las juntas electorales provinciales empiezan hoy a las 10:00 el escrutinio general del 29N, en el que se suman los votos de los españoles que viven en el extranjero (el voto CERA). Tienen hasta el lunes 7. Pueden cambiar cuatro escaños, aunque no la mayoría de PP y Vox.",
-      "porque": "es el último paso antes de que los resultados sean oficiales.",
+      "porque": "Es el último paso antes de que los resultados sean oficiales.",
       "minutosMas": 1,
       "detalle": {
         "parrafos": [
@@ -275,7 +275,7 @@
       "titulo": "El euro cae a su nivel más bajo frente al dólar en 20 meses",
       "partidos": [],
       "resumen": "El euro cayó el jueves a su mínimo en 20 meses frente al dólar, cerca de 1,08 dólares. El Banco Central Europeo fijó el cambio de referencia en 1,0827. Los buenos datos de la economía de EE. UU. refuerzan la idea de que la Reserva Federal subirá los tipos de interés, y eso hace más atractivo el dólar.",
-      "porque": "un euro más barato encarece lo que se paga en dólares, del petróleo a un viaje a Nueva York.",
+      "porque": "Un euro más barato encarece lo que se paga en dólares, del petróleo a un viaje a Nueva York.",
       "minutosMas": 1,
       "detalle": {
         "parrafos": [
@@ -306,7 +306,7 @@
       "titulo": "Edmundo González vuelve a Venezuela tras dos años de exilio en España",
       "partidos": [],
       "resumen": "El opositor venezolano Edmundo González Urrutia regresó el jueves a Caracas tras más de dos años exiliado en España. Vuelve 11 meses después de que fuerzas de EE. UU. capturaran a Nicolás Maduro, en un país que ahora gobierna Delcy Rodríguez y que negocia una transición.",
-      "porque": "la oposición le considera el ganador de las elecciones de 2024, y su vuelta abre una nueva etapa en Venezuela.",
+      "porque": "La oposición le considera el ganador de las elecciones de 2024, y su vuelta abre una nueva etapa en Venezuela.",
       "minutosMas": 1,
       "detalle": {
         "parrafos": [
@@ -346,7 +346,7 @@
       "titulo": "Granada será la Capital Europea de la Cultura en 2031",
       "partidos": [],
       "resumen": "Un comité de expertos internacionales ha elegido a Granada como Capital Europea de la Cultura 2031. Se impuso en la final a Cáceres, Las Palmas de Gran Canaria y Oviedo. Compartirá el título con una ciudad de Malta.",
-      "porque": "supone un año de programación cultural, visitantes e inversión, como vivieron antes Salamanca o San Sebastián.",
+      "porque": "Supone un año de programación cultural, visitantes e inversión, como vivieron antes Salamanca o San Sebastián.",
       "minutosMas": 1,
       "detalle": {
         "parrafos": [
@@ -382,7 +382,7 @@
       "titulo": "El Real Ávila, de Segunda RFEF, elimina al Getafe de la Copa",
       "partidos": [],
       "resumen": "El Real Ávila, penúltimo de su grupo en Segunda Federación (la cuarta categoría), ganó 1-0 al Getafe, de Primera, y pasa por primera vez en su historia a dieciseisavos de la Copa del Rey. Marcó Moha Ndiaye en el minuto 53, en un partido con mucha niebla.",
-      "porque": "es la magia de la Copa: un equipo modesto tumba a uno que juega en Europa.",
+      "porque": "Es la magia de la Copa: un equipo modesto tumba a uno que juega en Europa.",
       "minutosMas": 1,
       "detalle": {
         "parrafos": [
