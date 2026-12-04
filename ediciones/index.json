@@ -1,6 +1,19 @@
 {
   "ediciones": [
     {
+      "fecha": "2026-12-04",
+      "numero": 22,
+      "resumen": "La Fiscalía frena por ahora a la UCO, la IA y el cifrado, el voto exterior y Granada 2031",
+      "secciones": [
+        "espana",
+        "economia",
+        "internacional",
+        "sociedad",
+        "ciencia",
+        "deportes"
+      ]
+    },
+    {
       "fecha": "2026-12-03",
       "numero": 21,
       "resumen": "La UCO pide investigar a Sánchez, Armengol al frente del PSOE, el récord de Inditex y el Barça-Atlético",

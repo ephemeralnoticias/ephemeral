@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-04",
   "votacion": "2026-11-29T09:00:00+01:00",
   "porque": {
     "titulo": "Por qué votamos ahora",
@@ -866,6 +866,31 @@
     }
   },
   "diario": [
+    {
+      "fecha": "2026-12-04",
+      "titulo": "La Fiscalía frena a la UCO y arranca el recuento del voto exterior",
+      "partidos": [
+        "psoe",
+        "pp",
+        "vox",
+        "fa"
+      ],
+      "texto": "Anticorrupción no apoya por ahora investigar a Sánchez y pide que antes declaren Cerdán, Leire Díez y Pérez Dolset. Vox se querella en el Supremo contra Sánchez y Bolaños; el PP avisa de que «no habrá amnistía ni indultos». Hoy empieza el escrutinio general con el voto CERA, que puede cambiar cuatro escaños pero no la mayoría de PP y Vox. Mañana, Comité Federal del PSOE.",
+      "fuentes": [
+        {
+          "nombre": "elDiario.es: la Fiscalía frena por ahora a la UCO",
+          "url": "https://www.eldiario.es/politica/fiscalia-rechaza-momento-imputacion-pedro-sanchez-caso-leire-diez-pedia-uco_1_13713748.html"
+        },
+        {
+          "nombre": "elDiario.es: la querella de Vox",
+          "url": "https://www.eldiario.es/politica/vox-querella-supremo-sanchez-bolanos-informe-uco_1_13713557.html"
+        },
+        {
+          "nombre": "Qué!: los cuatro escaños en juego",
+          "url": "https://www.que.es/2026/12/03/voto-cera-escrutinio-congreso/"
+        }
+      ]
+    },
     {
       "fecha": "2026-12-03",
       "titulo": "La UCO pide investigar a Sánchez y Armengol dirigirá el PSOE",

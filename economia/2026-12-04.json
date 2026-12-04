@@ -1,0 +1,299 @@
+{
+  "fecha": "2026-12-04",
+  "numero": 14,
+  "minutos": 9,
+  "titular": "El euro cae a mínimos de 20 meses, el Ibex frena su racha y Wall Street se divide entre la IA y la ciberseguridad. Además, el bitcóin se hunde un 13%.",
+  "entradilla": "Las noticias económicas del día, explicadas desde cero. Pulsa «Abrir» en cada una para la versión larga, con un glosario y lo que significa para tu bolsillo.",
+  "dato": {
+    "cifra": "1,0827 $",
+    "frase": "valía un euro el jueves, según el cambio de referencia del BCE: su nivel más bajo en 20 meses.",
+    "detalle": "Hace falta menos dinero en dólares para comprar un euro, y por tanto lo que se paga en dólares sale más caro. Fuente: EFE."
+  },
+  "noticias": [
+    {
+      "tema": "Divisas",
+      "titulo": "Euro-dólar: el euro cae a su nivel más bajo en 20 meses",
+      "cifra": {
+        "valor": "1,0827",
+        "texto": "dólares por euro, cambio de referencia del BCE el jueves"
+      },
+      "resumen": "El euro cayó el jueves a su mínimo en 20 meses frente al dólar, cerca de 1,08 dólares. El Banco Central Europeo (BCE) fijó el cambio de referencia en 1,0827 dólares. La caída se explica por los buenos datos de la economía estadounidense, que refuerzan la idea de que la Reserva Federal subirá los tipos de interés.",
+      "porque": "el euro-dólar es el precio más importante del mundo entre dos monedas: marca lo que pagamos por todo lo que se compra en dólares.",
+      "teAfecta": "Si viajas a EE. UU., compras en webs que cobran en dólares o pagas suscripciones en dólares, todo te sale algo más caro. También el petróleo, que se paga en dólares, y eso acaba llegando a la gasolina.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Cómo se lee. «1,08» quiere decir que un euro se cambia por 1,08 dólares. Si la cifra baja, el euro vale menos (se «deprecia») y el dólar vale más (se «aprecia»).",
+          "Por qué cae ahora. Cuando la Reserva Federal sube los tipos de interés, los bonos de EE. UU. pagan más. Los inversores mueven su dinero hacia allí, compran dólares para hacerlo y el dólar sube. EFE explica que ha aumentado la diferencia de rentabilidad entre los bonos de EE. UU. y los alemanes.",
+          "Las dos citas. La Reserva Federal decide sus tipos el 9 de diciembre. El BCE, el 17. Según EFE, se espera que el BCE suba sus tipos un cuarto de punto, hasta el 2,75%, pero que no los suba más después.",
+          "No todo es malo. Un euro barato ayuda a las empresas europeas que exportan, porque sus productos salen más baratos para los compradores de fuera."
+        ],
+        "claves": [
+          "Mínimo en 20 meses",
+          "Fed: 9 de diciembre",
+          "BCE: 17 de diciembre"
+        ],
+        "glosario": [
+          {
+            "termino": "Tipo de cambio",
+            "definicion": "El precio de una moneda expresado en otra. El euro-dólar dice cuántos dólares cuesta un euro."
+          },
+          {
+            "termino": "Reserva Federal (Fed)",
+            "definicion": "El banco central de Estados Unidos. Fija los tipos de interés del dólar."
+          },
+          {
+            "termino": "Tipos de interés",
+            "definicion": "El precio del dinero: lo que se paga por pedir un préstamo y lo que se cobra por ahorrar o prestar."
+          },
+          {
+            "termino": "Depreciación",
+            "definicion": "Cuando una moneda pierde valor frente a otra. Lo contrario es la apreciación."
+          }
+        ],
+        "ahora": "La decisión de la Reserva Federal del día 9."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): el euro, en mínimos de 20 meses",
+          "url": "https://www.infobae.com/america/agencias/2026/12/03/el-euro-cae-a-un-minimo-desde-hace-20-meses-pero-se-mantiene-cerca-de-los-108-dolares/"
+        },
+        {
+          "nombre": "Noticias SIN (EFE): el cambio de referencia",
+          "url": "https://noticiassin.com/economia/mundial/2026/12/03/el-euro-cae-a-minimo-de-20-meses-cerca-de-108-dolares-2181766"
+        }
+      ]
+    },
+    {
+      "tema": "Ibex 35",
+      "titulo": "El Ibex 35 cae un 0,29% y corta cinco días de subidas",
+      "cifra": {
+        "valor": "19.590",
+        "texto": "puntos al cierre del jueves (−0,29%)"
+      },
+      "resumen": "El Ibex 35 cerró el jueves en 19.590 puntos, 57 menos que el día anterior. Los bancos tiraron a la baja, en una jornada marcada por las dudas sobre el cifrado. Así terminó una racha de cinco sesiones seguidas de subidas.",
+      "porque": "el Ibex 35 es el termómetro de las grandes empresas españolas: cuando baja, baja el valor de muchos ahorros y planes de pensiones.",
+      "teAfecta": "Si tienes un fondo o un plan de pensiones con acciones españolas, el jueves perdió algo de valor. Un día de bajada no cambia el balance del año: el Ibex sigue subiendo más de un 12% en 2026.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Cómo fue la sesión. Abrió en 19.626 puntos, llegó a un máximo de 19.709 y a un mínimo de 19.476, y cerró en 19.590, según datos de Yahoo Finance recogidos por Teleceuta.",
+          "Quién bajó. Todos los bancos cayeron. Según El Folio, la alerta sobre el cifrado afectó al sector financiero. Fluidra también bajó, después de que el banco JP Morgan rebajara su opinión sobre la empresa.",
+          "Un aplazamiento. Aena, la empresa que gestiona los aeropuertos, aplazó tras las elecciones la presentación de su plan estratégico 2027-2031, según Bolsamanía.",
+          "Lejos del récord del año. El Ibex está cerca de un 4% por debajo de su máximo de las últimas 52 semanas (20.356 puntos), según Investing.com."
+        ],
+        "claves": [
+          "19.590 puntos",
+          "Bancos, a la baja",
+          "Fin de 5 sesiones al alza"
+        ],
+        "glosario": [
+          {
+            "termino": "Ibex 35",
+            "definicion": "El índice que agrupa a las 35 empresas más negociadas de la Bolsa española. Si sube, en general han subido sus acciones."
+          },
+          {
+            "termino": "Punto",
+            "definicion": "La unidad en la que se mide un índice. Lo importante es comparar: 57 puntos menos sobre 19.647 equivale a un 0,29% menos."
+          },
+          {
+            "termino": "Recomendación de un analista",
+            "definicion": "La opinión de un banco o experto sobre si conviene comprar, mantener o vender una acción. Cuando la rebaja, el precio suele bajar."
+          }
+        ],
+        "ahora": "El dato de empleo de EE. UU., que se publica hoy y puede mover las bolsas."
+      },
+      "fuentes": [
+        {
+          "nombre": "Bolsamanía: el cierre, presionado por los bancos",
+          "url": "https://www.bolsamania.com/noticias/cronica-ibex/ibex-europa-tranquilos-todas-miradas-huang--24359406.html"
+        },
+        {
+          "nombre": "El Folio: la banca y el cifrado",
+          "url": "https://elfolio.es/bolsa-hoy-3-diciembre-2026-ibex-35/"
+        },
+        {
+          "nombre": "Teleceuta: los datos de la sesión",
+          "url": "https://teleceuta.com/ibex-35-de-hoy-3-de-diciembre-descenso-del-029/"
+        },
+        {
+          "nombre": "Pressdigital: los riesgos de la IA",
+          "url": "https://www.pressdigital.es/articulo/economia/2026-12-03/6120280-ibex-35-retrocede-029-roza-19600-puntos-ante-riesgos-ia-cifrado"
+        }
+      ]
+    },
+    {
+      "tema": "Wall Street",
+      "titulo": "Wall Street cierra mixto: suben la ciberseguridad y el Nasdaq, baja el Dow Jones",
+      "cifra": {
+        "valor": "+13,5%",
+        "texto": "subida de CrowdStrike, empresa de ciberseguridad, el jueves"
+      },
+      "resumen": "Las bolsas de Nueva York cerraron el jueves sin una dirección clara. El Nasdaq subió un 0,34%, hasta 24.773 puntos. El S&P 500 apenas se movió (+0,06%, 7.405 puntos) y el Dow Jones bajó un 0,2%, hasta 51.156. Las empresas de ciberseguridad se dispararon tras el aviso de la NSA sobre el cifrado.",
+      "porque": "Wall Street es la mayor bolsa del mundo: lo que pasa allí suele marcar el tono de las demás al día siguiente.",
+      "teAfecta": "Si tienes un fondo indexado al S&P 500, tu dinero está invertido en estas empresas. Muchos jóvenes empiezan a invertir justo así.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Los tres índices. El Dow Jones agrupa 30 grandes empresas clásicas, el S&P 500 a las 500 mayores y el Nasdaq está lleno de tecnológicas. Por eso pueden ir en direcciones distintas el mismo día.",
+          "Ganadores. Las empresas de ciberseguridad, como CrowdStrike (+13,5%) y Cloudflare (+13%), y fabricantes de chips como AMD (+7%), Micron (+5,8%) e Intel (+4%), según EFE.",
+          "Perdedores. Microsoft (−1,98%), Amazon (−1,4%) y Meta (−2,9%). Salesforce cayó un 4,93% porque sus previsiones de ingresos decepcionaron. Nvidia volvió a bajar mientras su consejero delegado, Jensen Huang, comparecía ante el Senado.",
+          "Lo que viene. Hoy se publica el dato oficial de empleo de EE. UU., y la Reserva Federal decide sus tipos el día 9."
+        ],
+        "claves": [
+          "Nasdaq: +0,34%",
+          "S&P 500: +0,06%",
+          "Dow Jones: −0,2%"
+        ],
+        "glosario": [
+          {
+            "termino": "S&P 500",
+            "definicion": "El índice de las 500 mayores empresas de EE. UU. Es el que siguen muchos fondos indexados."
+          },
+          {
+            "termino": "Nasdaq",
+            "definicion": "Una bolsa de Nueva York, y su índice principal, con mucho peso de tecnológicas como Apple, Microsoft o Nvidia."
+          },
+          {
+            "termino": "Dow Jones",
+            "definicion": "El índice más antiguo de Wall Street. Agrupa a 30 grandes empresas."
+          },
+          {
+            "termino": "Previsiones (o guidance)",
+            "definicion": "Lo que una empresa espera ingresar o ganar en los próximos meses. Si decepcionan, la acción suele caer."
+          }
+        ],
+        "ahora": "El informe de empleo de hoy."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): el cierre de Wall Street",
+          "url": "https://www.infobae.com/america/agencias/2026/12/03/wall-street-cierra-mixto-y-el-nasdaq-sube-034-pese-a-alertas-sobre-seguridad-de-la-ia/"
+        },
+        {
+          "nombre": "La Nación: a la espera del empleo",
+          "url": "https://www.lanacion.com.ar/estados-unidos/wall-street-cierra-sin-rumbo-claro-a-la-espera-de-datos-de-empleo-en-eeuu-nid03122026/"
+        },
+        {
+          "nombre": "El CEO: Salesforce y el Dow Jones",
+          "url": "https://elceo.com/mercados/bmv-ipc-wall-street-hoy-3-de-diciembre-de-2026-cierre/"
+        },
+        {
+          "nombre": "Infobae: ciberseguridad y Nvidia",
+          "url": "https://www.infobae.com/estados-unidos/2026/12/03/los-indices-de-wall-street-cierran-mixtos-con-alzas-de-la-ciberseguridad-y-retroceso-de-nvidia/"
+        }
+      ]
+    },
+    {
+      "tema": "Criptomonedas",
+      "titulo": "El bitcóin se hunde un 13% por el miedo al fin del cifrado actual",
+      "cifra": {
+        "valor": "51.922 $",
+        "texto": "precio del bitcóin el jueves por la tarde (hora de Nueva York)"
+      },
+      "resumen": "El bitcóin cayó el jueves un 13%, por debajo de 52.000 dólares, su precio más bajo en dos años. La caída llegó un día después de que la NSA y otros organismos de EE. UU. pidieran acelerar el cambio a un cifrado nuevo, porque varias empresas de IA les han comunicado hallazgos que afectan a parte del cifrado actual.",
+      "porque": "el bitcóin depende por completo del cifrado: si su seguridad se pone en duda, los inversores venden.",
+      "teAfecta": "Si tienes criptomonedas, el jueves perdieron valor. Son inversiones muy volátiles: en lo que va de año, el bitcóin ha caído alrededor de un 40%. Esto no es una recomendación de inversión.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Por qué afecta al bitcóin. Cada transferencia de bitcóin se firma con una clave secreta, usando un tipo de cifrado llamado «de curva elíptica». El jefe de Cloudflare dijo que convenía dar por afectado ese método, según Euronews.",
+          "Calma en los organismos. La NSA y las demás agencias aclaran que los avances de la IA no son una amenaza «inmediata y generalizada».",
+          "Lejos del máximo. En octubre de 2025, el bitcóin superó los 126.000 dólares. Desde entonces ha perdido cerca de un 58%, según EFE.",
+          "Lo que se discute. Si la red de Bitcoin podrá cambiar a tiempo a un cifrado más seguro."
+        ],
+        "claves": [
+          "−13% en un día",
+          "Mínimo en 2 años",
+          "−40% en 2026"
+        ],
+        "glosario": [
+          {
+            "termino": "Criptomoneda",
+            "definicion": "Dinero digital que funciona sin un banco central, gracias a la criptografía y a una red de ordenadores."
+          },
+          {
+            "termino": "Clave privada",
+            "definicion": "El código secreto que permite gastar unas criptomonedas. Quien la tiene, controla el dinero."
+          },
+          {
+            "termino": "Volatilidad",
+            "definicion": "Lo mucho y lo rápido que sube y baja un precio. Cuanto más volátil, más riesgo."
+          },
+          {
+            "termino": "Criptografía poscuántica",
+            "definicion": "Nuevos métodos de cifrado diseñados para resistir a los futuros ordenadores cuánticos."
+          }
+        ],
+        "ahora": "Si las grandes plataformas de criptomonedas anuncian cambios de seguridad."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): la caída del bitcóin",
+          "url": "https://www.infobae.com/america/agencias/2026/12/03/el-bitcoin-cae-13-hasta-su-minimo-en-dos-anos-ante-alerta-de-seguridad-criptografica/"
+        },
+        {
+          "nombre": "Bloomberg (vía Yahoo Finanzas): mínimos de dos años",
+          "url": "https://es.finance.yahoo.com/noticias/bitcoin-cae-m%C3%ADnimos-a%C3%B1os-temor-102832046.html"
+        },
+        {
+          "nombre": "Euronews (en inglés): el aviso de Cloudflare",
+          "url": "https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography"
+        }
+      ]
+    },
+    {
+      "tema": "Coyuntura",
+      "titulo": "BBVA Research: España crecerá un 2,6% este año, pero frenará hasta 2028",
+      "cifra": {
+        "valor": "2,6%",
+        "texto": "crecimiento previsto del PIB español en 2026"
+      },
+      "resumen": "El servicio de estudios del BBVA mantiene que la economía española crecerá un 2,6% en 2026 y prevé un 2,2% en 2027 y un 2% en 2028. Avisa de que la energía cara y los tipos de interés más altos frenarán el consumo y la inversión, y de que la inflación seguirá por encima de la de la zona euro.",
+      "porque": "estas previsiones anticipan si habrá más o menos empleo y cómo evolucionarán los precios y los sueldos.",
+      "teAfecta": "Si BBVA acierta, los precios seguirán subiendo con fuerza (un 3,8% este año y un 3,6% el que viene) y los préstamos e hipotecas costarán más.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Qué sostiene el crecimiento. El empleo, el consumo de los hogares y las exportaciones, según BBVA Research.",
+          "Qué lo frena. El encarecimiento de la energía, ligado a la guerra con Irán, y la subida de los tipos de interés. El consumo de los hogares pasaría de crecer un 3,1% este año a un 2,2% en 2027.",
+          "Comparación. La inflación española sería del 3,8% en 2026 y del 3,6% en 2027, frente al 3,1% y el 2,7% de la zona euro."
+        ],
+        "claves": [
+          "2026: 2,6%",
+          "2027: 2,2%",
+          "Inflación: 3,8%"
+        ],
+        "glosario": [
+          {
+            "termino": "PIB",
+            "definicion": "El valor de todo lo que produce un país en un año. Si crece, la economía se expande."
+          },
+          {
+            "termino": "Inflación",
+            "definicion": "La subida general de los precios. Con un 3,8%, lo que costaba 100 euros pasa a costar 103,80."
+          },
+          {
+            "termino": "Servicio de estudios",
+            "definicion": "El equipo de economistas de un banco o institución que analiza la economía y hace previsiones."
+          }
+        ],
+        "ahora": "Si el BCE sube los tipos el 17 de diciembre."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): la previsión",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/03/bbva-research-mantiene-su-prevision-de-crecimiento-de-la-economia-para-2026-en-el-26/"
+        },
+        {
+          "nombre": "BBVA: el informe Situación España",
+          "url": "https://www.bbva.com/es/economia-y-finanzas/bbva-research-preve-que-el-crecimiento-de-espana-se-situe-alrededor-del-2-hasta-2028/"
+        },
+        {
+          "nombre": "El Diario de Madrid: hasta 2028",
+          "url": "https://www.eldiariodemadrid.es/economia/bbva-research-preve-que-economia-espanola-crezca-26-ano-modere-avance-2028/20261203165057148757.html"
+        }
+      ]
+    }
+  ]
+}

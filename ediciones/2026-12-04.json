@@ -1,0 +1,424 @@
+{
+  "fecha": "2026-12-04",
+  "numero": 22,
+  "minutos": 6,
+  "titular": "La Fiscalía frena por ahora la petición de la UCO de investigar a Sánchez. Y la IA pone a prueba los «candados» que protegen internet.",
+  "entradilla": "Hoy, tres noticias sobre Sánchez y el caso Leire: qué decide la Fiscalía, qué piden los partidos y las claves del caso. Además, explicamos qué ha descubierto la IA sobre el cifrado y qué consecuencias puede tener, y te contamos el recuento del voto exterior, el regreso de Edmundo González a Venezuela y la capitalidad cultural de Granada.",
+  "dato": {
+    "seccion": "economia",
+    "cifra": "−13%",
+    "frase": "cayó el bitcóin el jueves, hasta su precio más bajo en dos años, tras la alerta de EE. UU. sobre el cifrado.",
+    "detalle": "Llegó a cotizar por debajo de 52.000 dólares. En lo que va de año pierde alrededor de un 40%. Fuente: EFE."
+  },
+  "noticias": [
+    {
+      "seccion": "espana",
+      "titulo": "La Fiscalía frena por ahora la petición de investigar a Sánchez",
+      "partidos": [
+        "psoe"
+      ],
+      "resumen": "La Fiscalía Anticorrupción no apoya, de momento, la petición de la UCO de investigar al presidente en funciones, Pedro Sánchez, en el caso Leire. Antes pide que declaren como investigados el exdirigente socialista Santos Cerdán, la exmilitante Leire Díez y el empresario Javier Pérez Dolset, las personas cuyos mensajes y conversaciones mencionan a Sánchez.",
+      "porque": "sin el apoyo de la Fiscalía es menos probable, por ahora, que el caso llegue al Tribunal Supremo.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Qué dicen las fiscales. Las fiscales Elisa Lamelas y Mar Scharfhausen recuerdan que, para investigar a un aforado, hace falta una base de indicios suficiente que vaya más allá de «meras sospechas, conjeturas o afirmaciones genéricas». Primero quieren escuchar a esos tres investigados, que todavía no han declarado.",
+          "Qué es estar aforado. Algunos cargos, como el presidente del Gobierno o los diputados, solo pueden ser investigados por el Tribunal Supremo. Si el juez de la Audiencia Nacional, Santiago Pedraz, cree que hay indicios contra Sánchez, tiene que enviar al Supremo una «exposición razonada»: un escrito que explica por qué. Después, el Supremo decide.",
+          "En qué se basaba la UCO. Según elDiario.es, la petición se apoyaba en lo que otras personas decían de Sánchez, en dos reuniones que no están probadas y en la idea de que, como principal beneficiado, «tenía que saber» lo que se hacía.",
+          "Un precedente. En octubre, la Fiscalía ya se opuso a investigar al PSOE como partido en esta causa, y el juez siguió su criterio."
+        ],
+        "claves": [
+          "Primero, que declaren 3 investigados",
+          "Decide el juez Pedraz",
+          "Solo el Supremo puede investigar a Sánchez"
+        ],
+        "ahora": "Qué decide el juez Pedraz y cuándo cita a Cerdán, Leire Díez y Pérez Dolset."
+      },
+      "fuentes": [
+        {
+          "nombre": "elDiario.es: la Fiscalía frena por ahora a la UCO",
+          "url": "https://www.eldiario.es/politica/fiscalia-rechaza-momento-imputacion-pedro-sanchez-caso-leire-diez-pedia-uco_1_13713748.html"
+        },
+        {
+          "nombre": "La Región: Anticorrupción pide más datos",
+          "url": "https://www.laregion.es/espana/anticorrupcion-pide-datos-investigar-sanchez_1_20261203-4519750.html"
+        },
+        {
+          "nombre": "EFE (vía Infobae): el informe de la UCO",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/02/la-uco-pide-investigar-a-sanchez-al-ver-indicios-de-su-papel-relevante-en-el-caso-leire/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-04-balanza.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "Vox se querella en el Supremo contra Sánchez y Bolaños; el PSOE pide presunción de inocencia",
+      "partidos": [
+        "vox",
+        "pp",
+        "psoe"
+      ],
+      "resumen": "Vox ha presentado una querella en el Tribunal Supremo contra Pedro Sánchez y el ministro en funciones Félix Bolaños, y pide que la Guardia Civil registre el Gabinete de la Presidencia en La Moncloa. El PP avisa de que «no habrá amnistía ni indultos». Sánchez lo niega todo y cree «muy peligroso» sacar conclusiones de hechos que, según él, son falsos.",
+      "porque": "los dos partidos que negocian el próximo Gobierno van a por Sánchez, mientras él mantiene que no hay pruebas contra él.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Lo que pide Vox. Además de la imputación, quiere entrar en las dependencias del Gabinete de la Presidencia, «con volcado de sus equipos y correos». La querella se basa en el informe de la UCO. El Supremo todavía no se ha pronunciado.",
+          "Lo que dice el PP. Su secretario general, Miguel Tellado, aseguró que «el derrotado Pedro Sánchez está acorralado» y que el PP velará para que rinda cuentas.",
+          "Lo que dice Sánchez. «Yo no me he reunido nunca con las personas que se refieren en ese informe», afirmó. Según él, el documento no refleja «ninguna conducta concreta» suya ni mensajes en los que participe.",
+          "Dentro del PSOE. La expresidenta andaluza Susana Díaz reivindicó la «presunción de inocencia» de Sánchez, aunque echó en falta que el partido se querellara contra Leire Díez. El exministro José Luis Ábalos habló de una «cacería»."
+        ],
+        "claves": [
+          "Querella de Vox en el Supremo",
+          "PP: «Sin amnistía ni indultos»",
+          "Sánchez: «Nunca me he reunido»"
+        ],
+        "ahora": "Si el Supremo admite o no la querella de Vox. Y mañana, el Comité Federal del PSOE."
+      },
+      "fuentes": [
+        {
+          "nombre": "elDiario.es: la querella de Vox",
+          "url": "https://www.eldiario.es/politica/vox-querella-supremo-sanchez-bolanos-informe-uco_1_13713557.html"
+        },
+        {
+          "nombre": "El Distrito: lo que pide Vox",
+          "url": "https://eldistrito.es/vox-se-querella-contra-sanchez-y-bolanos-tras-el-informe-de-la-uco-y-pide-el-registro-de-moncloa/"
+        },
+        {
+          "nombre": "Actualidad.es: el Supremo, aún sin pronunciarse",
+          "url": "https://www.actualidad.es/politica/2026/12/03/vox-querella-a-pedro-sanchez-y-felix-bolanos-por-el-informe-de-la-uco/"
+        },
+        {
+          "nombre": "Diario Red: lo que dice el PP",
+          "url": "https://www.diario-red.com/espana/pp-avisa-que-habra-impunidad-sanchez-informe-uco-habra-amnistia-ni-indultos/20261202184445081340.html"
+        },
+        {
+          "nombre": "Notiprimicia: la respuesta de Sánchez",
+          "url": "https://www.notiprimicia.com/sanchez-arremete-contra-la-uco-y-cuestiona-el-informe-me-parece-muy-peligroso/"
+        },
+        {
+          "nombre": "elDiario.es: la jornada, en directo",
+          "url": "https://www.eldiario.es/politica/ultima-hora-actualidad-politica-directo_6_13712888.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-04-querella.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "El caso Leire, explicado: quién es quién y qué se investiga",
+      "partidos": [
+        "psoe"
+      ],
+      "resumen": "La Audiencia Nacional investiga si un grupo trató de boicotear causas judiciales que afectaban al PSOE y al Gobierno. La UCO cree que Sánchez tuvo un «papel relevante». Él lo niega y, de momento, no está investigado.",
+      "porque": "es el caso que más pesa sobre Sánchez justo cuando deja el liderazgo del PSOE.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Leire Díez. Exmilitante del PSOE y figura central de la investigación, que lleva su nombre. Está investigada y, según la Fiscalía, todavía no ha declarado en esta causa.",
+          "Santos Cerdán. Fue secretario de Organización del PSOE, el número tres del partido. La UCO le presenta como el «nexo de unión» entre el grupo y Sánchez.",
+          "Javier Pérez Dolset. Empresario investigado. En conversaciones recogidas por la UCO atribuye a Sánchez una supuesta orden al ministro Félix Bolaños, según Valencia Noticias. Bolaños niega haberse reunido con ellos.",
+          "«El one». Así se referían los investigados a Sánchez, según la UCO. Que alguien hable de una persona no prueba que esa persona participara: eso es lo que tendrán que aclarar los jueces.",
+          "Las fechas clave. El 30 de noviembre, Sánchez dejó la secretaría general del PSOE. El 2 de diciembre se conoció el informe de la UCO. El 3, la Fiscalía pidió escuchar primero a los investigados."
+        ],
+        "claves": [
+          "Presunta trama contra jueces",
+          "Sánchez no está investigado",
+          "Cerdán, Leire Díez y Dolset, a declarar"
+        ],
+        "ahora": "Las declaraciones de los investigados."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): el informe de la UCO",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/02/la-uco-pide-investigar-a-sanchez-al-ver-indicios-de-su-papel-relevante-en-el-caso-leire/"
+        },
+        {
+          "nombre": "Valencia Noticias: qué lleva a la UCO a señalar a Sánchez",
+          "url": "https://valencianoticias.com/caso-leire-diez-que-lleva-a-la-uco-a-senalar-a-sanchez/"
+        },
+        {
+          "nombre": "elDiario.es: la Fiscalía frena por ahora a la UCO",
+          "url": "https://www.eldiario.es/politica/fiscalia-rechaza-momento-imputacion-pedro-sanchez-caso-leire-diez-pedia-uco_1_13713748.html"
+        },
+        {
+          "nombre": "Público: Bolaños niega las reuniones",
+          "url": "https://www.publico.es/politica/gobierno/sanchez-psoe-estallan-informe-uco-cuestionan-investigacion-garantias-judiciales.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-04-red.svg"
+    },
+    {
+      "seccion": "ciencia",
+      "titulo": "Una IA encuentra una grieta teórica en el cifrado del futuro",
+      "partidos": [],
+      "resumen": "Anthropic, la empresa que crea la IA Claude, ha publicado que sus modelos descubrieron un nuevo método matemático contra el cifrado «poscuántico», el que se está preparando para resistir a los futuros ordenadores cuánticos. La propia empresa y los expertos insisten en que hoy no pone en riesgo tus mensajes ni tu banco: con las claves reales, el método es más lento que los ataques que ya se conocen.",
+      "porque": "muestra que la IA ya puede encontrar fallos en las matemáticas que protegen internet, y obliga a revisar los candados del futuro.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Qué es el cifrado. Es el «candado» matemático que protege tus pagos, tus mensajes y tus contraseñas. Funciona con problemas que son facilísimos de hacer en un sentido y casi imposibles de deshacer sin la clave.",
+          "Qué es lo «poscuántico». Los cifrados de hoy, como RSA, podrían romperse con un ordenador cuántico potente, que aún no existe. Por eso EE. UU. eligió unos estándares nuevos, llamados ML-KEM y ML-DSA, basados en unos problemas matemáticos llamados «retículos». Es ahí donde la IA ha encontrado el atajo teórico.",
+          "Qué dicen los expertos. El grupo de 21 criptógrafos que lo revisó dice que el trabajo «está muy lejos» de romper esos estándares. El experto Scott Aaronson recuerda que aprovechar la debilidad exigiría un ordenador cuántico que todavía no existe, según Euronews.",
+          "Y los rumores. Antes de la publicación circuló que una IA había roto RSA, el cifrado clásico. No se ha confirmado (lo explicamos en el bulo del día)."
+        ],
+        "claves": [
+          "Hallazgo teórico",
+          "Sin riesgo inmediato",
+          "Afecta al cifrado del futuro"
+        ],
+        "ahora": "Cómo se revisan los estándares de cifrado."
+      },
+      "fuentes": [
+        {
+          "nombre": "Euronews: la vía teórica que halló la IA",
+          "url": "https://es.euronews.com/2026/12/01/ia-claude-anthropic-halla-via-teorica-romper-cifrados-complejos-riesgo-inmediato"
+        },
+        {
+          "nombre": "Euronews: qué podría pasar con el cifrado",
+          "url": "https://es.euronews.com/2026/12/03/la-ia-podria-acabar-rompiendo-el-cifrado-que-protege-bancos-correos-y-mensajes"
+        },
+        {
+          "nombre": "Infobae: el hallazgo, explicado fácil",
+          "url": "https://infobae.com/estados-unidos/2026/12/01/que-encontro-la-ia-de-anthropic-en-el-cifrado-del-futuro-explicado-facil"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-04-candado.svg"
+    },
+    {
+      "seccion": "sociedad",
+      "titulo": "EE. UU. pide cambiar ya los «candados» de internet: qué consecuencias puede tener",
+      "partidos": [],
+      "resumen": "La NSA, la agencia de inteligencia de EE. UU., ha pedido acelerar «de inmediato» el paso al cifrado poscuántico, porque varias empresas de IA le han comunicado hallazgos que afectan a parte del cifrado actual. Ocho tecnológicas, como Apple, Google, Microsoft, Amazon, OpenAI y Anthropic, respaldan la llamada. Las agencias aclaran que no es una amenaza «inmediata y generalizada».",
+      "porque": "si algún día se rompiera el cifrado, peligrarían los bancos, los mensajes y servicios básicos. Y el bitcóin ya lo ha notado.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "«Guarda ahora, descifra después». Según la NSA, hay adversarios que ya recogen datos cifrados para leerlos cuando tengan la tecnología para hacerlo. Por eso hay prisa por cambiar los candados antes de que se rompan.",
+          "Lo que podría pasar. Si el cifrado se rompiera, serían más fáciles los ciberataques, costaría saber si un mensaje es auténtico y se podrían leer datos guardados durante años. Lo más vulnerable serían los sistemas difíciles de actualizar, como hospitales o el control del tráfico aéreo, según Infobae.",
+          "El primer golpe, en los mercados. El bitcóin cayó un 13% el jueves, hasta su mínimo en dos años. El jefe de Cloudflare dijo que convenía dar por afectados dos métodos de cifrado, uno de ellos el que usa Bitcoin para firmar las transferencias, según Euronews.",
+          "Qué puedes hacer tú. Por ahora, nada distinto: tu banco y tus apps siguen protegidos. Mantén el móvil y las aplicaciones actualizados, porque los cambios de cifrado llegarán con las actualizaciones."
+        ],
+        "claves": [
+          "Aviso de la NSA",
+          "8 tecnológicas lo respaldan",
+          "Bitcóin: −13%"
+        ],
+        "ahora": "Qué calendario fijan los bancos y los gobiernos para cambiar el cifrado."
+      },
+      "fuentes": [
+        {
+          "nombre": "Infobae: el aviso de la NSA",
+          "url": "https://www.infobae.com/estados-unidos/2026/12/02/estados-unidos-llamo-a-actualizar-los-sistemas-de-ciberseguridad-frente-a-la-futura-amenaza-de-la-computacion-cuantica/"
+        },
+        {
+          "nombre": "El Español: por qué urge el salto",
+          "url": "https://www.elespanol.com/omicrono/tecnologia/20261204/cifrado-internet-pende-hilo-realmente-urgente-salto-criptografia-poscuantica/1003744482689_0.html"
+        },
+        {
+          "nombre": "Infobae: de los rumores a las consecuencias",
+          "url": "https://www.infobae.com/america/mundo/2026/12/03/rumores-de-un-avance-clave-de-la-inteligencia-artificial-en-criptografia-desataron-alarma-en-la-comunidad-cientifica/"
+        },
+        {
+          "nombre": "EFE (vía Infobae): el desplome del bitcóin",
+          "url": "https://www.infobae.com/america/agencias/2026/12/03/el-bitcoin-cae-13-hasta-su-minimo-en-dos-anos-ante-alerta-de-seguridad-criptografica/"
+        },
+        {
+          "nombre": "Euronews (en inglés): el bitcóin y Cloudflare",
+          "url": "https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-04-llaves.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "Hoy se cuenta el voto exterior: cuatro escaños, en el aire",
+      "partidos": [
+        "psoe",
+        "pp",
+        "vox",
+        "fa"
+      ],
+      "resumen": "Las juntas electorales provinciales empiezan hoy a las 10:00 el escrutinio general del 29N, en el que se suman los votos de los españoles que viven en el extranjero (el voto CERA). Tienen hasta el lunes 7. Pueden cambiar cuatro escaños, aunque no la mayoría de PP y Vox.",
+      "porque": "es el último paso antes de que los resultados sean oficiales.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Los cuatro escaños. En Asturias, Frente Amplio se quedó a 121 votos de quitarle un escaño al PSOE. En Almería y Cuenca, el PP está a 492 y 660 votos de quitarle uno a Vox. En Burgos, Vox está a 872 votos de arrebatarle uno al PSOE, el único cambio que pasaría de un bloque a otro, según Qué!.",
+          "Qué es el voto CERA. Lo emiten los españoles inscritos como residentes en el extranjero. Llega desde los consulados y no se cuenta en la noche electoral.",
+          "Después. Las juntas proclaman a los electos. Los partidos pueden recurrir ante la Junta Electoral Central y luego ante el Tribunal Constitucional."
+        ],
+        "claves": [
+          "Del 4 al 7 de diciembre",
+          "4 escaños en juego",
+          "La mayoría de PP y Vox no cambia"
+        ],
+        "ahora": "Los resultados oficiales y la proclamación de los diputados."
+      },
+      "fuentes": [
+        {
+          "nombre": "Qué!: los cuatro escaños en juego",
+          "url": "https://www.que.es/2026/12/03/voto-cera-escrutinio-congreso/"
+        },
+        {
+          "nombre": "Europa Press (vía Infobae): cómo se cuenta",
+          "url": "https://www.infobae.com/espana/agencias/2026/11/28/los-votos-se-contaran-manana-a-las-20-horas-en-cada-mesa-y-desde-el-viernes-en-las-juntas-electorales-con-el-cera/"
+        },
+        {
+          "nombre": "Estrella Digital: qué pasa si cambia un escaño",
+          "url": "https://www.estrelladigital.es/espana/voto-exterior-29n-escrutinio-general-recursos-proclamacion-diputados-burgos-asturias/20261204061500454582.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-04-sobres.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "El euro cae a su nivel más bajo frente al dólar en 20 meses",
+      "partidos": [],
+      "resumen": "El euro cayó el jueves a su mínimo en 20 meses frente al dólar, cerca de 1,08 dólares. El Banco Central Europeo fijó el cambio de referencia en 1,0827. Los buenos datos de la economía de EE. UU. refuerzan la idea de que la Reserva Federal subirá los tipos de interés, y eso hace más atractivo el dólar.",
+      "porque": "un euro más barato encarece lo que se paga en dólares, del petróleo a un viaje a Nueva York.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Por qué cae. Cuando los tipos de interés suben más en EE. UU. que en Europa, el dinero se va hacia allí en busca de más rentabilidad, y el dólar se encarece.",
+          "Qué viene. La Reserva Federal decide sus tipos el 9 de diciembre y el BCE, el 17. Según EFE, se espera que el BCE suba sus tipos un cuarto de punto, hasta el 2,75%."
+        ],
+        "claves": [
+          "1,0827 dólares por euro",
+          "Mínimo en 20 meses",
+          "Fed: 9 dic · BCE: 17 dic"
+        ],
+        "ahora": "Lo explicamos desde cero en ephemeral economía."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): el euro, en mínimos",
+          "url": "https://www.infobae.com/america/agencias/2026/12/03/el-euro-cae-a-un-minimo-desde-hace-20-meses-pero-se-mantiene-cerca-de-los-108-dolares/"
+        },
+        {
+          "nombre": "Noticias SIN (EFE): el cambio del BCE",
+          "url": "https://noticiassin.com/economia/mundial/2026/12/03/el-euro-cae-a-minimo-de-20-meses-cerca-de-108-dolares-2181766"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-04-divisas.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "Edmundo González vuelve a Venezuela tras dos años de exilio en España",
+      "partidos": [],
+      "resumen": "El opositor venezolano Edmundo González Urrutia regresó el jueves a Caracas tras más de dos años exiliado en España. Vuelve 11 meses después de que fuerzas de EE. UU. capturaran a Nicolás Maduro, en un país que ahora gobierna Delcy Rodríguez y que negocia una transición.",
+      "porque": "la oposición le considera el ganador de las elecciones de 2024, y su vuelta abre una nueva etapa en Venezuela.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Por qué se fue. Salió de Venezuela en septiembre de 2024, después de que Maduro fuera proclamado vencedor de unas elecciones que la oposición considera fraudulentas.",
+          "Qué dijo. Antes de embarcar en Madrid, dijo que volvía «con la esperanza de recuperar la institucionalidad democrática».",
+          "Lo que sigue en pie. Según Estrella Digital, sobre él pesa todavía una orden de detención. María Corina Machado, que volvió en octubre, propone celebrar elecciones en 2027."
+        ],
+        "claves": [
+          "Más de 2 años de exilio",
+          "Maduro, capturado el 3 de enero",
+          "Elecciones, ¿en 2027?"
+        ],
+        "ahora": "Cómo responde el Gobierno de Delcy Rodríguez."
+      },
+      "fuentes": [
+        {
+          "nombre": "AFP (vía Yahoo): el regreso",
+          "url": "https://es-us.noticias.yahoo.com/excandidato-opositor-edmundo-gonz%C3%A1lez-regresa-032337713.html"
+        },
+        {
+          "nombre": "Telemundo: la llegada a Caracas",
+          "url": "https://telemundo.com/noticias/noticias-telemundo/internacional/edmundo-gonzalez-urrutia-regresa-venezuela-exilio-espana-maria-corina-rcna612751"
+        },
+        {
+          "nombre": "Metro (EFE): lo que dijo en Madrid",
+          "url": "https://metro.pr/noticias/2026/12/03/edmundo-gonzalez-regresa-a-venezuela-con-expectativas-y-mucha-alegria"
+        },
+        {
+          "nombre": "Estrella Digital: la orden de detención",
+          "url": "https://estrelladigital.es/mundo/edmundo-gonzalez-urrutia-regresa-venezuela-exilio-espana-orden-captura/20261203205200454577.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-04-avion.svg"
+    },
+    {
+      "seccion": "sociedad",
+      "titulo": "Granada será la Capital Europea de la Cultura en 2031",
+      "partidos": [],
+      "resumen": "Un comité de expertos internacionales ha elegido a Granada como Capital Europea de la Cultura 2031. Se impuso en la final a Cáceres, Las Palmas de Gran Canaria y Oviedo. Compartirá el título con una ciudad de Malta.",
+      "porque": "supone un año de programación cultural, visitantes e inversión, como vivieron antes Salamanca o San Sebastián.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "La candidatura. Pone en el centro el diálogo entre cultura y ciencia, con Lorca y el flamenco como protagonistas. En 2031, la Universidad de Granada cumplirá 500 años.",
+          "Un club pequeño. Es la quinta ciudad española con este título, según Euronews.",
+          "Lo que viene. El informe del jurado se publicará en alrededor de un mes."
+        ],
+        "claves": [
+          "Capital Europea de la Cultura",
+          "Año 2031",
+          "Quinta ciudad española"
+        ],
+        "ahora": "La programación que prepara la ciudad."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): el anuncio",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/03/granada-elegida-capital-europea-de-la-cultura-para-el-ano-2031/"
+        },
+        {
+          "nombre": "Euronews: la quinta ciudad española",
+          "url": "https://es.euronews.com/2026/12/03/granada-ha-sido-elegida-como-la-capital-europea-de-la-cultura-2031"
+        },
+        {
+          "nombre": "Qué!: Lorca y el flamenco",
+          "url": "https://www.que.es/2026/12/03/granada-capital-europea-cultura-2031/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-04-arcos.svg"
+    },
+    {
+      "seccion": "deportes",
+      "titulo": "El Real Ávila, de Segunda RFEF, elimina al Getafe de la Copa",
+      "partidos": [],
+      "resumen": "El Real Ávila, penúltimo de su grupo en Segunda Federación (la cuarta categoría), ganó 1-0 al Getafe, de Primera, y pasa por primera vez en su historia a dieciseisavos de la Copa del Rey. Marcó Moha Ndiaye en el minuto 53, en un partido con mucha niebla.",
+      "porque": "es la magia de la Copa: un equipo modesto tumba a uno que juega en Europa.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "A la tercera. El Real Ávila ya había rozado la hazaña ante el Valladolid y el Rayo, pero perdió en la prórroga.",
+          "No es el único. El Getafe es el séptimo equipo de Primera eliminado en dos rondas, según EFE.",
+          "El resto. Sevilla, Osasuna, Valencia y Málaga sí pasaron."
+        ],
+        "claves": [
+          "Real Ávila 1-0 Getafe",
+          "Gol de Ndiaye (53')",
+          "Primera vez en dieciseisavos"
+        ],
+        "ahora": "El sorteo de dieciseisavos."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): el resultado",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/03/el-real-avila-de-segunda-rfef-elimina-al-getafe-de-la-copa-del-rey-1-0/"
+        },
+        {
+          "nombre": "EFE (vía Infobae): la jornada de Copa",
+          "url": "https://www.infobae.com/america/agencias/2026/12/03/cronica-el-avila-anade-al-getafe-otro-primera-eliminado-en-copa-del-rey/"
+        },
+        {
+          "nombre": "COPE Ávila: un partido histórico",
+          "url": "https://www.cope.es/emisoras/castilla-y-leon/avila-provincia/avila/deportes-cope-avila/noticias/real-avila-elimina-getafe-pasa-primera-vez-historia-dieciseisavos-final-copa-rey-20261204_3488137.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-04-niebla.svg"
+    }
+  ],
+  "bulo": {
+    "titulo": "«Una IA ha roto el cifrado RSA-2048 que protege los bancos»",
+    "texto": "No hay pruebas. Durante varios días circuló que un modelo de IA había roto RSA, el cifrado clásico que usan bancos, webs y correos. Lo que se ha publicado es otra cosa: un hallazgo teórico contra el cifrado «poscuántico» del futuro, que hoy no sirve para atacar nada. Euronews y Qué! confirman que el rumor sobre RSA no se ha demostrado.",
+    "verificador": "Qué!",
+    "url": "https://www.que.es/2026/12/02/anthropic-cifrado-internet-rsa-2048",
+    "nota": "Ante un titular que anuncia «el fin de» algo, busca quién lo dice y si ha publicado pruebas. Los rumores de laboratorio viajan más rápido que los artículos científicos."
+  }
+}
