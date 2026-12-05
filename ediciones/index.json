@@ -1,6 +1,19 @@
 {
   "ediciones": [
     {
+      "fecha": "2026-12-05",
+      "numero": 23,
+      "resumen": "La gestora de Armengol, el voto exterior, el frenazo del empleo en EE. UU. y Lagarde rumbo a Davos",
+      "secciones": [
+        "espana",
+        "economia",
+        "internacional",
+        "sociedad",
+        "ciencia",
+        "deportes"
+      ]
+    },
+    {
       "fecha": "2026-12-04",
       "numero": 22,
       "resumen": "La Fiscalía frena por ahora a la UCO, la IA y el cifrado, el voto exterior y Granada 2031",

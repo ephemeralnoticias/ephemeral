@@ -1,0 +1,327 @@
+{
+  "fecha": "2026-12-05",
+  "numero": 15,
+  "minutos": 10,
+  "titular": "El euro respira tras el mal dato de empleo en EE. UU., el IBEX 35 salva la semana y Wall Street se hunde por las dudas sobre la IA. Además, Lagarde deja el BCE.",
+  "entradilla": "Las noticias económicas del día, explicadas desde cero. Pulsa «Abrir» en cada una para la versión larga, con un glosario y lo que significa para tu bolsillo.",
+  "dato": {
+    "cifra": "−2,37%",
+    "frase": "Es lo que cayó el Nasdaq el viernes, arrastrado por Nvidia y por las dudas sobre los ingresos de OpenAI.",
+    "detalle": "El índice de las tecnológicas cerró en 24.186,78 puntos. El VIX, el «indicador del miedo», subió casi un 17%. Fuente: Herqles."
+  },
+  "noticias": [
+    {
+      "tema": "Divisas",
+      "titulo": "Euro-dólar: el euro corta siete días de caídas tras el mal dato de empleo en EE. UU.",
+      "cifra": {
+        "valor": "1,0838",
+        "texto": "Dólares por euro al cierre del viernes (+0,16%)"
+      },
+      "resumen": "El euro subió el viernes un 0,16%, hasta 1,0838 dólares, y puso fin a siete días seguidos de caídas. Por la mañana llegó a 1,0789, pero rebotó cuando se supo que EE. UU. había perdido 6.000 empleos en noviembre, un dato que debilitó al dólar.",
+      "porque": "El euro-dólar marca lo que pagamos por todo lo que se compra en dólares, del petróleo a un viaje o una suscripción.",
+      "teAfecta": "Un euro algo más fuerte abarata un poco lo que se paga en dólares. Pero sigue cerca de sus niveles más bajos en casi dos años.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Por qué sube el euro si el dato es de EE. UU. El dólar venía subiendo porque se esperaba que la Reserva Federal subiera los tipos de interés. Un mal dato de empleo hace pensar que la Fed tendrá menos prisa por subirlos. Eso resta atractivo al dólar y el euro recupera terreno.",
+          "El dólar, en máximos. El índice que mide el dólar frente a las principales monedas (DXY) llegó a 105,31, su nivel más alto en 21 meses, antes de caer tras el dato, según FinScans. Pese a la caída del viernes, el dólar cerró la semana al alza.",
+          "Lo que esperan los analistas. La subida de un cuarto de punto de la Fed el 8 y 9 de diciembre sigue siendo el escenario más probable, según FinScans. El estratega Brian Jacobsen cree que el dato «debería eliminar la presión» para subirlos, según IUX24.",
+          "El otro factor. El BCE decide sus tipos el 17 de diciembre. Si los sube y la Fed no, el euro podría ganar fuerza."
+        ],
+        "claves": [
+          "1,0838 dólares",
+          "Fin de 7 días a la baja",
+          "Fed: 8 y 9 de diciembre"
+        ],
+        "glosario": [
+          {
+            "termino": "Índice dólar (DXY)",
+            "definicion": "Un indicador que mide el valor del dólar frente a una cesta de seis grandes monedas, entre ellas el euro. Si sube, el dólar se está fortaleciendo."
+          },
+          {
+            "termino": "Racha",
+            "definicion": "Varios días seguidos en los que un precio se mueve en la misma dirección."
+          },
+          {
+            "termino": "Escenario base",
+            "definicion": "Lo que los analistas consideran más probable que ocurra."
+          }
+        ],
+        "ahora": "La decisión de la Reserva Federal el miércoles 9."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Constitucional: la sesión del viernes",
+          "url": "https://www.elconstitucional.es/es/mqm/bolsa/ibex-35-pierde-fuelle-avance-primera-semana-posterior-29n-cae-hasta-19466-puntos-en-jornada-marcada-por-tension-internacional_11600_102.html"
+        },
+        {
+          "nombre": "FinScans: el rebote tras el dato de empleo",
+          "url": "https://finscans.com/es/news/2026/12/04/el-eurusd-repunta-hasta-10837-tras-caer-inesperadamente"
+        },
+        {
+          "nombre": "IUX24: el dólar cae tras las nóminas",
+          "url": "https://www.iux24.com/es/news/dollar-drops-after-soft-us-payrolls-report-but-remains-on-track-for-weekly-gain-20261204/"
+        }
+      ]
+    },
+    {
+      "tema": "IBEX 35",
+      "titulo": "El IBEX 35 cae un 0,63% el viernes, pero suma su segunda semana al alza",
+      "cifra": {
+        "valor": "19.466",
+        "texto": "Puntos al cierre del viernes (−0,63%)"
+      },
+      "resumen": "El IBEX 35 cerró el viernes en 19.466,3 puntos, 123,7 menos que el jueves, y perdió la barrera de los 19.500. Aun así, en el conjunto de la semana subió un 0,4% y encadena dos semanas al alza. Pesaron los bancos y las constructoras, mientras Indra lideró las subidas.",
+      "porque": "El IBEX 35 resume cómo les va a las grandes empresas españolas en las que invierten muchos fondos y planes de pensiones.",
+      "teAfecta": "Si tienes un fondo con acciones españolas, la semana ha sido ligeramente positiva pese a los dos últimos días en rojo.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Quién bajó. ACS (−2,96%), Ferrovial y Santander (−1,97% cada una), BBVA (−1,76%) y Acciona (−1,73%), según El Constitucional.",
+          "Quién subió. Indra (+2,45%), Rovi (+2,35%), Fluidra (+1,57%), Telefónica (+1,28%) y Logista (+1,22%).",
+          "La prima de riesgo. Bajó a 54 puntos básicos. El bono español a diez años pagó un 3,757%, frente al 3,831% del jueves.",
+          "Por qué cayó. Por las dudas sobre la inteligencia artificial y el cifrado, y por la tensión en Oriente Próximo."
+        ],
+        "claves": [
+          "19.466,3 puntos",
+          "+0,4% en la semana",
+          "Prima de riesgo: 54 puntos"
+        ],
+        "glosario": [
+          {
+            "termino": "Prima de riesgo",
+            "definicion": "Lo que paga de más España frente a Alemania por pedir dinero prestado a diez años. Cuanto más baja, más confían los inversores en la economía española."
+          },
+          {
+            "termino": "Punto básico",
+            "definicion": "La centésima parte de un punto porcentual: 54 puntos básicos equivalen a un 0,54%."
+          },
+          {
+            "termino": "Bono a diez años",
+            "definicion": "Un préstamo que el Estado pide a los inversores a diez años. Su interés es la referencia para muchas hipotecas y préstamos."
+          }
+        ],
+        "ahora": "Si el IBEX 35 vuelve a los 19.500 puntos la semana que viene."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Diario de Madrid: el balance semanal",
+          "url": "https://www.eldiariodemadrid.es/economia/ibex-35-sube-04-ciento-semanal-diciembre-2026/20261204181630148900.html"
+        },
+        {
+          "nombre": "El Constitucional: la sesión del viernes",
+          "url": "https://www.elconstitucional.es/es/mqm/bolsa/ibex-35-pierde-fuelle-avance-primera-semana-posterior-29n-cae-hasta-19466-puntos-en-jornada-marcada-por-tension-internacional_11600_102.html"
+        },
+        {
+          "nombre": "Teleceuta: los datos de la sesión",
+          "url": "https://teleceuta.com/ibex-35-hoy-4-de-diciembre-de-2026-cae-un-063/"
+        },
+        {
+          "nombre": "Demócrata: el cierre y Europa",
+          "url": "https://www.democrata.es/economia/economia-ibex-35-cierre-semanal-4-diciembre-2026-nvidia/"
+        }
+      ]
+    },
+    {
+      "tema": "Wall Street",
+      "titulo": "Wall Street se hunde: el Nasdaq cae un 2,37% por Nvidia y las dudas sobre OpenAI",
+      "cifra": {
+        "valor": "−8,37%",
+        "texto": "Caída de Nvidia el viernes, hasta 137,96 dólares"
+      },
+      "resumen": "Las bolsas de Nueva York cerraron el viernes con fuertes caídas. El Nasdaq perdió un 2,37% (24.186,78 puntos), el S&P 500 un 1,47% (7.297,07) y el Dow Jones un 0,77% (50.760,79). Nvidia cayó un 8,37% tras conocerse que podría retrasar sus cuentas y que los ingresos de OpenAI se han estancado.",
+      "porque": "Las empresas de inteligencia artificial pesan tanto en Wall Street que, cuando caen, arrastran a todo el mercado.",
+      "teAfecta": "Si tienes un fondo indexado al S&P 500 o al Nasdaq, el viernes perdiste valor. Nvidia es una de las empresas que más pesan en esos índices.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Nvidia. Según Reuters, la empresa podría retrasar la entrega de su informe trimestral obligatorio. La caída borró unos 280.000 millones de dólares de su valor en Bolsa, según Quartz.",
+          "OpenAI. The Wall Street Journal publicó que sus ingresos se han estancado y están casi un 20% por debajo de su objetivo. Eso hace dudar de cuánto podrá seguir gastando en chips y centros de datos.",
+          "El contagio. Oracle cayó alrededor de un 10% y CoreWeave un 12%: ambas alquilan potencia de cálculo para la IA.",
+          "El miedo, al alza. El VIX, que mide el nerviosismo del mercado, subió casi un 17%, hasta 21,54 puntos."
+        ],
+        "claves": [
+          "Nasdaq: −2,37%",
+          "S&P 500: −1,47%",
+          "Dow Jones: −0,77%"
+        ],
+        "glosario": [
+          {
+            "termino": "VIX",
+            "definicion": "El «índice del miedo»: mide cuánto esperan los inversores que se mueva la Bolsa. Por encima de 20 indica nerviosismo."
+          },
+          {
+            "termino": "10-Q",
+            "definicion": "El informe trimestral que las empresas cotizadas en EE. UU. deben entregar al regulador. Retrasarlo inquieta a los inversores."
+          },
+          {
+            "termino": "Burbuja",
+            "definicion": "Cuando el precio de algo sube muy por encima de lo que vale, impulsado por las expectativas. Si las expectativas fallan, el precio puede caer con fuerza."
+          }
+        ],
+        "ahora": "Si Nvidia confirma el retraso de sus cuentas."
+      },
+      "fuentes": [
+        {
+          "nombre": "Herqles: el cierre de Wall Street",
+          "url": "https://herqles.com/2026/12/04/wall-street-cae-nasdaq-empleo-noviembre/"
+        },
+        {
+          "nombre": "Quartz: Nvidia y el retraso",
+          "url": "https://es.qz.com/nvidia-shares-fall-delayed-filing-ai-stocks-120426"
+        },
+        {
+          "nombre": "Expansión (vía Maya): el cierre de Nvidia",
+          "url": "https://mayacomunicacion.com.mx/reporte-openai-arrastra-nasdaq-nvidia-cae-wall-street/"
+        },
+        {
+          "nombre": "BigGo Finance (en inglés): Oracle y CoreWeave",
+          "url": "https://finance.biggo.com/news/771a9882-f23f-4fcb-a59a-a0e21307f5d5"
+        }
+      ]
+    },
+    {
+      "tema": "Empleo",
+      "titulo": "EE. UU. pierde 6.000 empleos en noviembre: qué significa",
+      "cifra": {
+        "valor": "−6.000",
+        "texto": "Empleos perdidos en noviembre (se esperaban unos +86.000)"
+      },
+      "resumen": "La economía de EE. UU. destruyó 6.000 empleos en noviembre, según la Oficina de Estadísticas Laborales. Los economistas esperaban que creara unos 86.000. Además, los datos de septiembre y octubre se revisaron a la baja en 78.000 empleos. La tasa de paro, en cambio, bajó al 4%.",
+      "porque": "El empleo de EE. UU. es el dato que más mueve los mercados del mundo: dice si la mayor economía del planeta acelera o frena.",
+      "teAfecta": "Si la economía de EE. UU. frena, puede afectar a las exportaciones europeas, a las bolsas y a los tipos de interés.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Las nóminas no agrícolas. Es el nombre técnico del dato: cuántos empleos se crean o se destruyen en un mes, sin contar el campo. Se publica el primer viernes de cada mes.",
+          "¿Cómo baja el paro si se pierden empleos? Porque se calcula con otra encuesta, a los hogares, y porque también bajó el número de personas que buscan trabajo.",
+          "Los salarios. El sueldo medio por hora subió un 0,2% en el mes y un 3% en un año, hasta 38,10 dólares, según Herqles.",
+          "La Fed. Con un mercado laboral que frena, la Reserva Federal tiene menos razones para subir los tipos el 9 de diciembre."
+        ],
+        "claves": [
+          "−6.000 empleos",
+          "Paro: 4%",
+          "Revisión: −78.000"
+        ],
+        "glosario": [
+          {
+            "termino": "Nóminas no agrícolas",
+            "definicion": "El número de empleos creados o destruidos en EE. UU. en un mes, sin contar la agricultura. Es el dato de empleo más seguido del mundo."
+          },
+          {
+            "termino": "Revisión",
+            "definicion": "La corrección de un dato ya publicado cuando llega información más completa."
+          },
+          {
+            "termino": "Tasa de paro",
+            "definicion": "El porcentaje de personas que buscan trabajo y no lo encuentran, sobre el total de quienes trabajan o buscan trabajo."
+          }
+        ],
+        "ahora": "La decisión de la Fed el 9 de diciembre."
+      },
+      "fuentes": [
+        {
+          "nombre": "TradingView: el dato y lo que se esperaba",
+          "url": "https://es.tradingview.com/news/invezz:21e9d861209cd:0/"
+        },
+        {
+          "nombre": "Dólar Hoy: el paro y la Fed",
+          "url": "https://dolarhoy.com/mercado/ee-uu-perdio-6-000-empleos-en-noviembre-y-el-dato-sacude-la-previa-de-la-fed-202612411150"
+        },
+        {
+          "nombre": "Herqles: el cierre de Wall Street",
+          "url": "https://herqles.com/2026/12/04/wall-street-cae-nasdaq-empleo-noviembre/"
+        }
+      ]
+    },
+    {
+      "tema": "Bancos centrales",
+      "titulo": "Lagarde se va a Davos: un español, Hernández de Cos, presidirá el BCE",
+      "cifra": {
+        "valor": "7 de febrero",
+        "texto": "Último día de Lagarde al frente del BCE"
+      },
+      "resumen": "El Foro Económico Mundial ha elegido por unanimidad a Christine Lagarde como su próxima presidenta. Dejará el Banco Central Europeo el 7 de febrero, antes de que acabe su mandato, y la sustituirá Pablo Hernández de Cos, exgobernador del Banco de España.",
+      "porque": "El presidente del BCE marca el rumbo de los tipos de interés en la zona euro, y por tanto el precio de hipotecas, préstamos y depósitos.",
+      "teAfecta": "Si tienes una hipoteca variable o piensas pedir un préstamo, el BCE decide en buena parte cuánto pagarás.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Qué es el Foro Económico Mundial. Una organización con sede en Suiza conocida por su reunión anual en Davos, donde se juntan líderes políticos y empresariales. Lagarde empezaría allí en la segunda mitad de marzo.",
+          "Qué hace el BCE. Es el banco central de los países del euro. Fija los tipos de interés y su objetivo es que la inflación ronde el 2%.",
+          "El relevo. Hernández de Cos será el primer español al frente del BCE. Su nombramiento lo acordaron los líderes europeos a finales de noviembre."
+        ],
+        "claves": [
+          "Lagarde, al Foro de Davos",
+          "Sale del BCE el 7 de febrero",
+          "Relevo: Hernández de Cos"
+        ],
+        "glosario": [
+          {
+            "termino": "Banco central",
+            "definicion": "La institución que controla el dinero de un país o de una zona monetaria: fija los tipos de interés y vigila la inflación."
+          },
+          {
+            "termino": "Mandato",
+            "definicion": "El tiempo para el que se nombra a alguien en un cargo. El de presidente del BCE dura ocho años."
+          }
+        ],
+        "ahora": "La reunión del BCE del 17 de diciembre."
+      },
+      "fuentes": [
+        {
+          "nombre": "Forbes México: la elección",
+          "url": "https://forbes.com.mx/wef-elige-a-lagarde-como-su-proxima-presidenta/"
+        },
+        {
+          "nombre": "XTB: Hernández de Cos",
+          "url": "https://www.xtb.com/es/analisis-de-mercado/christine-lagarde-a-un-paso-de-presidir-el-foro-de-davos"
+        },
+        {
+          "nombre": "Economía Finanzas: el calendario",
+          "url": "https://www.economiafinanzas.com/christine-lagarde-dejara-el-bce-el-7-de-febrero-y-presidira-el-foro-de-davos/"
+        }
+      ]
+    },
+    {
+      "tema": "Energía",
+      "titulo": "El petróleo baja un 2,5%: el Brent, en 90,58 dólares",
+      "cifra": {
+        "valor": "90,58 $",
+        "texto": "Precio del barril de Brent al cierre del viernes"
+      },
+      "resumen": "El Brent, el petróleo de referencia en Europa, cayó el viernes un 2,5%, hasta 90,58 dólares por barril. El WTI, la referencia de EE. UU., bajó un 2,6%, hasta 82,16 dólares. Hace solo tres días superaba los 95 dólares por los ataques en el estrecho de Ormuz.",
+      "porque": "El petróleo influye en el precio de la gasolina, del transporte y de muchos productos.",
+      "teAfecta": "Si el barril se mantiene por debajo de los 95 dólares, la gasolina podría dejar de subir. Los precios en la gasolinera tardan días o semanas en reflejar estos cambios.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Cuándo bajó. Coincidió con el mal dato de empleo en EE. UU. y con las caídas de las bolsas. Cuando se teme que la economía frene, se espera que se consuma menos petróleo.",
+          "Lo que sigue pesando. La tensión en Oriente Próximo, con el estrecho de Ormuz y el bloqueo naval de EE. UU. a Irán, según El Constitucional."
+        ],
+        "claves": [
+          "Brent: 90,58 $",
+          "WTI: 82,16 $",
+          "−2,5% en un día"
+        ],
+        "glosario": [
+          {
+            "termino": "WTI",
+            "definicion": "El petróleo de referencia en EE. UU. (West Texas Intermediate). Suele ser algo más barato que el Brent."
+          },
+          {
+            "termino": "Demanda",
+            "definicion": "Cuánto quieren comprar los consumidores y las empresas. Si se espera que la economía frene, se espera menos demanda de petróleo y su precio baja."
+          }
+        ],
+        "ahora": "El precio de la gasolina la semana que viene."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Constitucional: la sesión del viernes",
+          "url": "https://www.elconstitucional.es/es/mqm/bolsa/ibex-35-pierde-fuelle-avance-primera-semana-posterior-29n-cae-hasta-19466-puntos-en-jornada-marcada-por-tension-internacional_11600_102.html"
+        }
+      ]
+    }
+  ]
+}

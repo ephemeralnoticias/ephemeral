@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-05",
   "votacion": "2026-11-29T09:00:00+01:00",
   "porque": {
     "titulo": "Por qué votamos ahora",
@@ -866,6 +866,30 @@
     }
   },
   "diario": [
+    {
+      "fecha": "2026-12-05",
+      "titulo": "El voto exterior da un escaño más al PSOE y el partido ratifica su gestora",
+      "partidos": [
+        "psoe",
+        "pp",
+        "vox"
+      ],
+      "texto": "El recuento del voto CERA pasa el último escaño de A Coruña del BNG al PSOE, que sube a 117; el resto de escaños ajustados no cambia. Hoy, el Comité Federal socialista ratifica la gestora de Armengol. PP y Vox han creado equipos negociadores y el PP apunta a una investidura en enero. El juez Pedraz prorroga seis meses el caso Leire.",
+      "fuentes": [
+        {
+          "nombre": "Demócrata: el escaño de A Coruña",
+          "url": "https://www.democrata.es/elecciones-generales-espana/resultados-voto-cera-coruna-2026-psoe-arrebata-escano-bng/"
+        },
+        {
+          "nombre": "El Cronista: la gestora de 22 miembros",
+          "url": "https://www.cronista.com/espana/politica-es/el-psoe-prepara-la-transicion-tras-la-salida-de-sanchez-con-armengol-al-frente-de-la-gestora/"
+        },
+        {
+          "nombre": "Servimedia (vía Siglo XXI): la prórroga",
+          "url": "https://www.diariosigloxxi.com/texto-s/mostrar/687251/juez-pedraz-prorroga-seis-meses-investigacion-caso-leire"
+        }
+      ]
+    },
     {
       "fecha": "2026-12-04",
       "titulo": "La Fiscalía frena a la UCO y arranca el recuento del voto exterior",

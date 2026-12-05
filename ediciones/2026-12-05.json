@@ -1,0 +1,405 @@
+{
+  "fecha": "2026-12-05",
+  "numero": 23,
+  "minutos": 6,
+  "titular": "El PSOE ratifica hoy a Armengol al frente de la gestora. Y el voto exterior le da un escaño más a costa del BNG.",
+  "entradilla": "Hoy, el Comité Federal que abre la sucesión de Sánchez, la prórroga del caso Leire y lo que se sabe de la negociación entre PP y Vox. Además, el mal dato de empleo en EE. UU. que hundió Wall Street, Lagarde rumbo a Davos, la condena a John Bolton y los 7,5 millones de viajes del puente.",
+  "dato": {
+    "seccion": "economia",
+    "cifra": "−6.000",
+    "frase": "Es el número de empleos que perdió EE. UU. en noviembre, cuando se esperaba que ganara unos 86.000.",
+    "detalle": "Llega a pocos días de que la Reserva Federal decida sus tipos de interés, el 8 y 9 de diciembre. Fuente: Oficina de Estadísticas Laborales de EE. UU., vía TradingView."
+  },
+  "noticias": [
+    {
+      "seccion": "espana",
+      "titulo": "El PSOE ratifica hoy la gestora de Armengol, que decidirá cuándo elige a su nuevo líder",
+      "partidos": [
+        "psoe",
+        "pp"
+      ],
+      "resumen": "El Comité Federal del PSOE se reúne hoy a las 11:00 en Ferraz para ratificar la gestora que dirigirá el partido tras la dimisión de Pedro Sánchez. Tendrá 22 miembros, 12 mujeres y 10 hombres, con Francina Armengol como presidenta, Rebeca Torró como coordinadora y un representante de cada federación.",
+      "porque": "La gestora fijará la fecha del congreso en el que el PSOE elegirá al sucesor de Sánchez.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Qué es el Comité Federal. Es el máximo órgano del PSOE entre congresos: un «parlamento» interno de más de 300 miembros. Cuando el partido se queda sin secretario general, elige una gestora que lo dirige de forma provisional.",
+          "Sin choque previsto. La fecha del congreso no la decide el Comité Federal, sino la propia gestora, lo que previsiblemente evitará un enfrentamiento este sábado, según COPE.",
+          "Las voces. El presidente de Castilla-La Mancha, Emiliano García-Page, ha pedido que no se cuestione a las instituciones, en referencia a la UCO. Desde el PP, Miguel Tellado resumió así la gestora: «Que todo cambie para que nada cambie»."
+        ],
+        "claves": [
+          "22 miembros",
+          "Presidenta: Armengol",
+          "Fecha del congreso, sin fijar"
+        ],
+        "ahora": "Cuándo convoca la gestora el congreso y las primarias."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Cronista: la gestora de 22 miembros",
+          "url": "https://www.cronista.com/espana/politica-es/el-psoe-prepara-la-transicion-tras-la-salida-de-sanchez-con-armengol-al-frente-de-la-gestora/"
+        },
+        {
+          "nombre": "COPE: el Comité Federal, en directo",
+          "url": "https://www.cope.es/actualidad/espana/al-minuto/sigue-directo-comite-federal-psoe-aprueba-gestora-pilotar-transicion-salida-sanchez-20261205_3488243.html"
+        },
+        {
+          "nombre": "Estrella Digital: los nombres y la reacción del PP",
+          "url": "https://www.estrelladigital.es/espana/gestora-psoe-22-nombres-comite-federal-armengol-torro-tellado/20261205054500454632.html"
+        },
+        {
+          "nombre": "Moncloa.com: sin fecha para el congreso",
+          "url": "https://www.moncloa.com/2026/12/04/gestora-psoe-armengol-comite-federal-3481216"
+        },
+        {
+          "nombre": "El Constitucional: qué es el Comité Federal",
+          "url": "https://www.elconstitucional.es/es/ecm/encuentra/que-es-comite-federal-psoe-quien-forma-decide-por-se-reune-este-sabado_11634_102.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-05-mesa.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "El juez prorroga seis meses el caso Leire y no cita a Sánchez, por ahora",
+      "partidos": [
+        "psoe"
+      ],
+      "resumen": "El juez de la Audiencia Nacional Santiago Pedraz ha prorrogado seis meses, hasta el 10 de junio de 2027, la investigación del caso Leire. Lo justifica en que faltan diligencias importantes, como la declaración de varios de los principales investigados. Por ahora no ha acordado citar a Pedro Sánchez.",
+      "porque": "Da tiempo al juez para valorar el informe de la UCO y decidir si envía algo al Tribunal Supremo.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Por qué ahora. Pedraz ya había aprobado esta prórroga el 3 de noviembre, pero la anuló el 30 para dar a las partes tres días de alegaciones, como exige la ley.",
+          "En qué se apoya. El juez habla de «la complejidad y exhaustividad» de la investigación y no descarta nuevas diligencias, según The Objective.",
+          "Lo que pide la Fiscalía. Que antes de decidir nada sobre Sánchez declaren Santos Cerdán, Leire Díez y Javier Pérez Dolset. Sánchez niega cualquier implicación.",
+          "Qué es una prórroga. La ley pone un plazo máximo a cada fase de investigación. Si el juez necesita más tiempo, debe ampliarlo con un auto razonado."
+        ],
+        "claves": [
+          "Hasta el 10 de junio de 2027",
+          "Sánchez, sin citar",
+          "Faltan declaraciones"
+        ],
+        "ahora": "La fecha de las declaraciones de Cerdán, Leire Díez y Pérez Dolset."
+      },
+      "fuentes": [
+        {
+          "nombre": "Servimedia (vía Siglo XXI): la prórroga",
+          "url": "https://www.diariosigloxxi.com/texto-s/mostrar/687251/juez-pedraz-prorroga-seis-meses-investigacion-caso-leire"
+        },
+        {
+          "nombre": "The Objective: sin citar a Sánchez, por ahora",
+          "url": "https://theobjective.com/espana/tribunales/2026-12-04/pedraz-prorroga-caso-cloacas-psoe/"
+        },
+        {
+          "nombre": "El Español: lo que puede declarar Cerdán",
+          "url": "https://www.elespanol.com/espana/20261204/futuro-procesal-sanchez-manos-cerdan-ex-no2-encrucijada-quedar-jefe-trama-criminal/1003744483211_0.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-05-calendario.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "PP y Vox crean un equipo negociador y apuntan a una investidura en enero",
+      "partidos": [
+        "pp",
+        "vox"
+      ],
+      "resumen": "Feijóo y Abascal se reunieron el miércoles en un hotel de Madrid y acordaron crear equipos para negociar el próximo Gobierno, según los comunicados idénticos que ambos partidos difundieron el jueves. El PP quiere la investidura en la segunda o tercera semana de enero.",
+      "porque": "Es el primer paso formal hacia el Gobierno que saldrá del 29N.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Lo que se publica. Según El Debate, el PP ofrece a Vox cuatro ministerios y una vicepresidencia para Abascal. Vox no ha confirmado si entrará en el Gobierno.",
+          "Los Presupuestos, en el centro. El PP plantea un pacto de legislatura que incluya los Presupuestos de varios años, según Moncloa.com y El Español. Feijóo quiere que Vox se comprometa por escrito.",
+          "Quién negocia. Vox ha designado como portavoz a Ainhoa García Flórez. En el PP se da por hecho que estará la jefa de gabinete de Feijóo, Marta Varela, según EFE.",
+          "Un gesto. Vox volverá mañana a los actos del Día de la Constitución en el Congreso, tras cuatro años de ausencia. El PP lo ve como «una vuelta a la normalidad»."
+        ],
+        "claves": [
+          "Equipos negociadores",
+          "Investidura: ¿enero?",
+          "Ministerios, sin confirmar"
+        ],
+        "ahora": "La primera reunión de los equipos negociadores."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Diario Socialista): los comunicados",
+          "url": "https://diariosocialista.net/2026/12/04/feijoo-y-abascal-acuerdan-negociar-en-secreto-un-gobierno-con-vox-dentro-y-hasta-cinco-presupuestos/"
+        },
+        {
+          "nombre": "El Debate: la oferta de ministerios",
+          "url": "https://www.eldebate.com/espana/20261205/pp-ofrece-vox-cuatro-ministerios-abascal-ocuparia-vicepresidencia-nuevo-gobierno_488668.html"
+        },
+        {
+          "nombre": "Moncloa.com: el pacto de legislatura",
+          "url": "https://www.moncloa.com/2026/12/04/feijoo-vox-pacto-legislatura-presupuestos-3481196"
+        },
+        {
+          "nombre": "El Español: Vox y el Día de la Constitución",
+          "url": "https://www.elespanol.com/espana/politica/20261204/pp-cree-regreso-vox-dia-constitucion-anos-facilita-negociacion-vuelta-normalidad/1003744483036_0.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-05-carpetas.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "El voto exterior le da al PSOE un escaño del BNG en A Coruña",
+      "partidos": [
+        "psoe",
+        "pp",
+        "vox",
+        "fa"
+      ],
+      "resumen": "El recuento del voto de los españoles que viven en el extranjero (el voto CERA) ha cambiado el último escaño de A Coruña: pasa del BNG al PSOE, que sube a 117 diputados. El resto de escaños en duda, en Asturias, Almería, Cuenca y Burgos, se quedan como estaban.",
+      "porque": "Es el primer cambio en el reparto de escaños desde la noche electoral, aunque no altera la mayoría de PP y Vox.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "A Coruña. El BNG tenía 1.619 votos de ventaja. En el voto exterior, el PSOE logró 4.635 votos y el BNG, 1.580. Esa diferencia de más de 3.000 votos da la vuelta al resultado, según Demócrata.",
+          "Asturias. Frente Amplio, que se quedó a 122 votos, sigue sin escaño. El último es para el PSOE.",
+          "Almería, Cuenca y Burgos. Vox conserva sus escaños en Almería y Cuenca, y en Burgos el último escaño sigue siendo del PSOE.",
+          "Lo que viene. Las juntas electorales terminan el recuento el lunes 7 y después proclaman a los diputados electos."
+        ],
+        "claves": [
+          "PSOE: 117 escaños",
+          "BNG pierde uno en A Coruña",
+          "Mayoría de PP y Vox, intacta"
+        ],
+        "ahora": "La proclamación oficial de los diputados electos."
+      },
+      "fuentes": [
+        {
+          "nombre": "Demócrata: el escaño de A Coruña",
+          "url": "https://www.democrata.es/elecciones-generales-espana/resultados-voto-cera-coruna-2026-psoe-arrebata-escano-bng/"
+        },
+        {
+          "nombre": "Demócrata: resultados del voto CERA",
+          "url": "https://www.democrata.es/elecciones-generales-espana/resultados-voto-cera-2026-recuento-escanos-29n/"
+        },
+        {
+          "nombre": "The Objective: el PSOE sube a 117",
+          "url": "https://theobjective.com/espana/politica/2026-12-04/psoe-arrebata-bng-escano-coruna/"
+        },
+        {
+          "nombre": "Euronews: Asturias, Burgos y el resto",
+          "url": "https://es.euronews.com/2026/12/04/ultima-hora-del-voto-cera-sin-cambios-en-los-escanos-a-la-espera-de-asturias"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-05-hemiciclo.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "EE. UU. pierde 6.000 empleos y Wall Street se hunde arrastrado por la IA",
+      "partidos": [],
+      "resumen": "La economía de EE. UU. perdió 6.000 empleos en noviembre, cuando se esperaba que creara unos 86.000. El mismo día, The Wall Street Journal publicó que los ingresos de OpenAI se han estancado, y Nvidia cayó un 8%. El Nasdaq perdió un 2,37% y el S&P 500, un 1,47%.",
+      "porque": "Lo que pasa en EE. UU. y con la IA mueve los mercados de todo el mundo, también tus ahorros.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El empleo. La tasa de paro bajó al 4%, pero los datos de septiembre y octubre se revisaron a la baja en 78.000 empleos.",
+          "La IA. OpenAI cerró noviembre con unos ingresos anualizados de unos 50.000 millones de dólares, casi un 20% por debajo de su objetivo, según el diario estadounidense. Nvidia, además, podría retrasar la entrega de sus cuentas trimestrales.",
+          "La Fed. La Reserva Federal decide sus tipos el 8 y 9 de diciembre. Antes del dato, el mercado daba casi por hecha una subida. Algunos analistas creen ahora que el mal dato reduce la presión para subirlos."
+        ],
+        "claves": [
+          "−6.000 empleos",
+          "Nasdaq: −2,37%",
+          "Nvidia: −8%"
+        ],
+        "ahora": "Lo explicamos desde cero en ephemeral economía."
+      },
+      "fuentes": [
+        {
+          "nombre": "Herqles: el cierre de Wall Street",
+          "url": "https://herqles.com/2026/12/04/wall-street-cae-nasdaq-empleo-noviembre/"
+        },
+        {
+          "nombre": "TradingView: el dato de empleo",
+          "url": "https://es.tradingview.com/news/invezz:21e9d861209cd:0/"
+        },
+        {
+          "nombre": "Quartz: Nvidia y OpenAI",
+          "url": "https://es.qz.com/nvidia-shares-fall-delayed-filing-ai-stocks-120426"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-05-empleo.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "Lagarde dejará el BCE para presidir el Foro de Davos",
+      "partidos": [],
+      "resumen": "El Foro Económico Mundial, que organiza la reunión anual de Davos, ha elegido por unanimidad a Christine Lagarde como su próxima presidenta. Lagarde dejará la presidencia del Banco Central Europeo el 7 de febrero y la sustituirá el español Pablo Hernández de Cos.",
+      "porque": "El BCE fija los tipos de interés del euro, que deciden cuánto cuestan tu hipoteca o tu préstamo.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Las fechas. Lagarde se irá del BCE después de la cumbre de Davos de enero y empezaría en el Foro en la segunda mitad de marzo.",
+          "Un español al frente. Hernández de Cos, exgobernador del Banco de España, será el primer español en presidir el BCE. Los líderes europeos acordaron su nombramiento a finales de noviembre.",
+          "Antes de tiempo. Lagarde deja el cargo varios meses antes de que termine su mandato. Antes del BCE dirigió el Fondo Monetario Internacional y fue la primera mujer ministra de Finanzas de Francia."
+        ],
+        "claves": [
+          "Lagarde, a Davos",
+          "Sale el 7 de febrero",
+          "Relevo: Hernández de Cos"
+        ],
+        "ahora": "La próxima reunión del BCE, el 17 de diciembre."
+      },
+      "fuentes": [
+        {
+          "nombre": "Forbes México: la elección de Lagarde",
+          "url": "https://forbes.com.mx/wef-elige-a-lagarde-como-su-proxima-presidenta/"
+        },
+        {
+          "nombre": "Demócrata: el nombramiento",
+          "url": "https://www.democrata.es/economia/christine-lagarde-asumira-la-presidencia-del-foro-economico-mundial/"
+        },
+        {
+          "nombre": "XTB: el relevo en el BCE",
+          "url": "https://www.xtb.com/es/analisis-de-mercado/christine-lagarde-a-un-paso-de-presidir-el-foro-de-davos"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-05-davos.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "John Bolton, exasesor de Trump, condenado a seis meses de prisión",
+      "partidos": [],
+      "resumen": "John Bolton, exasesor de Seguridad Nacional de Donald Trump y después uno de sus mayores críticos, ha sido condenado a seis meses de prisión federal y a una multa de 2,25 millones de dólares por retener y compartir información clasificada. La Fiscalía pedía cinco años.",
+      "porque": "Bolton fue uno de los asesores más cercanos de Trump antes de convertirse en uno de sus críticos más duros.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Qué hizo. Según la acusación, envió a familiares notas con información clasificada de su etapa en la Casa Blanca, entre 2018 y 2019, que quería usar para escribir sus memorias. Bolton reconoció ante el juez que cometió un error grave.",
+          "La sentencia. El juez Theodore Chuang rechazó la libertad condicional que pedía su defensa, pero le impuso una pena muy inferior a la que pedía la Fiscalía. Describió el caso como «algo singular», porque no eran documentos oficiales, sino notas propias.",
+          "Las reacciones. Trump celebró el fallo en su red social, Truth Social. El exvicepresidente Mike Pence había pedido clemencia."
+        ],
+        "claves": [
+          "6 meses de prisión",
+          "Multa: 2,25 M$",
+          "La Fiscalía pedía 5 años"
+        ],
+        "ahora": "Cuándo empieza a cumplir la condena."
+      },
+      "fuentes": [
+        {
+          "nombre": "Reuters (vía Yahoo): la condena",
+          "url": "https://es-us.noticias.yahoo.com/john-bolton-exasesor-trump-condenado-192435049.html"
+        },
+        {
+          "nombre": "AP (vía Yahoo): el juicio",
+          "url": "https://es-us.noticias.yahoo.com/john-bolton-exasesor-seguridad-nacional-214743991.html"
+        },
+        {
+          "nombre": "Infobae: la multa y el juez",
+          "url": "https://www.infobae.com/estados-unidos/2026/12/04/un-exasesor-de-seguridad-de-donald-trump-fue-condenado-a-seis-meses-de-prision-por-usar-informacion-clasificada-tras-su-paso-por-la-casa-blanca/"
+        },
+        {
+          "nombre": "Semana: las reacciones",
+          "url": "https://semana.com/mundo/articulo/john-bolton-exasesor-de-seguridad-nacional-de-donald-trump-es-condenado-a-seis-meses-de-prision-por-este-delito/202632"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-05-clasificado.svg"
+    },
+    {
+      "seccion": "sociedad",
+      "titulo": "Puente de la Constitución: 7,5 millones de viajes por carretera",
+      "partidos": [],
+      "resumen": "La DGT prevé 7,5 millones de desplazamientos de largo recorrido durante el puente de la Constitución y la Inmaculada, un 6% más que el año pasado. La operación especial empezó ayer a las 15:00 y durará hasta la medianoche del martes 8.",
+      "porque": "Si viajas, saber las horas punta te puede ahorrar atascos.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Las peores horas. La salida se concentra entre la tarde del viernes y la mañana del sábado. Habrá dos fases de vuelta: el domingo y el martes, según elEconomista.",
+          "Más vigilancia. La DGT ha desplegado agentes de la Guardia Civil, radares fijos y móviles, cámaras y drones.",
+          "Nuevas normas. Es el primer puente con las nuevas normas de circulación que han entrado en vigor, según Telecinco."
+        ],
+        "claves": [
+          "7,5 millones de viajes",
+          "+6% sobre 2025",
+          "Hasta el martes a medianoche"
+        ],
+        "ahora": "La operación de vuelta del domingo y del martes."
+      },
+      "fuentes": [
+        {
+          "nombre": "Infobae: la previsión de la DGT",
+          "url": "https://www.infobae.com/espana/2026/12/03/operacion-especial-por-el-puente-de-la-constitucion-estas-son-las-horas-y-carreteras-que-conviene-evitar-por-el-trafico/"
+        },
+        {
+          "nombre": "elEconomista: las horas críticas",
+          "url": "https://www.eleconomista.es/motor/noticias/14033565/12/26/operacion-salida-en-puente-de-la-constitucion-las-horas-mas-criticas-en-carretera-y-el-despliegue-de-vigilancia-de-la-dgt.html"
+        },
+        {
+          "nombre": "Telecinco: las nuevas normas",
+          "url": "https://www.telecinco.es/noticias/motor/20261204/operacion-salida-dgt-puente-constitucion-millones-desplazamientos_18_020892560.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-05-carretera.svg"
+    },
+    {
+      "seccion": "ciencia",
+      "titulo": "Gaia publica el mapa más detallado de la Vía Láctea: 2.000 millones de estrellas",
+      "partidos": [],
+      "resumen": "La Agencia Espacial Europea (ESA) ha publicado la cuarta entrega de datos de su telescopio Gaia, con información de casi 2.000 millones de estrellas de nuestra galaxia. Entre los hallazgos hay 23 nuevos agujeros negros «dormidos» y miles de posibles planetas gigantes.",
+      "porque": "Permite reconstruir cómo se formó y cómo cambia la galaxia en la que vivimos.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Las cifras. Son más de 400 terabytes de datos y 1,5 billones de observaciones de 2.800 millones de objetos del cielo. Cubre unos cinco años y medio de la misión.",
+          "Agujeros negros que no se ven. Los 23 nuevos agujeros negros no tragan materia, así que no brillan. Se han detectado por cómo mueven a las estrellas que los acompañan. El más cercano está a unos 650 años luz.",
+          "Qué es Gaia. Un telescopio que la ESA lanzó en 2013 para medir con precisión la posición y el movimiento de las estrellas. Terminó de observar en 2025, y aún quedan datos por publicar."
+        ],
+        "claves": [
+          "~2.000 millones de estrellas",
+          "23 agujeros negros nuevos",
+          "Miles de posibles planetas"
+        ],
+        "ahora": "Los estudios que saldrán de estos datos."
+      },
+      "fuentes": [
+        {
+          "nombre": "Gizmodo: la cuarta entrega de Gaia",
+          "url": "https://es.gizmodo.com/gaia-revela-el-mapa-mas-detallado-de-la-via-lactea-con-2-000-millones-de-estrellas-y-nuevos-agujeros-negros-2000275923"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-05-galaxia.svg"
+    },
+    {
+      "seccion": "deportes",
+      "titulo": "El Barça, líder, recibe al Celta esta noche; el Madrid visita San Mamés el domingo",
+      "partidos": [],
+      "resumen": "La jornada 15 de LaLiga llega con el puente. El líder, el Barcelona, juega esta noche a las 21:00 contra el Celta en el Spotify Camp Nou. El domingo, el Real Madrid visita al Athletic (16:15) y el Atlético recibe al Betis (21:00).",
+      "porque": "El Barça puede ampliar su ventaja antes de que jueguen sus perseguidores.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Hoy, sábado. Racing-Deportivo (14:00), Rayo-Levante (16:15), Villarreal-Real Sociedad (18:30) y Barcelona-Celta (21:00).",
+          "Un calendario raro. Barcelona, Real Madrid, Atlético y Real Sociedad ya han jugado un partido más que la mayoría, porque adelantaron el de la jornada 23, según La Grada."
+        ],
+        "claves": [
+          "Barça-Celta, 21:00",
+          "Athletic-Madrid, domingo",
+          "Atlético-Betis, domingo"
+        ],
+        "ahora": "Los resultados, el lunes en ephemeral."
+      },
+      "fuentes": [
+        {
+          "nombre": "La Grada: horarios de la jornada 15",
+          "url": "https://lagrada.org/jornada-15-laliga-ea-sports-2026-27-horarios-partidos-previas-alaves-espanyol/"
+        },
+        {
+          "nombre": "LaLiga: próximos partidos",
+          "url": "https://www.laliga.com/es-GB"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-05-estadio.svg"
+    }
+  ],
+  "bulo": {
+    "titulo": "El texto de Iñaki Gabilondo tras el 29N: «Hay noches en las que cuesta reconciliarse con el mundo»",
+    "texto": "Falso. Iñaki Gabilondo no escribió ese texto. Su autor es el creador de contenido Antonio González Rodríguez, que lo publicó en Facebook la noche del 29 de noviembre y ha confirmado a Maldita.es que es suyo. No es la primera vez que textos de este autor circulan como si fueran del periodista.",
+    "verificador": "Maldita.es",
+    "url": "https://maldita.es/desinfo/20261204/un-texto-de-inaki-gabilondo-sobre-las-elecciones-del-29n-creo-que-las-derechas-politicas-mediaticas-y-economicas-han-conseguido-lo-que-llevaban-anos-persiguiendo-desgastar-acorralar-y-acabar-con-pedro-sanchez-2/",
+    "nota": "Si un texto viral lleva la firma de alguien famoso, busca si lo ha publicado en sus propios canales. Poner un nombre conocido es la forma más fácil de que algo se comparta."
+  }
+}
