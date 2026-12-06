@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05",
+  "actualizado": "2026-12-06",
   "votacion": "2026-11-29T09:00:00+01:00",
   "porque": {
     "titulo": "Por qué votamos ahora",
@@ -866,6 +866,30 @@
     }
   },
   "diario": [
+    {
+      "fecha": "2026-12-06",
+      "titulo": "El PSOE aprueba su gestora y el PP reclama en Melilla",
+      "partidos": [
+        "psoe",
+        "pp",
+        "vox"
+      ],
+      "texto": "El Comité Federal del PSOE aprobó por unanimidad la gestora presidida por Armengol, sin fecha aún para el congreso. El PP ha presentado una reclamación ante la Junta Electoral de Melilla, donde el PSOE ganó el escaño. Hoy, en el Día de la Constitución, Vox vuelve a los actos institucionales del Congreso. El recuento termina el lunes 7 y las nuevas Cortes se constituyen el 23 de diciembre.",
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Diario de León): la gestora, por unanimidad",
+          "url": "https://www.diariodeleon.es/nacional/261205/2105263/el-comite-federal-del-psoe-aprueba-por-unanimidad-la-gestora-del-partido-presidida-por-armengol.html"
+        },
+        {
+          "nombre": "El Folio: la reclamación del PP",
+          "url": "https://elfolio.es/anomalias-electorales-29n-melilla/"
+        },
+        {
+          "nombre": "Infobae: el acto en el Congreso",
+          "url": "https://www.infobae.com/espana/2026/12/06/el-congreso-celebra-la-constitucion-en-un-clima-enrarecido-primer-saludo-entre-sanchez-y-feijoo-tras-las-elecciones-y-vox-regresa-a-los-actos-institucionales/"
+        }
+      ]
+    },
     {
       "fecha": "2026-12-05",
       "titulo": "El voto exterior da un escaño más al PSOE y el partido ratifica su gestora",

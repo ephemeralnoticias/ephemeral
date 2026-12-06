@@ -1,6 +1,19 @@
 {
   "ediciones": [
     {
+      "fecha": "2026-12-06",
+      "numero": 24,
+      "resumen": "El Día de la Constitución, la gestora del PSOE, la caída de Bitcoin y cien años sin Monet",
+      "secciones": [
+        "espana",
+        "economia",
+        "internacional",
+        "sociedad",
+        "ciencia",
+        "deportes"
+      ]
+    },
+    {
       "fecha": "2026-12-05",
       "numero": 23,
       "resumen": "La gestora de Armengol, el voto exterior, el frenazo del empleo en EE. UU. y Lagarde rumbo a Davos",

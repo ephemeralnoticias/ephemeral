@@ -1,0 +1,406 @@
+{
+  "fecha": "2026-12-06",
+  "numero": 24,
+  "minutos": 6,
+  "titular": "La Constitución cumple 48 años con Vox de vuelta en el Congreso y el primer saludo entre Sánchez y Feijóo desde el 29N.",
+  "entradilla": "Hoy, el acto del Día de la Constitución, la gestora del PSOE ya en marcha y la reclamación del PP en Melilla. Además, la peor semana de Bitcoin en años, la gasolina por debajo de 1,50, el ataque a una mina en Pakistán, cien años sin Monet y la goleada del Barça al Celta.",
+  "dato": {
+    "seccion": "espana",
+    "cifra": "48",
+    "frase": "Es el número de años que cumple hoy la Constitución española, aprobada en referéndum el 6 de diciembre de 1978.",
+    "detalle": "Entró en vigor el 29 de diciembre de 1978. Hoy, el Congreso la celebra con un acto institucional a las 12:00."
+  },
+  "noticias": [
+    {
+      "seccion": "espana",
+      "titulo": "Día de la Constitución: Vox vuelve al acto del Congreso y Sánchez y Feijóo se saludan por primera vez desde el 29N",
+      "partidos": [
+        "pp",
+        "psoe",
+        "vox"
+      ],
+      "resumen": "El Congreso celebra hoy el 48 aniversario de la Constitución, con el izado de bandera a las 10:30 y el acto institucional a las 12:00. Será el primer saludo entre Pedro Sánchez y Alberto Núñez Feijóo desde las elecciones, y Vox vuelve a un acto institucional tras años de ausencia.",
+      "porque": "Es la primera foto juntos de los principales líderes tras el 29N, mientras PP y Vox negocian el próximo Gobierno.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El programa. La bandera se iza a las 10:30 en la Puerta de los Leones. A las 12:00 empieza el acto en el Salón de Pasos Perdidos, con un único discurso: el de la presidenta del Congreso, Francina Armengol. Será su último acto institucional en el cargo.",
+          "La vuelta de Vox. El partido de Santiago Abascal faltaba a estos actos desde 2022. En febrero dijo que no volvería «hasta que Sánchez se marchara», según Infobae.",
+          "Los que no van. ERC, PNV, BNG, EH Bildu y Junts no asistirán, según Estrella Digital.",
+          "El calendario. Las Cortes están disueltas. La Diputación Permanente vota los últimos cuatro decretos el 22 de diciembre y las nuevas Cortes se constituyen el 23. Después, el Rey abre la ronda de consultas para proponer un candidato a la investidura."
+        ],
+        "claves": [
+          "Acto a las 12:00",
+          "Vox regresa",
+          "Nuevas Cortes: 23 de diciembre"
+        ],
+        "ahora": "La constitución de las nuevas Cortes el 23 de diciembre."
+      },
+      "fuentes": [
+        {
+          "nombre": "Infobae: el acto en el Congreso",
+          "url": "https://www.infobae.com/espana/2026/12/06/el-congreso-celebra-la-constitucion-en-un-clima-enrarecido-primer-saludo-entre-sanchez-y-feijoo-tras-las-elecciones-y-vox-regresa-a-los-actos-institucionales/"
+        },
+        {
+          "nombre": "Estrella Digital: horarios y ausencias",
+          "url": "https://www.estrelladigital.es/espana/dia-constitucion-2026-congreso-horario-sanchez-funciones-feijoo-vox-socios/20261206054500454692.html"
+        },
+        {
+          "nombre": "El Cotidiano: el programa del día",
+          "url": "https://elcotidiano.es/dia-constitucion-6-diciembre-2026-congreso-horarios/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-06-libro.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "El PSOE aprueba por unanimidad la gestora de Armengol, que promete una oposición «útil»",
+      "partidos": [
+        "psoe"
+      ],
+      "resumen": "El Comité Federal del PSOE aprobó ayer por unanimidad la gestora que dirigirá el partido tras la dimisión de Pedro Sánchez. La preside Francina Armengol, la coordina Rebeca Torró y tiene 22 miembros, uno por cada federación. Aún no hay fecha para el congreso que elegirá al nuevo líder.",
+      "porque": "Es el primer paso para elegir al sucesor de Sánchez, en un PSOE que pasa a la oposición.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El mensaje. Armengol pidió una oposición «útil» que ponga «pie en pared». «Nos tendrán enfrente», dijo, y habló del PSOE como un «muro de contención», según Europa Press.",
+          "Quién está. Entre los miembros figuran el ministro en funciones Jordi Hereu, Mikel Torres y Adriana Lastra, según Diario de Pontevedra.",
+          "Sin fecha. Algunas federaciones prefieren esperar a después de las elecciones autonómicas y municipales de mayo de 2027 para celebrar el congreso, según Aragón Play.",
+          "Qué es una gestora. Es una dirección provisional que gobierna el partido cuando se queda sin secretario general, hasta que un congreso elige uno nuevo."
+        ],
+        "claves": [
+          "Unanimidad",
+          "22 miembros",
+          "Congreso, sin fecha"
+        ],
+        "ahora": "Cuándo convoca la gestora el congreso y las primarias."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Diario de León): la gestora, por unanimidad",
+          "url": "https://www.diariodeleon.es/nacional/261205/2105263/el-comite-federal-del-psoe-aprueba-por-unanimidad-la-gestora-del-partido-presidida-por-armengol.html"
+        },
+        {
+          "nombre": "Europa Press (vía elEconomista): el discurso de Armengol",
+          "url": "https://www.eleconomista.es/actualidad/noticias/14034155/12/26/el-comite-federal-del-psoe-aprueba-por-unanimidad-la-comision-gestora-presidida-por-armengol.html"
+        },
+        {
+          "nombre": "Aragón Play: la elección del nuevo líder",
+          "url": "https://www.aragonplay.es/aragonnoticias/espana/psoe-aprueba-unanimidad-gestora-dirigira-francina-armengol-eleccion-nuevo-lider.html"
+        },
+        {
+          "nombre": "Diario de Pontevedra: los miembros",
+          "url": "https://www.diariodepontevedra.es/espana/comite-federal-psoe-aprueba-unanimidad-comision-gestora-presidida-armengol/202612051201061480239.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-06-sillon.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "El PP reclama ante la Junta Electoral en Melilla, donde el PSOE ganó el escaño",
+      "partidos": [
+        "pp",
+        "psoe"
+      ],
+      "resumen": "El PP ha presentado una reclamación de 19 páginas ante la Junta Electoral de Melilla en la que denuncia anomalías, sin detallar cuáles. El PSOE ganó allí el escaño del Congreso, y el voto exterior amplió su ventaja. La Junta la rechazó en un primer momento por un defecto de forma.",
+      "porque": "Si prosperara, cambiaría un escaño, pero no la mayoría de PP y Vox.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Las cifras. El PSOE ya aventajaba al PP en 4.682 votos. En el voto de los residentes en el extranjero (voto CERA), el PSOE logró 154 votos, el PP 60 y Vox 20, así que la diferencia creció en 94, según La Región.",
+          "Las posturas. El dirigente del PP Juan José Imbroda cuestiona el resultado, según Demócrata. El PSOE da el escaño por ganado y cierra el recuento con 117 diputados en todo el país.",
+          "Qué puede pasar. Las juntas electorales resuelven las reclamaciones durante el escrutinio. Si no se aceptan, los partidos pueden recurrir después ante los tribunales."
+        ],
+        "claves": [
+          "Reclamación de 19 páginas",
+          "Ventaja del PSOE: 4.776 votos",
+          "Recuento hasta el lunes 7"
+        ],
+        "ahora": "Qué decide la Junta Electoral y la proclamación de electos."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Folio: la reclamación del PP",
+          "url": "https://elfolio.es/anomalias-electorales-29n-melilla/"
+        },
+        {
+          "nombre": "Demócrata: el voto CERA en Melilla",
+          "url": "https://www.democrata.es/elecciones-generales-espana/voto-cera-polemica-melilla/"
+        },
+        {
+          "nombre": "La Región: el PSOE gana el voto exterior",
+          "url": "https://www.laregion.es/lri/emigracion/psoe-impone-voto-cera-melilla_1_20261204-4520722.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-06-urna.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "Bitcoin cae un 30% en una semana y toca su nivel más bajo desde enero de 2024",
+      "partidos": [],
+      "resumen": "Bitcoin llegó a caer ayer hasta los 40.906 dólares, su precio más bajo desde enero de 2024. Pierde cerca de un 30% en una semana y está un 67% por debajo de su máximo histórico, según La Razón. Podría ser una de sus peores semanas desde 2017.",
+      "porque": "Muchos jóvenes tienen ahorros en criptomonedas, y caídas así pueden borrar en días lo ganado en meses.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Por qué cae. Los fondos cotizados (ETF) de Bitcoin han perdido 1.800 millones de dólares en una semana, según Criptoinforme. Y las ventas forzosas de quienes invertían con dinero prestado suman unos 3.910 millones, con más de 529.000 inversores afectados, según Incrypted.",
+          "Qué es una liquidación. Cuando alguien invierte con dinero prestado y el precio cae demasiado, la plataforma vende sus monedas automáticamente para cubrir el préstamo. Esas ventas empujan el precio aún más abajo.",
+          "El contexto. Coincide con la caída de Wall Street del viernes, arrastrada por las dudas sobre la inteligencia artificial."
+        ],
+        "claves": [
+          "Mínimo: 40.906 $",
+          "−30% en una semana",
+          "−67% desde el máximo"
+        ],
+        "ahora": "Lo explicamos desde cero en ephemeral economía."
+      },
+      "fuentes": [
+        {
+          "nombre": "La Razón: el desplome",
+          "url": "https://larazon.bo/energias-negocios/2026/12/05/bitcoin-se-desploma-y-apenas-se-mantiene-sobre-us-40-000/"
+        },
+        {
+          "nombre": "Criptoinforme: por qué cae",
+          "url": "https://criptoinforme.com/mercado/por-que-cae-bitcoin-hoy-causas-5-datos/"
+        },
+        {
+          "nombre": "Incrypted: las liquidaciones",
+          "url": "https://incrypted.com/es/bitcoin-cayo-a-su-nivel-mas-bajo-desde-el-inicio-de-2024/"
+        },
+        {
+          "nombre": "El Periodista: la semana",
+          "url": "https://www.elperiodista.cl/2026/12/bitcoin-cae-30-en-una-semana-y-ronda-los-us41-000/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-06-moneda.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "La gasolina baja de 1,50 euros por litro, pero la rebaja de 20 céntimos acaba el 31 de diciembre",
+      "partidos": [],
+      "resumen": "El litro de gasolina 95 cuesta de media 1,497 euros, un 4% menos que hace una semana, y el de diésel, 1,731 euros, según el Boletín Petrolero de la UE. Es la tercera semana seguida de bajadas. Pero la rebaja de 20 céntimos por litro termina el 31 de diciembre.",
+      "porque": "Si viajas este puente o llenas el depósito cada semana, enero te saldrá más caro.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Las cifras. La gasolina pasa de 1,560 a 1,497 euros por litro, y el diésel baja un 3,4%. Son precios medios con impuestos.",
+          "El fin de la rebaja. Cuando acabe, llenar un depósito de 50 litros costará unos 12 euros más, según Tarifaluzhora.",
+          "Qué es el Boletín Petrolero. La Comisión Europea publica cada semana el precio medio de los carburantes en cada país de la UE."
+        ],
+        "claves": [
+          "Gasolina: 1,497 €/l",
+          "Diésel: 1,731 €/l",
+          "Rebaja, hasta el 31 de diciembre"
+        ],
+        "ahora": "Si el Gobierno prorroga la rebaja o la deja caer."
+      },
+      "fuentes": [
+        {
+          "nombre": "The Objective: la bajada semanal",
+          "url": "https://theobjective.com/economia/2026-12-03/precio-gasolina-cae-23/"
+        },
+        {
+          "nombre": "Noticias Trabajo: gasolina y diésel",
+          "url": "https://www.noticiastrabajo.es/economia/consumo/el-precio-de-la-gasolina-se-desploma-mas-de-un-4-y-el-diesel-baja-tambien-hasta-173-euros/"
+        },
+        {
+          "nombre": "Tarifaluzhora: el fin de la rebaja",
+          "url": "https://tarifaluzhora.es/noticias/gasolina-2026-rebaja-20-centimos-fin-diciembre"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-06-surtidor.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "Al menos 16 muertos en un ataque con rehenes en una gran mina de Pakistán",
+      "partidos": [],
+      "resumen": "Un grupo armado atacó la mina de Reko Diq, en la provincia de Baluchistán (Pakistán), y tomó rehenes. Según el Gobierno paquistaní, murieron al menos 16 personas, entre ellas tres empleados extranjeros. El Frente de Liberación de Baluchistán, un grupo separatista, reivindicó el ataque.",
+      "porque": "Reko Diq es uno de los mayores yacimientos de cobre y oro del mundo, y el ataque frena un proyecto clave para la economía de Pakistán.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El balance oficial. Entre los 16 muertos hay tres empleados extranjeros, cinco civiles paquistaníes, un soldado y siete atacantes. Más de 1.000 trabajadores fueron evacuados, según EFE.",
+          "La empresa. La minera canadiense Barrick, que opera el 50% del proyecto, ha confirmado ocho muertos entre su plantilla y sus contratistas, y ha suspendido la actividad.",
+          "Quién lo reivindica. El Frente de Liberación de Baluchistán, que pide la independencia de la región, dijo tener 24 rehenes. Esa cifra no se ha confirmado de forma independiente."
+        ],
+        "claves": [
+          "Al menos 16 muertos",
+          "+1.000 evacuados",
+          "Barrick suspende la actividad"
+        ],
+        "ahora": "Si se reanuda la actividad en la mina."
+      },
+      "fuentes": [
+        {
+          "nombre": "Cooperativa: el balance del ataque",
+          "url": "https://www.cooperativa.cl/noticias/mundo/asia/pakistan/ataque-con-rehenes-en-mina-reko-diq-de-pakistan-dejo-16-muertos/2026-12-05/192728.html"
+        },
+        {
+          "nombre": "El Español: el grupo separatista",
+          "url": "https://www.elespanol.com/mundo/20261205/muertos-ataque-toma-rehenes-mina-pakistan-manos-grupo-separatista/1003744485492_0.html"
+        },
+        {
+          "nombre": "EFE (vía Infobae): Barrick confirma ocho muertos",
+          "url": "https://www.infobae.com/america/agencias/2026/12/06/barrick-confirma-8-muertos-tras-el-ataque-al-proyecto-minero-en-pakistan-y-frena-actividad/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-06-mina.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "Un ataque masivo ruso deja al menos 12 muertos en Ucrania; un dron cae junto a un árbol de Navidad",
+      "partidos": [],
+      "resumen": "Rusia lanzó durante la noche 123 drones, 25 misiles de crucero y varios misiles balísticos contra Ucrania. En Zaporiyia, un dron cayó en una plaza junto al árbol de Navidad. France 24 cifra en al menos 12 los muertos en todo el país.",
+      "porque": "Es uno de los mayores ataques de las últimas semanas, mientras Europa intenta reactivar las negociaciones de paz.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Lo que se derribó. Según Ucrania, sus defensas derribaron todos los misiles de crucero y la mayoría de los drones, pero no los balísticos.",
+          "Kiev y Zaporiyia. En Kiev hubo 17 heridos, según el alcalde, Vitali Klitschko. En Zaporiyia murieron cuatro personas, y un dron alcanzó la plaza de los Artistas, junto al árbol de Navidad, según Infobae.",
+          "La petición. El presidente ucraniano, Volodímir Zelenski, ha vuelto a pedir más interceptores Patriot, capaces de frenar misiles balísticos.",
+          "Rusia y Polonia. Rusia ha avisado de que responderá si Polonia derriba misiles sobre territorio ucraniano."
+        ],
+        "claves": [
+          "123 drones y 25 misiles",
+          "Al menos 12 muertos",
+          "Kiev pide Patriot"
+        ],
+        "ahora": "Los contactos europeos para reanudar las negociaciones."
+      },
+      "fuentes": [
+        {
+          "nombre": "France 24: el balance",
+          "url": "https://www.france24.com/es/europa/20261205-al-menos-12-muertos-en-ataques-a%C3%A9reos-rusos-en-ucrania-europa-presiona-para-reanudar-los-di%C3%A1logos"
+        },
+        {
+          "nombre": "Infobae: el ataque en Zaporiyia",
+          "url": "https://infobae.com/america/mundo/2026/12/05/rusia-lanzo-un-ataque-contra-civiles-que-habian-acudido-a-ver-el-arbol-de-navidad-en-una-plaza-de-zaporizhzhia-vil-brutal-y-cinico"
+        },
+        {
+          "nombre": "Diario Libre: drones y misiles",
+          "url": "https://www.diariolibre.com/mundo/europa/2026/12/05/guerra-en-ucrania-kieve-reporta-muertos-por-ataques-rusos/3740890"
+        },
+        {
+          "nombre": "Infobae: Kiev",
+          "url": "https://www.infobae.com/america/mundo/2026/12/05/las-tropas-de-putin-lanzaron-un-nuevo-ataque-masivo-contra-la-poblacion-ucraniana-al-menos-cuatro-muertos-y-17-heridos/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-06-ciudad.svg"
+    },
+    {
+      "seccion": "sociedad",
+      "titulo": "Cien años sin Claude Monet, el pintor de los nenúfares",
+      "partidos": [],
+      "resumen": "Ayer se cumplieron cien años de la muerte de Claude Monet, el gran nombre del impresionismo, que murió en Giverny (Francia) el 5 de diciembre de 1926, a los 86 años. El primer ministro francés, Sébastien Lecornu, visitó su casa en el aniversario.",
+      "porque": "Monet cambió la forma de pintar: dejó de buscar el detalle para captar la luz y el instante.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Giverny. Monet se instaló en este pueblo de Normandía, a unos 75 kilómetros de París, en 1883, y vivió allí hasta su muerte. Su jardín y su estanque inspiraron la serie de los Nenúfares.",
+          "La exposición. El Museo de la Orangerie de París, donde se exponen sus grandes Nenúfares, celebra el centenario con «Monet, pintar el tiempo», casi 40 cuadros hasta el 25 de enero.",
+          "Qué es el impresionismo. Un movimiento de finales del siglo XIX que pintaba al aire libre, con pinceladas sueltas y rápidas, para captar cómo cambian la luz y el color."
+        ],
+        "claves": [
+          "Murió el 5 de diciembre de 1926",
+          "Vivió 43 años en Giverny",
+          "Exposición hasta el 25 de enero"
+        ],
+        "ahora": "Los actos del centenario en Francia."
+      },
+      "fuentes": [
+        {
+          "nombre": "Infobae: cien años de la muerte de Monet",
+          "url": "https://www.infobae.com/cultura/2026/12/05/a-cien-anos-de-la-muerte-de-monet-francia-celebra-al-artista-que-ciego-y-en-medio-de-la-guerra-creo-las-obras-mas-radicales-de-su-vida/"
+        },
+        {
+          "nombre": "EFE (vía Infobae): la visita de Lecornu",
+          "url": "https://www.infobae.com/america/agencias/2026/12/05/temas-del-dia-de-internacional-del-sabado-5-de-diciembre-de-2026-1200-gmt/"
+        },
+        {
+          "nombre": "¡Hola!: el París de Monet",
+          "url": "https://www.hola.com/viajes/20261204938842/paris-monet-centenario-exposiciones-maestro-impresionismo/"
+        },
+        {
+          "nombre": "Normandie Impressionniste: el centenario",
+          "url": "https://www.normandie-impressionniste.fr/en/december-5-2026-centenary-of-monets-death/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-06-estanque.svg"
+    },
+    {
+      "seccion": "ciencia",
+      "titulo": "Una IA encuentra coronavirus desconocidos en murciélagos guardados en un museo",
+      "partidos": [],
+      "resumen": "Un equipo internacional ha usado inteligencia artificial para analizar 1.330 muestras congeladas de murciélagos del Museo Field de Chicago, de 102 especies y 10 países. Encontró coronavirus en 16, entre ellos uno nuevo parecido al del SARS. El estudio se publica en Nature Communications.",
+      "porque": "Los museos guardan más de 1.000 millones de muestras de animales que pueden ayudar a anticipar la próxima pandemia.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Qué encontraron. Las 16 muestras positivas venían de Angola y la República Democrática del Congo, recogidas entre 2019 y 2023. El nuevo coronavirus, parecido al del SARS, apareció en un murciélago capturado en Angola en junio de 2019. También hallaron paramixovirus en 3 de 491 muestras.",
+          "Para qué sirve la IA. El modelo indica qué muestras tienen más probabilidades de contener virus, para no tener que analizarlas todas. «Sin nuestro modelo de IA habríamos estado dando palos de ciego», explica una de las autoras, Maya Juman, de la Universidad de Cambridge.",
+          "Lo que no se sabe. El estudio no dice si estos virus pueden infectar a personas."
+        ],
+        "claves": [
+          "1.330 muestras",
+          "16 con coronavirus",
+          "Uno nuevo, parecido al SARS"
+        ],
+        "ahora": "Si se aplica el método a otras colecciones de museos."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía La Voz de Michoacán): el estudio",
+          "url": "https://www.lavozdemichoacan.com.mx/tecnologias/ia-senala-casos-coronavirus-muestras-murcielagos-conservadas-museos-2026/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-06-murcielago.svg"
+    },
+    {
+      "seccion": "deportes",
+      "titulo": "El Barça golea 4-1 al Celta y Raphinha llega a los 100 goles",
+      "partidos": [],
+      "resumen": "El Barcelona ganó 4-1 al Celta en el Spotify Camp Nou, sin Lamine Yamal, lesionado. Marcaron Gavi, Anthony Gordon y Raphinha, dos veces; Swedberg hizo el del Celta. El líder suma 45 puntos y saca 9 al Real Madrid, que juega hoy.",
+      "porque": "Es la octava victoria seguida del Barça, que se escapa en lo alto de LaLiga.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Los goles. Gavi (42'), Gordon (57'), Raphinha (68' y 81') y Swedberg (89'). Con su doblete, Raphinha alcanza los 100 goles con el Barça.",
+          "Hoy, domingo. Athletic-Real Madrid (16:15) y Atlético-Betis (21:00).",
+          "Fórmula 1. Isack Hadjar (Red Bull) saldrá desde la pole en el Gran Premio de Abu Dabi, hoy. Es la primera de su carrera."
+        ],
+        "claves": [
+          "Barça 4-1 Celta",
+          "45 puntos",
+          "100 goles de Raphinha"
+        ],
+        "ahora": "Lo que haga el Madrid hoy en San Mamés."
+      },
+      "fuentes": [
+        {
+          "nombre": "ESPN: la crónica",
+          "url": "https://www.espn.com/soccer/report/_/gameId/401882783"
+        },
+        {
+          "nombre": "ESPN México: el partido",
+          "url": "https://www.espn.com.mx/futbol/partido/_/juegoId/401882783"
+        },
+        {
+          "nombre": "Claro Sports: los goles",
+          "url": "https://www.clarosports.com/futbol/laliga/barcelona-vs-celta-de-vigo-en-vivo-laliga-2026-resultado-y-goles-de-la-jornada-15/"
+        },
+        {
+          "nombre": "Yahoo: la pole de Hadjar",
+          "url": "https://es-us.noticias.yahoo.com/noticias-05-diciembre-2026-tarde-170034489.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-06-marcador.svg"
+    }
+  ],
+  "bulo": {
+    "titulo": "Un mapa con los «verdaderos resultados» del 29N, en el que gana el PSOE",
+    "texto": "Falso. El mapa no es del 29N: es la imagen que usó La Vanguardia en su portada sobre las elecciones europeas de mayo de 2019. En las generales del 29 de noviembre ganó el PP, según el recuento oficial.",
+    "verificador": "Maldita.es",
+    "url": "https://maldita.es/desinfo/20261204/no-este-mapa-no-muestra-los-verdaderos-resultados-de-las-elecciones-del-29n-con-el-psoe-como-ganador-este-las-europeas-de-2019/",
+    "nota": "Antes de compartir un mapa o un gráfico, busca la imagen en Google Lens o en un buscador inverso: muchas veces es de otras elecciones."
+  }
+}

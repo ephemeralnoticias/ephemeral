@@ -1,0 +1,346 @@
+{
+  "fecha": "2026-12-06",
+  "numero": 16,
+  "minutos": 10,
+  "titular": "La semana en la economía: el euro, cerca de mínimos de casi dos años; el IBEX 35 suma dos semanas al alza; Wall Street acaba plana tras el susto de la IA, y Bitcoin se hunde un 30%.",
+  "entradilla": "Las noticias económicas del día, explicadas desde cero. Pulsa «Abrir» en cada una para la versión larga, con un glosario y lo que significa para tu bolsillo.",
+  "dato": {
+    "cifra": "−30%",
+    "frase": "Es lo que ha caído Bitcoin en una semana, hasta tocar los 40.906 dólares, su precio más bajo desde enero de 2024.",
+    "detalle": "Está un 67% por debajo de su máximo histórico, según La Razón. Los fondos cotizados de Bitcoin han perdido 1.800 millones de dólares en siete días, según Criptoinforme."
+  },
+  "noticias": [
+    {
+      "tema": "Divisas",
+      "titulo": "Euro-dólar: el euro cierra la semana en 1,0838 tras siete días de caídas",
+      "cifra": {
+        "valor": "1,0838",
+        "texto": "Dólares por euro al cierre del viernes (+0,16%)"
+      },
+      "resumen": "El euro terminó la semana en 1,0838 dólares. El viernes subió un 0,16% y cortó siete días seguidos de caídas, pero en el conjunto de la semana el dólar salió ganando. El jueves, el euro llegó a moverse cerca de su nivel más bajo en casi dos años.",
+      "porque": "El euro-dólar decide cuánto pagamos por lo que se compra en dólares: petróleo, tecnología, viajes o suscripciones.",
+      "teAfecta": "Con un euro débil, lo que se paga en dólares sale más caro. Si viajas a EE. UU. o compras en webs estadounidenses, lo notas.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Por qué ha caído el euro. Durante la semana, los inversores apostaban a que la Reserva Federal (Fed) subiría los tipos de interés. Unos tipos más altos hacen más atractivo ahorrar en dólares, y eso fortalece el dólar.",
+          "El giro del viernes. EE. UU. perdió 6.000 empleos en noviembre. El dato hizo pensar que la Fed tendrá menos prisa por subir los tipos, y el euro rebotó desde 1,0789, según FinScans.",
+          "El dólar, en máximos. El índice que mide el dólar frente a las grandes monedas (DXY) llegó a 105,31, su nivel más alto en 21 meses, antes de bajar tras el dato.",
+          "La semana que viene. La Fed anuncia su decisión el miércoles 9 por la tarde, hora española. El BCE lo hace el 17 de diciembre."
+        ],
+        "claves": [
+          "1,0838 dólares",
+          "Dólar: máximo en 21 meses",
+          "Fed: 9 de diciembre"
+        ],
+        "glosario": [
+          {
+            "termino": "Tipo de cambio",
+            "definicion": "Cuántas unidades de una moneda hacen falta para comprar otra. 1,0838 significa que un euro vale 1,0838 dólares."
+          },
+          {
+            "termino": "Índice dólar (DXY)",
+            "definicion": "Un indicador que mide el valor del dólar frente a seis grandes monedas, entre ellas el euro. Si sube, el dólar se fortalece."
+          },
+          {
+            "termino": "Tipos de interés",
+            "definicion": "El precio del dinero: lo que cuesta pedir prestado y lo que se gana por ahorrar. Los fija el banco central de cada zona."
+          }
+        ],
+        "ahora": "La decisión de la Fed el 9 de diciembre."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Constitucional: la sesión del viernes",
+          "url": "https://www.elconstitucional.es/es/mqm/bolsa/ibex-35-pierde-fuelle-avance-primera-semana-posterior-29n-cae-hasta-19466-puntos-en-jornada-marcada-por-tension-internacional_11600_102.html"
+        },
+        {
+          "nombre": "FinScans: el euro tras el dato de empleo",
+          "url": "https://finscans.com/es/news/2026/12/04/el-eurusd-repunta-hasta-10837-tras-caer-inesperadamente"
+        },
+        {
+          "nombre": "IUX24: el dólar, al alza en la semana",
+          "url": "https://www.iux24.com/es/news/dollar-drops-after-soft-us-payrolls-report-but-remains-on-track-for-weekly-gain-20261204/"
+        }
+      ]
+    },
+    {
+      "tema": "IBEX 35",
+      "titulo": "El IBEX 35 sube un 0,4% en la semana y encadena dos semanas al alza",
+      "cifra": {
+        "valor": "19.466",
+        "texto": "Puntos al cierre del viernes (+0,4% en la semana)"
+      },
+      "resumen": "El IBEX 35 cerró la semana en 19.466,3 puntos, con una subida del 0,4%. Es su segunda semana seguida en positivo, aunque el viernes cayó un 0,63% y perdió los 19.500 puntos, arrastrado por los bancos y las constructoras.",
+      "porque": "El IBEX 35 reúne a las 35 empresas más negociadas de la Bolsa española, en las que invierten muchos fondos y planes de pensiones.",
+      "teAfecta": "Si tienes un fondo o un plan de pensiones con acciones españolas, la semana ha sido ligeramente positiva.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "El viernes. Bajaron ACS (−2,96%), Ferrovial y Santander (−1,97% cada una) y BBVA (−1,76%). Subieron Indra (+2,45%), Rovi (+2,35%) y Telefónica (+1,28%), según El Constitucional.",
+          "La prima de riesgo. Cerró en 54 puntos básicos: España paga solo un 0,54% más que Alemania por pedir prestado a diez años.",
+          "El objetivo. Los analistas citados por Demócrata ven los 20.000 puntos como la próxima referencia."
+        ],
+        "claves": [
+          "19.466,3 puntos",
+          "+0,4% en la semana",
+          "Prima de riesgo: 54"
+        ],
+        "glosario": [
+          {
+            "termino": "Índice bursátil",
+            "definicion": "Un número que resume cómo evolucionan las acciones de un grupo de empresas. Si sube, en conjunto valen más."
+          },
+          {
+            "termino": "Prima de riesgo",
+            "definicion": "La diferencia entre lo que paga España y lo que paga Alemania por su deuda a diez años. Cuanto más baja, más confianza."
+          },
+          {
+            "termino": "Punto básico",
+            "definicion": "La centésima parte de un punto porcentual: 54 puntos básicos son un 0,54%."
+          }
+        ],
+        "ahora": "Si el IBEX 35 recupera los 19.500 puntos."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Diario de Madrid: el balance semanal",
+          "url": "https://www.eldiariodemadrid.es/economia/ibex-35-sube-04-ciento-semanal-diciembre-2026/20261204181630148900.html"
+        },
+        {
+          "nombre": "El Constitucional: la sesión del viernes",
+          "url": "https://www.elconstitucional.es/es/mqm/bolsa/ibex-35-pierde-fuelle-avance-primera-semana-posterior-29n-cae-hasta-19466-puntos-en-jornada-marcada-por-tension-internacional_11600_102.html"
+        },
+        {
+          "nombre": "Demócrata: el cierre semanal",
+          "url": "https://www.democrata.es/economia/economia-ibex-35-cierre-semanal-4-diciembre-2026-nvidia/"
+        }
+      ]
+    },
+    {
+      "tema": "Wall Street",
+      "titulo": "Wall Street acaba la semana casi plana tras el desplome del viernes por la IA",
+      "cifra": {
+        "valor": "<0,1%",
+        "texto": "Lo que se movió el S&P 500 en toda la semana"
+      },
+      "resumen": "Las bolsas de EE. UU. terminaron la semana prácticamente donde empezaron. El S&P 500 y el Dow Jones apenas variaron, y el Nasdaq ganó un 0,2%. El viernes, las caídas de las empresas de inteligencia artificial borraron las ganancias de los días anteriores, según AP.",
+      "porque": "Wall Street es la mayor bolsa del mundo, y lo que pasa allí se contagia a las demás.",
+      "teAfecta": "Si tienes un fondo indexado al S&P 500, en el año ganas en torno a un 6,6%, pero noviembre fue negativo.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "El viernes. El Nasdaq cayó un 2,37% (24.186,78 puntos), el S&P 500 un 1,47% (7.297,07) y el Dow Jones un 0,77% (50.760,79). Nvidia se hundió por el posible retraso de sus cuentas y por las dudas sobre los ingresos de OpenAI.",
+          "En el año. El S&P 500 sube un 6,6%; el Dow Jones, un 5,6%, y el Nasdaq, un 4,1%, según AP.",
+          "Una racha mala. El S&P 500 perdió un 3,1% en noviembre, su tercer mes seguido en negativo, según OpenBook.",
+          "Las pequeñas empresas. El Russell 2000, que agrupa a compañías más pequeñas, subió un 0,8% en la semana."
+        ],
+        "claves": [
+          "S&P 500: plano",
+          "Nasdaq: +0,2%",
+          "Año: S&P +6,6%"
+        ],
+        "glosario": [
+          {
+            "termino": "S&P 500",
+            "definicion": "Índice con las 500 mayores empresas de EE. UU. Es la referencia de muchos fondos indexados."
+          },
+          {
+            "termino": "Nasdaq",
+            "definicion": "Índice de la bolsa tecnológica de EE. UU., con empresas como Apple, Microsoft o Nvidia."
+          },
+          {
+            "termino": "Dow Jones",
+            "definicion": "El índice más antiguo de Wall Street: 30 grandes empresas estadounidenses."
+          },
+          {
+            "termino": "Fondo indexado",
+            "definicion": "Un fondo que copia un índice, como el S&P 500, en lugar de elegir acciones. Suele tener comisiones bajas."
+          }
+        ],
+        "ahora": "La decisión de la Fed el 9 de diciembre."
+      },
+      "fuentes": [
+        {
+          "nombre": "AP (vía Yahoo Finance, en inglés): el balance semanal",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html"
+        },
+        {
+          "nombre": "El Financiero: el cierre del viernes",
+          "url": "https://www.elfinanciero.com.mx/mercados/2026/12/04/bmv-wall-street-hoy-4-de-diciembre-de-2026/"
+        },
+        {
+          "nombre": "OpenBook (en inglés): el resumen de la semana",
+          "url": "https://www.openbookanalytics.com/news/insights/us-stock-market-weekly-recap-2026-12-04"
+        }
+      ]
+    },
+    {
+      "tema": "Criptomonedas",
+      "titulo": "Bitcoin se hunde un 30% en una semana: qué ha pasado",
+      "cifra": {
+        "valor": "40.906 $",
+        "texto": "Mínimo del sábado, el más bajo desde enero de 2024"
+      },
+      "resumen": "Bitcoin llegó a caer el sábado hasta los 40.906 dólares, su nivel más bajo desde enero de 2024. Pierde cerca de un 30% en una semana y casi la mitad de su valor en un mes, según La Razón. Podría ser una de sus peores semanas desde 2017.",
+      "porque": "Bitcoin es la criptomoneda más grande, y cuando cae arrastra al resto.",
+      "teAfecta": "Si tienes criptomonedas, es un recordatorio de lo volátiles que son: invierte solo lo que puedas permitirte perder.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Las salidas de los fondos. Los ETF de Bitcoin, fondos que cotizan en bolsa y lo compran por sus inversores, han perdido 1.800 millones de dólares en una semana, según Criptoinforme.",
+          "El efecto dominó. Muchos inversores compran con dinero prestado. Cuando el precio cae, las plataformas venden sus monedas automáticamente, y esas ventas hunden más el precio. Las liquidaciones suman unos 3.910 millones de dólares y afectan a más de 529.000 inversores, según Incrypted.",
+          "En perspectiva. El 27 de noviembre, Bitcoin cerró en 59.756 dólares, según Trading Latam. Está un 67% por debajo de su máximo histórico."
+        ],
+        "claves": [
+          "−30% en una semana",
+          "Mínimo desde enero de 2024",
+          "Liquidaciones: 3.910 M$"
+        ],
+        "glosario": [
+          {
+            "termino": "ETF",
+            "definicion": "Un fondo que cotiza en bolsa como si fuera una acción. Los de Bitcoin permiten invertir en él sin comprarlo directamente."
+          },
+          {
+            "termino": "Apalancamiento",
+            "definicion": "Invertir con dinero prestado para multiplicar la apuesta. Multiplica las ganancias, pero también las pérdidas."
+          },
+          {
+            "termino": "Liquidación",
+            "definicion": "La venta forzosa que hace una plataforma cuando un inversor apalancado pierde demasiado y ya no puede cubrir el préstamo."
+          },
+          {
+            "termino": "Volatilidad",
+            "definicion": "Cuánto y con qué rapidez sube y baja un precio. Bitcoin es mucho más volátil que una acción o un bono."
+          }
+        ],
+        "ahora": "Si Bitcoin aguanta por encima de los 40.000 dólares."
+      },
+      "fuentes": [
+        {
+          "nombre": "La Razón: el desplome",
+          "url": "https://larazon.bo/energias-negocios/2026/12/05/bitcoin-se-desploma-y-apenas-se-mantiene-sobre-us-40-000/"
+        },
+        {
+          "nombre": "Criptoinforme: por qué cae",
+          "url": "https://criptoinforme.com/mercado/por-que-cae-bitcoin-hoy-causas-5-datos/"
+        },
+        {
+          "nombre": "Incrypted: las liquidaciones",
+          "url": "https://incrypted.com/es/bitcoin-cayo-a-su-nivel-mas-bajo-desde-el-inicio-de-2024/"
+        },
+        {
+          "nombre": "Trading Latam: el resumen de la semana",
+          "url": "https://trading-latam.com/bitcoin-42000-resumen-semana-nvidia-wall-street-peru/"
+        }
+      ]
+    },
+    {
+      "tema": "Carburantes",
+      "titulo": "La gasolina baja de 1,50 euros, pero sube 20 céntimos en enero si no se prorroga la rebaja",
+      "cifra": {
+        "valor": "1,497 €",
+        "texto": "Precio medio del litro de gasolina 95 (−4,03% en una semana)"
+      },
+      "resumen": "El litro de gasolina 95 cuesta de media 1,497 euros y el de diésel, 1,731 euros, según el Boletín Petrolero de la UE. Es la tercera semana seguida de bajadas. Pero la rebaja de 20 céntimos por litro que se aplica ahora termina el 31 de diciembre.",
+      "porque": "El precio del combustible influye en lo que cuesta moverse y transportar casi cualquier producto.",
+      "teAfecta": "Cuando acabe la rebaja, llenar un depósito de 50 litros costará unos 12 euros más, según Tarifaluzhora.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Por qué baja. El petróleo se ha abaratado en los últimos días: el Brent cerró el viernes en 90,58 dólares, tras haber superado los 95 a principios de semana.",
+          "Las cifras. La gasolina baja de 1,560 a 1,497 euros por litro (−4,03%) y el diésel, un 3,4%, según The Objective.",
+          "La rebaja. Es un descuento temporal de 20 céntimos por litro que termina el 31 de diciembre si no se prorroga."
+        ],
+        "claves": [
+          "Gasolina: 1,497 €/l",
+          "Diésel: 1,731 €/l",
+          "Rebaja, hasta el 31 de diciembre"
+        ],
+        "glosario": [
+          {
+            "termino": "Brent",
+            "definicion": "El petróleo de referencia en Europa. Su precio marca, con días o semanas de retraso, el de la gasolina."
+          },
+          {
+            "termino": "Boletín Petrolero",
+            "definicion": "El informe semanal de la Comisión Europea con el precio medio de los carburantes en cada país de la UE."
+          }
+        ],
+        "ahora": "Si el Gobierno prorroga la rebaja más allá del 31 de diciembre."
+      },
+      "fuentes": [
+        {
+          "nombre": "The Objective: la bajada semanal",
+          "url": "https://theobjective.com/economia/2026-12-03/precio-gasolina-cae-23/"
+        },
+        {
+          "nombre": "Noticias Trabajo: gasolina y diésel",
+          "url": "https://www.noticiastrabajo.es/economia/consumo/el-precio-de-la-gasolina-se-desploma-mas-de-un-4-y-el-diesel-baja-tambien-hasta-173-euros/"
+        },
+        {
+          "nombre": "Tarifaluzhora: el fin de la rebaja",
+          "url": "https://tarifaluzhora.es/noticias/gasolina-2026-rebaja-20-centimos-fin-diciembre"
+        },
+        {
+          "nombre": "El Constitucional: la sesión del viernes",
+          "url": "https://www.elconstitucional.es/es/mqm/bolsa/ibex-35-pierde-fuelle-avance-primera-semana-posterior-29n-cae-hasta-19466-puntos-en-jornada-marcada-por-tension-internacional_11600_102.html"
+        }
+      ]
+    },
+    {
+      "tema": "Agenda",
+      "titulo": "La semana que viene: la Reserva Federal decide los tipos",
+      "cifra": {
+        "valor": "9 dic",
+        "texto": "Día de la decisión de la Reserva Federal"
+      },
+      "resumen": "La gran cita de la semana es la reunión de la Reserva Federal de EE. UU. los días 8 y 9 de diciembre. Antes del mal dato de empleo, el mercado daba casi por hecha una subida de tipos de un cuarto de punto. Ahora, algunos analistas creen que la presión para subirlos es menor.",
+      "porque": "Lo que decide la Fed mueve el dólar, las bolsas y Bitcoin en todo el mundo.",
+      "teAfecta": "Si la Fed sube los tipos, el dólar podría fortalecerse aún más, y lo que pagas en dólares saldría más caro.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Qué se espera. La subida de un cuarto de punto sigue siendo el escenario más probable, según FinScans. El estratega Brian Jacobsen cree que el dato de empleo «debería eliminar la presión» para subirlos, según IUX24.",
+          "El BCE, después. El Banco Central Europeo decide el 17 de diciembre. Será una de las últimas reuniones de Christine Lagarde, que dejará el cargo el 7 de febrero.",
+          "Nvidia. Los inversores siguen pendientes de si la empresa confirma el retraso de su informe trimestral."
+        ],
+        "claves": [
+          "Fed: 8 y 9 de diciembre",
+          "BCE: 17 de diciembre",
+          "Nvidia, en el foco"
+        ],
+        "glosario": [
+          {
+            "termino": "Reserva Federal (Fed)",
+            "definicion": "El banco central de EE. UU. Fija los tipos de interés del dólar."
+          },
+          {
+            "termino": "Subir los tipos",
+            "definicion": "Encarecer el dinero para frenar la inflación. Hace más caros los préstamos y más rentable el ahorro."
+          },
+          {
+            "termino": "Cuarto de punto",
+            "definicion": "Una subida del 0,25%, el movimiento habitual de los bancos centrales."
+          }
+        ],
+        "ahora": "Lo contaremos en ephemeral economía."
+      },
+      "fuentes": [
+        {
+          "nombre": "FinScans: el euro tras el dato de empleo",
+          "url": "https://finscans.com/es/news/2026/12/04/el-eurusd-repunta-hasta-10837-tras-caer-inesperadamente"
+        },
+        {
+          "nombre": "IUX24: el dólar, al alza en la semana",
+          "url": "https://www.iux24.com/es/news/dollar-drops-after-soft-us-payrolls-report-but-remains-on-track-for-weekly-gain-20261204/"
+        },
+        {
+          "nombre": "XTB: el calendario del BCE",
+          "url": "https://www.xtb.com/es/analisis-de-mercado/christine-lagarde-a-un-paso-de-presidir-el-foro-de-davos"
+        }
+      ]
+    }
+  ]
+}
