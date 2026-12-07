@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-07",
   "votacion": "2026-11-29T09:00:00+01:00",
   "porque": {
     "titulo": "Por qué votamos ahora",
@@ -866,6 +866,30 @@
     }
   },
   "diario": [
+    {
+      "fecha": "2026-12-07",
+      "titulo": "Primer saludo Sánchez-Feijóo y la Junta de Melilla rechaza las quejas de PP y Vox",
+      "partidos": [
+        "psoe",
+        "pp",
+        "vox"
+      ],
+      "texto": "En el Día de la Constitución, Sánchez y Feijóo se saludaron y quedaron en verse para el traspaso de poderes. Feijóo apuesta por una coalición con Vox y espera cerrar el acuerdo de programa antes de Nochebuena. La Junta Electoral de Melilla rechazó las reclamaciones de PP y Vox; el PP recurrirá a la Junta Electoral Central. Hoy terminan los recuentos.",
+      "fuentes": [
+        {
+          "nombre": "elDiario.es: el saludo y el legado de Sánchez",
+          "url": "https://www.eldiario.es/politica/sanchez-defiende-orgullo-legado-feijoo-encontrar-pais-mejor_1_13720025.html"
+        },
+        {
+          "nombre": "EFE (vía Infobae): hoy será noticia",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/06/hoy-sera-noticia-lunes-7-de-diciembre/"
+        },
+        {
+          "nombre": "Europa Press (vía Infobae): la Junta rechaza las reclamaciones",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/06/la-junta-electoral-de-zona-rechaza-las-reclamaciones-de-pp-y-vox-por-el-29n-y-descarta-repetir-las-elecciones-en-melilla/"
+        }
+      ]
+    },
     {
       "fecha": "2026-12-06",
       "titulo": "El PSOE aprueba su gestora y el PP reclama en Melilla",

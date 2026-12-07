@@ -1,0 +1,316 @@
+{
+  "fecha": "2026-12-07",
+  "numero": 17,
+  "minutos": 10,
+  "titular": "El euro sigue cerca de mínimos de 20 meses, el IBEX 35 abre plano en un lunes festivo y Wall Street espera a la Fed y a Nvidia. Además, lo que han costado las rebajas fiscales a la energía.",
+  "entradilla": "Las noticias económicas del día, explicadas desde cero. Pulsa «Abrir» en cada una para la versión larga, con un glosario y lo que significa para tu bolsillo.",
+  "dato": {
+    "cifra": "2,5 billones $",
+    "frase": "Es el valor en bolsa que ha perdido Nvidia desde su máximo de octubre, según Reuters.",
+    "detalle": "La empresa de chips tiene hasta el miércoles para entregar sus cuentas trimestrales, que retrasó por «debilidades materiales» en sus controles internos. Sus acciones rondaban hoy los 138,80 dólares."
+  },
+  "noticias": [
+    {
+      "tema": "Divisas",
+      "titulo": "Euro-dólar: el euro arranca la semana en 1,0820, cerca de su mínimo en 20 meses",
+      "cifra": {
+        "valor": "1,0820",
+        "texto": "Dólares por euro, lunes por la mañana"
+      },
+      "resumen": "El euro empieza la semana en torno a 1,0820 dólares, muy cerca del mínimo de 20 meses que tocó la semana pasada, 1,0789, según Reuters. El dólar se modera un poco tras su máximo del viernes, a la espera de que la Reserva Federal (Fed) suba los tipos el miércoles.",
+      "porque": "El euro-dólar decide cuánto pagamos por lo que se compra en dólares: petróleo, tecnología, viajes o suscripciones.",
+      "teAfecta": "Con el euro tan débil, comprar en webs de EE. UU. o viajar allí sale más caro que hace unos meses.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "El dólar, fuerte. El índice que mide el dólar frente a las grandes monedas (DXY) baja hoy a 104,80, después de tocar el viernes 105,31, su nivel más alto en unos 21 meses.",
+          "Por qué importa la Fed. Si sube los tipos, ahorrar en dólares rinde más y la moneda estadounidense suele fortalecerse. Por eso el mercado de divisas está pendiente del miércoles.",
+          "El otro lado. El BCE decide el 17 de diciembre. Si también sube los tipos, el euro podría recuperar algo de terreno."
+        ],
+        "claves": [
+          "1,0820 dólares",
+          "Mínimo: 1,0789",
+          "Fed: miércoles 9"
+        ],
+        "glosario": [
+          {
+            "termino": "Tipo de cambio",
+            "definicion": "Cuántas unidades de una moneda hacen falta para comprar otra. 1,0820 significa que un euro vale 1,0820 dólares."
+          },
+          {
+            "termino": "Índice dólar (DXY)",
+            "definicion": "Un indicador que mide el valor del dólar frente a seis grandes monedas, entre ellas el euro. Si sube, el dólar se fortalece."
+          },
+          {
+            "termino": "Depreciación",
+            "definicion": "Cuando una moneda pierde valor frente a otras. Un euro depreciado compra menos dólares."
+          }
+        ],
+        "ahora": "La decisión de la Fed el miércoles."
+      },
+      "fuentes": [
+        {
+          "nombre": "Reuters (vía MarketScreener, en inglés): los mercados del lunes",
+          "url": "https://www.marketscreener.com/news/stocks-ease-as-caution-prevails-before-nvidia-earnings-fed-meeting-ce7851d3d88cf324"
+        },
+        {
+          "nombre": "IUX24: bolsas y bancos centrales",
+          "url": "https://www.iux24.com/es/news/global-stocks-fall-as-nvidia-and-ai-concerns-weigh-on-markets-ahead-of-federal-reserve-meeting-20261207/"
+        }
+      ]
+    },
+    {
+      "tema": "IBEX 35",
+      "titulo": "El IBEX 35 abre casi plano un lunes festivo en media España",
+      "cifra": {
+        "valor": "19.448",
+        "texto": "Puntos en la apertura (+0,06%)"
+      },
+      "resumen": "El IBEX 35 ha abierto con una subida mínima, del 0,06%, hasta los 19.448 puntos, por debajo de los 19.500. La Bolsa abre aunque hoy es festivo en nueve comunidades y en Melilla, porque el Día de la Constitución cayó en domingo. En lo que va de año, el índice sube un 12,5%, según EFE.",
+      "porque": "El IBEX 35 resume cómo les va a las grandes empresas españolas en las que invierten muchos fondos y planes de pensiones.",
+      "teAfecta": "Si tienes un fondo con acciones españolas, en 2026 acumula una subida de más del 12%.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Por qué abre. Los festivos que dependen de cada comunidad no cierran la Bolsa. El martes, día de la Inmaculada, también abrirá.",
+          "El protagonismo. A primera hora destacan las energéticas, según ON Economía.",
+          "La semana. Los inversores miran a la Fed, que empieza su reunión mañana, y a las dudas sobre la inteligencia artificial, que pesaron en las bolsas la semana pasada."
+        ],
+        "claves": [
+          "19.448 puntos",
+          "+12,5% en el año",
+          "Abre también el martes"
+        ],
+        "glosario": [
+          {
+            "termino": "Apertura",
+            "definicion": "El primer precio del día, a las 9:00 en la Bolsa española. Marca el tono, pero puede cambiar mucho durante la sesión."
+          },
+          {
+            "termino": "Revalorización anual",
+            "definicion": "Cuánto ha subido un índice o una acción desde el 1 de enero."
+          },
+          {
+            "termino": "Sesión",
+            "definicion": "Cada día de negociación en bolsa, de 9:00 a 17:30 en España."
+          }
+        ],
+        "ahora": "Si el IBEX 35 recupera los 19.500 puntos."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): la apertura",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/07/la-bolsa-espanola-abre-casi-plana-con-un-alza-del-004-y-por-debajo-de-los-19500-puntos/"
+        },
+        {
+          "nombre": "ON Economía: sin rumbo claro",
+          "url": "https://www.elnacional.cat/oneconomia/es/mercados/ibex-35-abre-semana-sin-rumbo-claro-atento-reunio-fed-este-martes_1736709_102.html"
+        },
+        {
+          "nombre": "EFE (vía Infobae): por qué abre la Bolsa",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/06/hoy-sera-noticia-lunes-7-de-diciembre/"
+        }
+      ]
+    },
+    {
+      "tema": "Wall Street",
+      "titulo": "Wall Street mira a Nvidia: tiene hasta el miércoles para entregar sus cuentas",
+      "cifra": {
+        "valor": "−0,5%",
+        "texto": "Futuros del Nasdaq, lunes por la mañana"
+      },
+      "resumen": "Los futuros de Wall Street apuntan a una apertura con ligeras caídas: un 0,1% el S&P 500 y un 0,5% el Nasdaq, según Reuters. Pesan las dudas sobre Nvidia, que retrasó su informe trimestral por problemas en sus controles internos y tiene hasta el miércoles para presentarlo.",
+      "porque": "Nvidia es una de las empresas que más pesan en la bolsa de EE. UU., y sus problemas arrastran a todo el sector de la IA.",
+      "teAfecta": "Si tienes un fondo indexado al S&P 500 o al Nasdaq, Nvidia es una de sus mayores posiciones.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "El viernes. El Nasdaq cayó un 2,37%, el S&P 500 un 1,47% y el Dow Jones un 0,77%, arrastrados por Nvidia y por las dudas sobre los ingresos de OpenAI.",
+          "Una buena noticia. El Departamento de Justicia de EE. UU. dijo no tener pruebas de actividad delictiva de Nvidia ni de su consejero delegado, Jensen Huang, en la investigación sobre envíos ilegales de chips a China, según Investing.com.",
+          "La semana. Huang declara el jueves ante el Comité de Inteligencia de la Cámara de Representantes, a puerta cerrada. En Asia, la bolsa de Taiwán cayó hoy un 4,1%."
+        ],
+        "claves": [
+          "Futuros: −0,1% S&P 500",
+          "10-Q: hasta el miércoles",
+          "Taiwán: −4,1%"
+        ],
+        "glosario": [
+          {
+            "termino": "Futuros",
+            "definicion": "Contratos que se negocian antes de que abra la bolsa y anticipan hacia dónde puede moverse."
+          },
+          {
+            "termino": "10-Q",
+            "definicion": "El informe trimestral que toda empresa cotizada en EE. UU. debe entregar al regulador. Retrasarlo inquieta a los inversores."
+          },
+          {
+            "termino": "Control interno",
+            "definicion": "Las reglas que usa una empresa para que sus cuentas sean fiables. Una «debilidad material» indica un fallo importante en ellas."
+          }
+        ],
+        "ahora": "Si Nvidia entrega sus cuentas el miércoles."
+      },
+      "fuentes": [
+        {
+          "nombre": "Reuters (vía MarketScreener, en inglés): los mercados del lunes",
+          "url": "https://www.marketscreener.com/news/stocks-ease-as-caution-prevails-before-nvidia-earnings-fed-meeting-ce7851d3d88cf324"
+        },
+        {
+          "nombre": "Investing.com: el alivio de Nvidia",
+          "url": "https://es.investing.com/news/stock-market-news/los-futuros-de-eeuu-suben-tras-el-alivio-de-nvidia-la-atencion-se-centra-en-la-subida-de-tipos-de-la-fed-3954819"
+        },
+        {
+          "nombre": "IUX24: bolsas y bancos centrales",
+          "url": "https://www.iux24.com/es/news/global-stocks-fall-as-nvidia-and-ai-concerns-weigh-on-markets-ahead-of-federal-reserve-meeting-20261207/"
+        }
+      ]
+    },
+    {
+      "tema": "Bancos centrales",
+      "titulo": "La Fed decide el miércoles: qué es subir los tipos y por qué se espera",
+      "cifra": {
+        "valor": "4%-4,25%",
+        "texto": "Rango de tipos que esperan los analistas tras la reunión"
+      },
+      "resumen": "La Reserva Federal de EE. UU. se reúne mañana y el miércoles. Los analistas esperan que suba los tipos un cuarto de punto, hasta el 4%-4,25%. Sería otra subida en un momento en que la inflación en EE. UU. ha empeorado, según CaixaBank Research.",
+      "porque": "Los tipos de la Fed influyen en el dólar, en las bolsas de todo el mundo y en el precio de las criptomonedas.",
+      "teAfecta": "Una Fed más dura suele fortalecer el dólar y presionar a la bolsa y a Bitcoin.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "La inflación. El índice de precios que más vigila la Fed, el PCE, subió un 3,8% en octubre. Sin energía ni alimentos, un 3,3%.",
+          "La presión, al alza. El gobernador de la Fed Christopher Waller llegó a plantear una subida de medio punto, según CaixaBank Research. El mercado da un 65% de probabilidades a otra subida en enero, según Reuters.",
+          "Otros bancos centrales. Esta semana también deciden Australia (martes), Canadá y Nueva Zelanda (miércoles) y Suiza (jueves)."
+        ],
+        "claves": [
+          "Subida esperada: +0,25",
+          "Inflación PCE: 3,8%",
+          "¿Otra en enero? 65%"
+        ],
+        "glosario": [
+          {
+            "termino": "Reserva Federal (Fed)",
+            "definicion": "El banco central de EE. UU. Fija los tipos de interés del dólar."
+          },
+          {
+            "termino": "PCE",
+            "definicion": "Un índice de precios de lo que gastan los hogares en EE. UU. Es la medida de inflación que más vigila la Fed."
+          },
+          {
+            "termino": "Inflación subyacente",
+            "definicion": "La inflación sin contar la energía ni los alimentos frescos, que suben y bajan mucho. Muestra la tendencia de fondo."
+          }
+        ],
+        "ahora": "El anuncio del miércoles por la tarde, hora española."
+      },
+      "fuentes": [
+        {
+          "nombre": "CaixaBank Research: qué esperar de la Fed",
+          "url": "https://www.caixabankresearch.com/es/node/14838/printable/print"
+        },
+        {
+          "nombre": "Reuters (vía MarketScreener, en inglés): los mercados del lunes",
+          "url": "https://www.marketscreener.com/news/stocks-ease-as-caution-prevails-before-nvidia-earnings-fed-meeting-ce7851d3d88cf324"
+        },
+        {
+          "nombre": "Raisin: lo que descuenta el mercado",
+          "url": "https://www.raisin.com/es-es/noticias/tipos-interes-fed-diciembre-2026/"
+        }
+      ]
+    },
+    {
+      "tema": "Impuestos",
+      "titulo": "Las rebajas fiscales a la energía han costado 3.473 millones a Hacienda",
+      "cifra": {
+        "valor": "3.473 M€",
+        "texto": "Recaudación perdida de marzo a octubre"
+      },
+      "resumen": "Las rebajas de impuestos a la electricidad, el gas y los carburantes que el Gobierno aprobó para frenar la subida de precios por la guerra en Irán han supuesto una pérdida de recaudación de 3.473 millones de euros hasta octubre, según la Agencia Tributaria.",
+      "porque": "Son ayudas que notas en el surtidor y en la factura, pero que se pagan con dinero público.",
+      "teAfecta": "La rebaja de 20 céntimos por litro en el carburante se mantiene hasta final de año. Si no se prorroga, llenar el depósito costará más en enero.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "El reparto. La mayor parte, 1.813 millones, viene de la rebaja del impuesto sobre hidrocarburos. Las bajadas del IVA de marzo a junio restaron 1.169 millones, y las de los impuestos sobre la electricidad, otros 691.",
+          "Tres decretos. Las medidas se aprobaron en marzo, junio y septiembre, según EFE.",
+          "Qué pasará. El Gobierno está en funciones y solo puede tomar decisiones ordinarias, salvo urgencia o interés general. La decisión sobre prorrogar las rebajas podría quedar para el próximo Gobierno."
+        ],
+        "claves": [
+          "3.473 millones",
+          "Hidrocarburos: 1.813 M€",
+          "Rebaja, hasta el 31 de diciembre"
+        ],
+        "glosario": [
+          {
+            "termino": "Recaudación",
+            "definicion": "El dinero que el Estado ingresa por impuestos."
+          },
+          {
+            "termino": "Impuesto sobre hidrocarburos",
+            "definicion": "Un impuesto fijo por cada litro de gasolina o diésel. Es una parte importante de lo que pagas en el surtidor."
+          },
+          {
+            "termino": "Gobierno en funciones",
+            "definicion": "El que sigue gobernando después de unas elecciones hasta que toma posesión el nuevo. Su capacidad para tomar decisiones está limitada."
+          }
+        ],
+        "ahora": "Si se prorroga la rebaja de los carburantes."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): las rebajas fiscales",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/07/las-rebajas-fiscales-a-la-energia-merman-en-3473-millones-la-recaudacion-hasta-octubre/"
+        }
+      ]
+    },
+    {
+      "tema": "BCE",
+      "titulo": "Hernández de Cos, ante la Eurocámara: el reto de una inflación del 3,7%",
+      "cifra": {
+        "valor": "3,7%",
+        "texto": "Inflación de la zona euro en noviembre"
+      },
+      "resumen": "Pablo Hernández de Cos comparece hoy ante la comisión de Economía del Parlamento Europeo, que vota su candidatura a presidir el Banco Central Europeo. Si se confirma, llegará al cargo con una inflación en la zona euro del 3,7% en noviembre, casi el doble del objetivo del 2%.",
+      "porque": "El presidente del BCE marca el rumbo de los tipos de interés del euro, y con ellos el precio de hipotecas y préstamos.",
+      "teAfecta": "Si tienes una hipoteca variable o piensas pedir un préstamo, lo que decida el BCE en 2027 te afectará directamente.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Los precios. La energía está un 18,1% más cara que hace un año. Sin contarla a ella ni a los alimentos, la inflación es del 2,4%. En España, del 4,1%, según Estrella Digital.",
+          "Su postura. Defiende una respuesta medida, pero firme y rápida si la subida de precios se extiende. El BCE ya ha subido los tipos dos veces este año.",
+          "El calendario. Tras la comisión, vota el pleno de la Eurocámara (14-17 de diciembre) y deciden los líderes de la UE (17-18). Tomaría posesión el 8 de febrero y su primera reunión de tipos sería en marzo."
+        ],
+        "claves": [
+          "Inflación: 3,7%",
+          "Energía: +18,1%",
+          "Relevo: 8 de febrero"
+        ],
+        "glosario": [
+          {
+            "termino": "Banco Central Europeo (BCE)",
+            "definicion": "El banco central de los países del euro. Fija los tipos de interés y su objetivo es que la inflación ronde el 2%."
+          },
+          {
+            "termino": "Objetivo de inflación",
+            "definicion": "El nivel de subida de precios que un banco central considera sano. En el BCE, el 2% anual."
+          },
+          {
+            "termino": "Dictamen no vinculante",
+            "definicion": "Una opinión que debe pedirse, pero que quien decide no está obligado a seguir."
+          }
+        ],
+        "ahora": "El voto de la Eurocámara esta tarde."
+      },
+      "fuentes": [
+        {
+          "nombre": "Estrella Digital: el examen y los retos",
+          "url": "https://www.estrelladigital.es/economia/hernandez-de-cos-eurocamara-econ-audiencia-voto-bce-energia-inflacion/20261206221744454729.html"
+        },
+        {
+          "nombre": "Finanzas24: el calendario",
+          "url": "https://www.finanzas24.com/hernandez-de-cos-afronta-su-primer-examen-en-el-parlamento-europeo/"
+        }
+      ]
+    }
+  ]
+}

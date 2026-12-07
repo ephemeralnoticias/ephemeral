@@ -1,6 +1,19 @@
 {
   "ediciones": [
     {
+      "fecha": "2026-12-07",
+      "numero": 25,
+      "resumen": "El saludo Sánchez-Feijóo, el acuerdo PP-Vox, Melilla, la Fed y el 5-6 del Betis",
+      "secciones": [
+        "espana",
+        "economia",
+        "internacional",
+        "sociedad",
+        "ciencia",
+        "deportes"
+      ]
+    },
+    {
       "fecha": "2026-12-06",
       "numero": 24,
       "resumen": "El Día de la Constitución, la gestora del PSOE, la caída de Bitcoin y cien años sin Monet",

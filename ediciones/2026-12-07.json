@@ -1,0 +1,406 @@
+{
+  "fecha": "2026-12-07",
+  "numero": 25,
+  "minutos": 6,
+  "titular": "Sánchez y Feijóo se saludan y prometen verse para el traspaso de poderes. PP y Vox quieren cerrar su acuerdo antes de Nochebuena.",
+  "entradilla": "Hoy, el Día de la Constitución que abrió la transición, la negociación entre PP y Vox y el no de la Junta Electoral a las quejas sobre Melilla. Además, una semana clave para los tipos de interés, el examen de Hernández de Cos, la nueva detención de Sito Miñanco y el partido de 11 goles entre el Atlético y el Betis.",
+  "dato": {
+    "seccion": "economia",
+    "cifra": "3.473 M€",
+    "frase": "Es lo que Hacienda ha dejado de ingresar entre marzo y octubre por las rebajas de impuestos a la luz, el gas y los carburantes.",
+    "detalle": "Más de la mitad, 1.813 millones, corresponde a la rebaja del impuesto sobre hidrocarburos. Las medidas se aprobaron para frenar la subida de precios por la guerra en Irán. Fuente: Agencia Tributaria, vía EFE."
+  },
+  "noticias": [
+    {
+      "seccion": "espana",
+      "titulo": "Sánchez y Feijóo se saludan en el Congreso y prometen verse para el traspaso de poderes",
+      "partidos": [
+        "psoe",
+        "pp",
+        "vox"
+      ],
+      "resumen": "En el acto del Día de la Constitución, Pedro Sánchez se acercó a Alberto Núñez Feijóo: «¿Qué tal? Nos vemos uno de estos días, si te parece». «Claro, cuando quieras», respondió el líder del PP. Fue su primer encuentro desde las elecciones del 29N, en una jornada en la que Vox volvió al Congreso, aunque sin Santiago Abascal.",
+      "porque": "Es la primera imagen del cambio de Gobierno: el presidente que se va y el que, previsiblemente, llegará.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El saludo. Hasta ahora, el presidente y el líder de la oposición se evitaban en estos actos, según elDiario.es. Sánchez defendió que el nuevo Gobierno «va a encontrar un país mucho mejor» que en 2018 y prometió una transición «ejemplar». La Moncloa ha creado un equipo para facilitar el relevo.",
+          "Feijóo, con retraso. La niebla canceló su vuelo y no llegó al inicio del acto, según EFE.",
+          "Vox vuelve, Abascal no. Vox regresó a los actos institucionales con el mensaje «Venimos a defender la unidad de España», pero su líder no asistió, lo que generó críticas en el PP, según elDiario.es. ERC, PNV, BNG, EH Bildu y Junts tampoco fueron.",
+          "La despedida de Armengol. En su último acto como presidenta del Congreso, Francina Armengol defendió que «no hay democracia que se sostenga con el rechazo y la exclusión»."
+        ],
+        "claves": [
+          "Primer saludo desde el 29N",
+          "Abascal, ausente",
+          "Transición «ejemplar»"
+        ],
+        "ahora": "La reunión entre Sánchez y Feijóo para el traspaso de poderes."
+      },
+      "fuentes": [
+        {
+          "nombre": "elDiario.es: el saludo y el legado de Sánchez",
+          "url": "https://www.eldiario.es/politica/sanchez-defiende-orgullo-legado-feijoo-encontrar-pais-mejor_1_13720025.html"
+        },
+        {
+          "nombre": "elDiario.es: el directo del Día de la Constitución",
+          "url": "https://www.eldiario.es/politica/ultima-hora-actos-dia-constitucion-actualidad-politica-directo_6_13719743.html"
+        },
+        {
+          "nombre": "EFE (vía Infobae): los temas del domingo",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/06/temas-del-dia-de-efe-espana-del-domingo-6-de-diciembre-de-2026-1333-horas/"
+        },
+        {
+          "nombre": "Teleprensa: la promesa de verse",
+          "url": "https://www.teleprensa.com/nacional-3/sanchez-feijoo-saludan-congreso-prometen-verse-traspaso-poderes/202612061522222576534.html"
+        },
+        {
+          "nombre": "Europa Press (vía Siglo XXI): el acto",
+          "url": "https://www.diariosigloxxi.com/texto-ep/mostrar/20261206084509/congreso-celebra-constitucion-sanchez-funciones-armengol-despedida-vox-regreso"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-07-manos.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "Feijóo apuesta por un Gobierno de coalición con Vox y espera cerrar el acuerdo antes de Nochebuena",
+      "partidos": [
+        "pp",
+        "vox"
+      ],
+      "resumen": "El líder del PP, Alberto Núñez Feijóo, defendió ayer que una coalición con Vox «bien fundamentada» daría «estabilidad» al país. Confía en cerrar un acuerdo de programa antes de Nochebuena, aunque ve difícil que la investidura llegue antes de Reyes, según EFE.",
+      "porque": "Del acuerdo entre PP y Vox depende quién gobernará España y con qué programa.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El calendario. Las nuevas Cortes se constituyen el 23 de diciembre. Después, el Rey abre la ronda de consultas y propone un candidato a la investidura.",
+          "Qué dice Vox. El partido asegura que trabaja «a diario» para que Sánchez salga del Gobierno lo antes posible, según EFE.",
+          "Qué es un acuerdo programático. Un documento con las medidas que ambos partidos se comprometen a aplicar si gobiernan juntos. En una coalición, además, los dos partidos se reparten los ministerios.",
+          "Las otras voces. El PNV avisa de un «riesgo para el autogobierno» con un Gobierno de PP y Vox, según EFE."
+        ],
+        "claves": [
+          "Coalición, la opción de Feijóo",
+          "Acuerdo: ¿antes del 24?",
+          "Investidura: tras Reyes"
+        ],
+        "ahora": "La constitución de las Cortes el 23 de diciembre."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): hoy será noticia",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/06/hoy-sera-noticia-lunes-7-de-diciembre/"
+        },
+        {
+          "nombre": "EFE (vía Infobae): los temas del domingo",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/06/temas-del-dia-de-efe-espana-del-domingo-6-de-diciembre-de-2026-1333-horas/"
+        },
+        {
+          "nombre": "elDiario.es: «Espero que sí»",
+          "url": "https://www.eldiario.es/politica/sanchez-defiende-orgullo-legado-feijoo-encontrar-pais-mejor_1_13720025.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-07-acuerdo.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "La Junta Electoral rechaza las reclamaciones de PP y Vox en Melilla y no repetirá la votación",
+      "partidos": [
+        "pp",
+        "vox",
+        "psoe"
+      ],
+      "resumen": "La Junta Electoral de Melilla ha rechazado las reclamaciones de PP y Vox por supuestas irregularidades el 29N. Considera que exceden sus competencias y que deben plantearse ante los tribunales ordinarios, según Europa Press. El PSOE conserva el escaño. El PP recurrirá a la Junta Electoral Central.",
+      "porque": "Deja en manos del PSOE, por ahora, un escaño discutido, aunque no cambia la mayoría de PP y Vox.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Qué pedían. El PP recopiló incidencias anotadas por sus interventores y señaló mesas con resultados que consideraba inusuales. Vox pedía repetir la votación en al menos cinco mesas, según Demócrata.",
+          "Las posturas. Feijóo dijo que la participación y los resultados no eran «normales» y pidió investigar. El PSOE acusa a PP y Vox de no aceptar la derrota y defiende que la campaña fue limpia.",
+          "El contexto. El PSOE ha ganado en Melilla por primera vez en 33 años y se ha llevado los tres escaños de la ciudad en las Cortes, según Europa Press.",
+          "Lo que sigue. El PP dice que mantiene abiertas «todas las vías», incluidos los tribunales. Hoy terminan los recuentos en toda España."
+        ],
+        "claves": [
+          "Reclamaciones rechazadas",
+          "PP recurrirá a la JEC",
+          "Recuento: termina hoy"
+        ],
+        "ahora": "La decisión de la Junta Electoral Central."
+      },
+      "fuentes": [
+        {
+          "nombre": "Europa Press (vía Infobae): la Junta rechaza las reclamaciones",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/06/la-junta-electoral-de-zona-rechaza-las-reclamaciones-de-pp-y-vox-por-el-29n-y-descarta-repetir-las-elecciones-en-melilla/"
+        },
+        {
+          "nombre": "Demócrata: lo que pedían PP y Vox",
+          "url": "https://www.democrata.es/elecciones-generales-espana/melilla-junta-electoral-pp-vox-29n/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-07-junta.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "Semana clave: la Reserva Federal decide el miércoles y se espera otra subida de tipos",
+      "partidos": [],
+      "resumen": "La Reserva Federal de EE. UU. se reúne mañana y pasado y anunciará el miércoles su decisión. Los analistas esperan una subida de un cuarto de punto, hasta el 4%-4,25%, para frenar una inflación que no cede. Esta semana también deciden los bancos centrales de Australia, Canadá, Nueva Zelanda y Suiza.",
+      "porque": "Los tipos de la Fed mueven el dólar, las bolsas y Bitcoin, y afectan a lo que pagamos por lo que se compra en dólares.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Por qué subir. La inflación en EE. UU. medida por el índice PCE fue del 3,8% en octubre, según CaixaBank Research, lejos del objetivo del 2%.",
+          "Los mercados, nerviosos. Las bolsas europeas y los futuros de Wall Street abren a la baja por las dudas sobre Nvidia, que tiene hasta el miércoles para entregar sus cuentas trimestrales retrasadas, según Reuters.",
+          "Qué se espera después. El mercado da alrededor de un 65% de probabilidades a otra subida en enero, según la herramienta FedWatch citada por Reuters."
+        ],
+        "claves": [
+          "Decisión: miércoles 9",
+          "Previsión: 4%-4,25%",
+          "Inflación PCE: 3,8%"
+        ],
+        "ahora": "Lo explicamos desde cero en ephemeral economía."
+      },
+      "fuentes": [
+        {
+          "nombre": "CaixaBank Research: qué esperar de la Fed",
+          "url": "https://www.caixabankresearch.com/es/node/14838/printable/print"
+        },
+        {
+          "nombre": "Reuters (vía MarketScreener, en inglés): los mercados",
+          "url": "https://www.marketscreener.com/news/stocks-ease-as-caution-prevails-before-nvidia-earnings-fed-meeting-ce7851d3d88cf324"
+        },
+        {
+          "nombre": "IUX24: la semana de los bancos centrales",
+          "url": "https://www.iux24.com/es/news/global-stocks-fall-as-nvidia-and-ai-concerns-weigh-on-markets-ahead-of-federal-reserve-meeting-20261207/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-07-fed.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "Hernández de Cos se examina hoy ante la Eurocámara antes de presidir el BCE",
+      "partidos": [],
+      "resumen": "Pablo Hernández de Cos comparece hoy ante la comisión de Asuntos Económicos del Parlamento Europeo, que votará su candidatura a presidir el Banco Central Europeo. Si todo sigue el calendario, el exgobernador del Banco de España sustituirá a Christine Lagarde el 8 de febrero.",
+      "porque": "El BCE fija los tipos de interés del euro, que deciden cuánto cuestan hipotecas y préstamos.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Los pasos. La opinión del Parlamento no es vinculante. Tras la comisión, la vota el pleno de Estrasburgo, del 14 al 17 de diciembre, y la decisión final es de los líderes de la UE en su cumbre del 17 y 18, según Estrella Digital.",
+          "Su reto. La inflación de la zona euro fue del 3,7% en noviembre, empujada por la energía. Hernández de Cos defiende una respuesta medida, pero firme si los precios siguen subiendo.",
+          "Un mandato largo. El presidente del BCE ocupa el cargo ocho años, sin posibilidad de renovar. Sería el primer español al frente del banco."
+        ],
+        "claves": [
+          "Voto en la Eurocámara, hoy",
+          "Relevo: 8 de febrero",
+          "Mandato: 8 años"
+        ],
+        "ahora": "La cumbre europea del 17 y 18 de diciembre."
+      },
+      "fuentes": [
+        {
+          "nombre": "Estrella Digital: el examen y el calendario",
+          "url": "https://www.estrelladigital.es/economia/hernandez-de-cos-eurocamara-econ-audiencia-voto-bce-energia-inflacion/20261206221744454729.html"
+        },
+        {
+          "nombre": "Finanzas24: su primer examen",
+          "url": "https://www.finanzas24.com/hernandez-de-cos-afronta-su-primer-examen-en-el-parlamento-europeo/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-07-atril.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "Europa y Ucrania piden a Rusia una fecha para negociar; Moscú responde que nunca aceptará a Ucrania en la OTAN",
+      "partidos": [],
+      "resumen": "La UE, la OTAN, Ucrania y los cinco grandes países europeos (Alemania, Francia, Italia, Polonia y Reino Unido) han pedido a Rusia que fije «lo antes posible» una fecha para negociar la paz. El ministro ruso de Exteriores, Serguéi Lavrov, respondió que Moscú «nunca» aceptará que Ucrania entre en la OTAN.",
+      "porque": "Tras casi cinco años de guerra, cualquier paso hacia una negociación puede cambiar la seguridad de toda Europa.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "La respuesta de Moscú. El portavoz del Kremlin, Dmitri Peskov, pidió a los europeos que aclaren su postura antes de cualquier cambio en el formato de las negociaciones, según La Jornada.",
+          "La llamada filtrada. Rusia ha usado una conversación filtrada entre el presidente francés, Emmanuel Macron, y el primer ministro británico, Andy Burnham, para acusar a ambos de querer prolongar la guerra.",
+          "Hoy. Zelenski se reúne en Londres con Burnham, según la agenda de EFE, días después de un ataque masivo ruso que dejó al menos 12 muertos."
+        ],
+        "claves": [
+          "Piden fecha para negociar",
+          "Lavrov: «nunca» en la OTAN",
+          "Zelenski, hoy en Londres"
+        ],
+        "ahora": "Si Rusia acepta una fecha para negociar."
+      },
+      "fuentes": [
+        {
+          "nombre": "Moncloa.com: el comunicado conjunto",
+          "url": "https://www.moncloa.com/2026/12/05/negociaciones-ue-rusia-fecha-3481763"
+        },
+        {
+          "nombre": "El Folio: la petición a Rusia",
+          "url": "https://elfolio.es/ue-otan-y-ucrania-piden-fecha-a-rusia-para-negociar-la-paz/"
+        },
+        {
+          "nombre": "La Jornada: la respuesta del Kremlin",
+          "url": "https://www.jornada.com.mx/2026/12/06/mundo/017n1mun?partner=rss"
+        },
+        {
+          "nombre": "EFE (vía Infobae): la agenda del lunes",
+          "url": "https://www.infobae.com/america/agencias/2026/12/07/lunes-7-de-diciembre-de-2026-0200-gmt/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-07-negociacion.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "Venezuela: Delcy Rodríguez y María Corina Machado ya están en campaña, pero no hay fecha de elecciones",
+      "partidos": [],
+      "resumen": "La presidenta encargada de Venezuela, Delcy Rodríguez, y la líder opositora María Corina Machado han presentado sus programas de gobierno en Caracas: «Venezuela Renace» y «Venezuela Tierra de Gracia». Pero nadie sabe aún cuándo serán las elecciones presidenciales, según Infobae.",
+      "porque": "En España viven cientos de miles de venezolanos, y lo que pase en su país les afecta directamente.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Las posturas. Rodríguez promete elecciones «conforme a la Constitución», sin fecha. Machado, que volvió al país el 25 de octubre, quiere que se celebren en 2027.",
+          "Qué falta. Antes de convocarlas hay que renovar el Tribunal Supremo y el Consejo Nacional Electoral, según Infobae. El secretario de Estado de EE. UU., Marco Rubio, pide además reestructurar la deuda y reformar las fuerzas de seguridad.",
+          "La economía. La inflación anual ronda el 307%. El plan de Rodríguez fija como meta bajarla a un dígito en diez años, algo que cuestionan varios economistas.",
+          "Presos políticos. Según Infobae, siguen detenidas más de 300 personas por motivos políticos."
+        ],
+        "claves": [
+          "Dos programas, sin fecha",
+          "Machado: elecciones en 2027",
+          "Inflación: ~307%"
+        ],
+        "ahora": "El nombramiento del nuevo Consejo Nacional Electoral."
+      },
+      "fuentes": [
+        {
+          "nombre": "Infobae: dos campañas sin fecha",
+          "url": "https://www.infobae.com/venezuela/2026/12/02/machado-y-rodriguez-se-lanzan-en-campana-para-unas-elecciones-que-aun-no-tienen-fecha/"
+        },
+        {
+          "nombre": "CNN en Español: el regreso de Machado",
+          "url": "https://cnnespanol.cnn.com/2026/11/27/venezuela/regreso-maria-corina-machado-tablero-politico-delcy-rodriguez-orix"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-07-atriles.svg"
+    },
+    {
+      "seccion": "sociedad",
+      "titulo": "Detenido otra vez Sito Miñanco en una operación con cinco toneladas de cocaína",
+      "partidos": [],
+      "resumen": "La Policía Nacional y Vigilancia Aduanera detuvieron ayer en Cambados (Pontevedra) al narcotraficante José Ramón Prado Bugallo, Sito Miñanco, y a una decena de personas más. Se han incautado unas cinco toneladas de cocaína, según EFE.",
+      "porque": "Miñanco es el narcotraficante más conocido de España, y Galicia sigue siendo una de las principales puertas de la cocaína hacia Europa.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "La operación. Hubo registros en una vivienda familiar en el centro de Cambados y en un astillero de A Guarda. Participaron los grupos especiales contra el crimen organizado (GRECO y UDYCO) y Vigilancia Aduanera.",
+          "Ya condenado. El 23 de septiembre, la Audiencia Nacional le condenó a 17 años de prisión y a multas de más de 420 millones de euros por introducir casi cuatro toneladas de cocaína en 2017. Esa sentencia está recurrida.",
+          "Lo que sigue. Los detenidos pasarán a disposición judicial cuando termine la operación."
+        ],
+        "claves": [
+          "~5 toneladas de cocaína",
+          "Una decena de detenidos",
+          "Condenado en septiembre"
+        ],
+        "ahora": "Su paso ante el juez."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): la detención",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/06/detenido-sito-minanco-en-cambados-en-una-macrooperacion-con-cinco-toneladas-de-cocaina/"
+        },
+        {
+          "nombre": "COPE: el operativo",
+          "url": "https://www.cope.es/emisoras/galicia/pontevedra-provincia/noticias/policia-detiene-historico-narcotraficante-sito-minanco-acusado-introducir-cinco-toneladas-cocaina-espana-20261206_3489148.html"
+        },
+        {
+          "nombre": "Mundiario: su historial",
+          "url": "https://www.mundiario.com/sociedad/sito-minanco-detenido-nuevo-incautacion-mas-cinco-toneladas-cocaina-galicia/20261207095908457103.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-07-barco.svg"
+    },
+    {
+      "seccion": "ciencia",
+      "titulo": "Arranca la semana de los Nobel: los premiados que encendieron neuronas con luz",
+      "partidos": [],
+      "resumen": "Empieza en Estocolmo la semana de los Premios Nobel, que se entregan el jueves 10. Entre los premiados están Karl Deisseroth, Peter Hegemann y Georg Nagel, Nobel de Medicina por la optogenética, una técnica que usa la luz para activar o apagar neuronas concretas.",
+      "porque": "La optogenética ha cambiado la forma de estudiar el cerebro y podría ayudar a tratar enfermedades como el párkinson o la ceguera.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Cómo empezó. Hegemann y Nagel descubrieron en un alga microscópica, la Chlamydomonas, una proteína que reacciona a la luz: la canalrodopsina. Deisseroth la convirtió en un «interruptor» para las células nerviosas.",
+          "Para qué sirve. Permite ver qué circuitos del cerebro controlan recuerdos, emociones o conductas. En clínica, se está probando para intentar recuperar la vista.",
+          "La semana. Los premiados dan sus conferencias estos días. La escritora Anne Carson, Nobel de Literatura, da hoy la suya. El jueves recibirán la medalla, un diploma y 1,2 millones de dólares a repartir."
+        ],
+        "claves": [
+          "Ceremonia: jueves 10",
+          "Optogenética",
+          "Un alga como origen"
+        ],
+        "ahora": "La entrega de premios en Estocolmo."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE y AFP (vía Última Hora): el premio",
+          "url": "https://www.ultimahora.com/nobel-premia-a-expertos-en-neurociencia"
+        },
+        {
+          "nombre": "Forbes: quiénes son",
+          "url": "https://forbes.es/health/1037542/nobel-medicina-2026-estudio-del-cerebro-con-luz/"
+        },
+        {
+          "nombre": "EFE (vía Infobae): la agenda de la semana Nobel",
+          "url": "https://www.infobae.com/america/agencias/2026/12/07/lunes-7-de-diciembre-de-2026-0200-gmt/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-07-neurona.svg"
+    },
+    {
+      "seccion": "deportes",
+      "titulo": "Un Betis-Atlético para la historia: 5-6 con gol en el minuto 99; el Madrid empata y el Barça se escapa",
+      "partidos": [],
+      "resumen": "El Betis ganó 5-6 en el Metropolitano en un partido con 11 goles y tres remontadas. Abde marcó el definitivo en la última jugada. El Real Madrid empató 1-1 en San Mamés con diez jugadores y queda a ocho puntos del líder, el Barcelona.",
+      "porque": "La jornada deja al Barça con ventaja clara en LaLiga.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El partido. El Atlético ganaba 2-0, el Betis le dio la vuelta hasta el 2-4 y los de Simeone remontaron al 5-4. Parrott empató y Abde, con su segundo gol, firmó el 5-6 en el minuto 99, según Eurosport.",
+          "San Mamés. Tchouaméni vio la roja en el minuto 33. Laporte adelantó al Athletic y Huijsen empató seis minutos después.",
+          "La clasificación. Barcelona 45 puntos, Real Madrid 37, Atlético 34 y Betis 30.",
+          "Fórmula 1. Max Verstappen ganó en Abu Dabi, la última carrera del año, tras adelantar a Oscar Piastri en la penúltima vuelta. Hadjar, que salía desde la pole, perdió la posición en la salida."
+        ],
+        "claves": [
+          "Atlético 5-6 Betis",
+          "Athletic 1-1 Madrid",
+          "Barça, 8 puntos arriba"
+        ],
+        "ahora": "La próxima jornada de LaLiga."
+      },
+      "fuentes": [
+        {
+          "nombre": "LaLiga: el minuto a minuto",
+          "url": "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-atletico-de-madrid-real-betis-15"
+        },
+        {
+          "nombre": "Eurosport: el resumen",
+          "url": "https://www.eurosport.es/futbol/la-liga/2026-2027/atletico-de-madrid-real-betis-video-resumen-resultado-goles-y-mejores-momentos-del-partido-de-la-jornada-15-hoy_vid60110050/video.shtml"
+        },
+        {
+          "nombre": "Real Madrid: la crónica",
+          "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/cronicas/athletic-club-real-madrid-06-12-2026"
+        },
+        {
+          "nombre": "365Scores: la clasificación",
+          "url": "https://www.365scores.com/es/news/atletico-5-5-betis-posiciones-tabla-liga/"
+        },
+        {
+          "nombre": "F1 Live Pulse: la carrera de Abu Dabi",
+          "url": "https://blog.f1livepulse.com/es/gp-de-abu-dabi-2026-verstappen-supera-a-piastri-y-gana-la-carrera"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-07-marcador.svg"
+    }
+  ],
+  "bulo": {
+    "titulo": "Un vídeo de «inmigrantes» atracando a turistas en Canarias",
+    "texto": "Falso. El vídeo no es de Canarias ni tiene relación con la inmigración en España. Se grabó en febrero de 2023 durante el robo a una pareja de turistas argentinos en el centro comercial Marina Arauco, en Viña del Mar (Chile), como contaron entonces medios chilenos. Ha vuelto a circular estos días.",
+    "verificador": "Maldita.es",
+    "url": "https://maldita.es/malditobulo/20261202/video-atraco-turistas-inmigrantes-canarias/",
+    "nota": "Si un vídeo de un suceso no dice dónde ni cuándo se grabó, desconfía. Fíjate en carteles, matrículas o tiendas: suelen delatar el lugar real."
+  }
+}
