@@ -1,6 +1,19 @@
 {
   "ediciones": [
     {
+      "fecha": "2026-12-08",
+      "numero": 26,
+      "resumen": "El primer pacto PP-Vox, las 93 peticiones de Feijóo, Tesla, AfD y el telescopio Roman",
+      "secciones": [
+        "espana",
+        "economia",
+        "internacional",
+        "sociedad",
+        "ciencia",
+        "deportes"
+      ]
+    },
+    {
       "fecha": "2026-12-07",
       "numero": 25,
       "resumen": "El saludo Sánchez-Feijóo, el acuerdo PP-Vox, Melilla, la Fed y el 5-6 del Betis",

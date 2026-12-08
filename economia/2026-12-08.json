@@ -1,0 +1,336 @@
+{
+  "fecha": "2026-12-08",
+  "numero": 18,
+  "minutos": 10,
+  "titular": "El euro sube a 1,0867 antes de la Fed, el IBEX 35 abre con fuerza en festivo y Wall Street cae por Tesla y Nvidia. Además, el «pánico eléctrico» en Europa.",
+  "entradilla": "Las noticias económicas del día, explicadas desde cero. Pulsa «Abrir» en cada una para la versión larga, con un glosario y lo que significa para tu bolsillo.",
+  "dato": {
+    "cifra": "−10,36%",
+    "frase": "Es lo que cayó ayer Tesla en bolsa, después de que se rompieran sus negociaciones para fusionarse con SpaceX.",
+    "detalle": "Sus acciones cerraron en 368,08 dólares. La operación entre las dos empresas de Elon Musk habría sido la mayor fusión de la historia, según The Motley Fool."
+  },
+  "noticias": [
+    {
+      "tema": "Divisas",
+      "titulo": "Euro-dólar: el euro sube a 1,0867 en la víspera de la decisión de la Fed",
+      "cifra": {
+        "valor": "1,0867",
+        "texto": "Dólares por euro, martes por la mañana"
+      },
+      "resumen": "El euro cotiza esta mañana en torno a 1,0867 dólares, por encima de los 1,0820 del lunes, según Estrategias de Inversión. Se aleja un poco del mínimo de 20 meses de la semana pasada, a la espera de que la Reserva Federal (Fed) anuncie mañana su decisión sobre los tipos.",
+      "porque": "El euro-dólar decide cuánto pagamos por lo que se compra en dólares: petróleo, tecnología, viajes o suscripciones.",
+      "teAfecta": "El euro sigue lejos de los 1,20 dólares de enero: viajar a EE. UU. o comprar allí sale bastante más caro que a principios de año.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Por qué ha caído en otoño. La Fed tiene los tipos en el 3,75%-4% y el BCE en el 2,5%, según BBVA Research. Esa diferencia hace más atractivo ahorrar en dólares, y eso fortalece la moneda estadounidense.",
+          "De dónde viene. El euro superó los 1,20 dólares en enero y desde principios de septiembre ha perdido cerca de un 6%.",
+          "La semana. La Fed anuncia su decisión mañana a las 20:00, hora española. El jueves se publica la inflación de EE. UU."
+        ],
+        "claves": [
+          "1,0867 dólares",
+          "Fed: mañana, 20:00",
+          "Enero: más de 1,20"
+        ],
+        "glosario": [
+          {
+            "termino": "Diferencial de tipos",
+            "definicion": "La diferencia entre los tipos de interés de dos zonas. Si los de EE. UU. son más altos que los del euro, el dinero tiende a irse al dólar."
+          },
+          {
+            "termino": "Tipo de cambio",
+            "definicion": "Cuántas unidades de una moneda hacen falta para comprar otra. 1,0867 significa que un euro vale 1,0867 dólares."
+          },
+          {
+            "termino": "Apreciación",
+            "definicion": "Cuando una moneda gana valor frente a otras. Un euro apreciado compra más dólares."
+          }
+        ],
+        "ahora": "La decisión de la Fed, mañana."
+      },
+      "fuentes": [
+        {
+          "nombre": "Estrategias de Inversión: la bolsa en directo",
+          "url": "https://www.estrategiasdeinversion.com/actualidad/la-bolsa-hoy-en-directo/08-12-2026"
+        },
+        {
+          "nombre": "BBVA Research: el euro, bajo presión",
+          "url": "https://www.bbvaresearch.com/publicaciones/europa-el-euro-bajo-presion/"
+        },
+        {
+          "nombre": "Cryptoticker: la semana de la Fed",
+          "url": "https://cryptoticker.io/es/decision-tipos-fed-inflacion-eeuu-bitcoin-45000-dolares/"
+        }
+      ]
+    },
+    {
+      "tema": "IBEX 35",
+      "titulo": "El IBEX 35 abre con fuerza en festivo y supera los 19.600 puntos",
+      "cifra": {
+        "valor": "19.622",
+        "texto": "Puntos en la apertura (+0,64%)"
+      },
+      "resumen": "El IBEX 35 ha abierto con una subida del 0,64%, hasta los 19.622,2 puntos, a pesar de que hoy es festivo en toda España por la Inmaculada. En lo que va de año sube un 13,37%, según EFE. Tiran de él Indra, ACS, BBVA, Repsol y Sabadell.",
+      "porque": "El IBEX 35 resume cómo les va a las grandes empresas españolas en las que invierten muchos fondos y planes de pensiones.",
+      "teAfecta": "Si tienes un fondo con acciones españolas, la Bolsa española va mucho mejor este año que la de EE. UU.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Los que más suben. Indra y ACS (+1,67% cada una), BBVA (+1,55%), Repsol (+1,54%) y Sabadell (+1,45%) en la apertura.",
+          "La lectura de los analistas. Renta 4 cree que no se trata de un cambio sano de tendencia, sino de un «repliegue defensivo» hacia empresas que crecen poco pero reparten buenos dividendos, mientras las grandes tecnológicas sufren.",
+          "Comparación. En lo que va de año, el IBEX 35 sube más del 13%, frente al 5,5% del S&P 500 estadounidense."
+        ],
+        "claves": [
+          "19.622,2 puntos",
+          "+13,37% en el año",
+          "Abre aunque es festivo"
+        ],
+        "glosario": [
+          {
+            "termino": "Dividendo",
+            "definicion": "La parte de los beneficios que una empresa reparte entre sus accionistas, normalmente en dinero."
+          },
+          {
+            "termino": "Valor defensivo",
+            "definicion": "Una empresa cuyos beneficios dependen poco de la marcha de la economía, como las eléctricas. Los inversores se refugian en ellas cuando hay incertidumbre."
+          },
+          {
+            "termino": "Megacaps",
+            "definicion": "Las empresas cotizadas más grandes del mundo, como Apple, Microsoft o Nvidia."
+          }
+        ],
+        "ahora": "Si el IBEX 35 mantiene los 19.600 puntos al cierre."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): la apertura",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/08/la-bolsa-espanola-abre-con-ganancias-del-064-pendiente-de-la-ia-y-de-la-fed/"
+        },
+        {
+          "nombre": "The Objective: los valores que más suben",
+          "url": "https://theobjective.com/economia/2026-12-08/ibex-35-subida-19-600-puntos/"
+        },
+        {
+          "nombre": "Estrategias de Inversión: la apertura",
+          "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/ibex-35-apertura-de-la-bolsa-hoy-8-diciembre-2026-n-976825"
+        }
+      ]
+    },
+    {
+      "tema": "Wall Street",
+      "titulo": "Wall Street cae por segundo día: el Nasdaq pierde un 1,49%",
+      "cifra": {
+        "valor": "−1,49%",
+        "texto": "Caída del Nasdaq el lunes"
+      },
+      "resumen": "Las bolsas de EE. UU. cerraron el lunes en rojo por segunda sesión seguida. El Nasdaq cayó un 1,49% (23.826 puntos), el S&P 500 un 1,02% (7.222,54) y el Dow Jones un 0,67% (50.420,61). Pesaron la caída de Tesla, que se dejó un 10%, y la de Nvidia, un 5,7%.",
+      "porque": "Wall Street es la mayor bolsa del mundo, y lo que pasa allí se contagia a las demás.",
+      "teAfecta": "Si tienes un fondo indexado al S&P 500, en el año ganas en torno a un 5,5%, menos de lo que llevabas hace una semana.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "El año. El Dow Jones sube un 4,9% en 2026, el S&P 500 un 5,5% y el Nasdaq solo un 2,5%, según El Boletín.",
+          "Las dudas sobre la IA. Los inversores dudan de que las enormes inversiones en inteligencia artificial vayan a ser rentables, y Nvidia, la gran fabricante de chips para IA, acumula malas noticias: cuentas retrasadas y la investigación del Congreso sobre un supuesto pacto con China.",
+          "Lo que viene. Mañana, la Fed. El jueves, la inflación de EE. UU. y la declaración de Jensen Huang, consejero delegado de Nvidia, ante el Congreso."
+        ],
+        "claves": [
+          "S&P 500: −1,02%",
+          "Dow Jones: −0,67%",
+          "Nasdaq en 2026: +2,5%"
+        ],
+        "glosario": [
+          {
+            "termino": "S&P 500",
+            "definicion": "Índice con las 500 mayores empresas de EE. UU. Es la referencia de muchos fondos indexados."
+          },
+          {
+            "termino": "Nasdaq",
+            "definicion": "Índice de la bolsa tecnológica de EE. UU., con empresas como Apple, Microsoft, Nvidia o Tesla."
+          },
+          {
+            "termino": "Sesión",
+            "definicion": "Cada día de negociación en bolsa. En Nueva York, de 15:30 a 22:00, hora española."
+          }
+        ],
+        "ahora": "Cómo reacciona Wall Street a la Fed."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Boletín: el cierre y el balance del año",
+          "url": "https://www.elboletin.com/wall-street-arranca-la-semana-con-perdidas-y-el-nasdaq-cae-un-149/"
+        },
+        {
+          "nombre": "EFE (vía Infobae): el cierre",
+          "url": "https://www.infobae.com/america/agencias/2026/12/07/wall-street-cierra-en-rojo-y-el-nasdaq-baja-el-149-lastrado-por-nvidia-y-tesla/"
+        },
+        {
+          "nombre": "CNBC (en inglés): la sesión",
+          "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "tema": "Empresas",
+      "titulo": "Se cae la mayor fusión de la historia: Tesla y SpaceX no se ponen de acuerdo en el precio",
+      "cifra": {
+        "valor": "−10,36%",
+        "texto": "Caída de Tesla en bolsa el lunes"
+      },
+      "resumen": "Tesla y SpaceX, las dos grandes empresas de Elon Musk, han roto sus negociaciones para fusionarse. Los comités que estudiaban la operación no lograron acordar cuánto valía cada compañía. Tesla se hundió un 10,36% en bolsa, hasta los 368,08 dólares.",
+      "porque": "Muchos inversores esperaban unir los coches, los robots y el negocio espacial de Musk en una sola empresa.",
+      "teAfecta": "Tesla es una de las mayores empresas del S&P 500 y del Nasdaq, así que su caída se nota en muchos fondos indexados.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Por qué se rompe. Tesla comunicó al regulador bursátil de EE. UU. que los comités especiales de ambas empresas no se pusieron de acuerdo en la valoración ni en otras condiciones. Los comités se han disuelto.",
+          "La diferencia entre ambas. Los analistas citados por Electrek calculan que SpaceX generará más de 110.000 millones de dólares de beneficio operativo en 2027, frente a unos 18.000 millones de Tesla.",
+          "Lo que buscaban los inversores. Una sola empresa que combinara los coches eléctricos, la robótica y los cohetes de Musk."
+        ],
+        "claves": [
+          "Tesla: −10,36%",
+          "Fusión cancelada",
+          "Desacuerdo en el precio"
+        ],
+        "glosario": [
+          {
+            "termino": "Fusión",
+            "definicion": "Cuando dos empresas se unen en una sola. Hay que acordar cuánto vale cada una para repartir las acciones de la nueva."
+          },
+          {
+            "termino": "Valoración",
+            "definicion": "Lo que se calcula que vale una empresa en su conjunto."
+          },
+          {
+            "termino": "Comité especial",
+            "definicion": "Un grupo de consejeros independientes que estudia una operación cuando hay posibles conflictos de interés, por ejemplo, si el mismo dueño controla ambas empresas."
+          }
+        ],
+        "ahora": "Si Tesla recupera parte de lo perdido."
+      },
+      "fuentes": [
+        {
+          "nombre": "The Motley Fool (en inglés): la ruptura",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-tesla-and-spacex-call-off-historic-merger-sending-tesla-stock-tumbling-10/"
+        },
+        {
+          "nombre": "Electrek (en inglés): las cifras",
+          "url": "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/"
+        },
+        {
+          "nombre": "FinScans: la caída en el premercado",
+          "url": "https://finscans.com/es/news/2026/12/07/las-acciones-de-tesla-caen-un-10-al-fracasar-las"
+        },
+        {
+          "nombre": "El Folio: por qué fracasó",
+          "url": "https://elfolio.es/tesla-se-desploma-tras-fracasar-la-fusion-con-spacex/"
+        }
+      ]
+    },
+    {
+      "tema": "Energía",
+      "titulo": "«Pánico eléctrico» en Europa: la luz de ajuste llega a 15.000 euros por MWh en Alemania",
+      "cifra": {
+        "valor": "225,13 €",
+        "texto": "Precio medio del MWh en España el lunes"
+      },
+      "resumen": "Europa vivió el lunes una crisis de precios eléctricos: la energía de ajuste llegó a 15.000 euros por megavatio hora (MWh) en Alemania, Francia, Bélgica y Países Bajos, según elEconomista. España quedó al margen de lo peor, con un precio medio de 225,13 euros/MWh. No hubo cortes de luz.",
+      "porque": "El precio de la electricidad influye en la factura de la luz y en lo que cuesta producir casi todo.",
+      "teAfecta": "Si tienes la tarifa regulada (PVPC), tu factura sigue el precio diario del mercado: en diciembre la luz está siendo cara.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Por qué. Ha dejado de soplar el viento en el norte de Europa: la producción eólica alemana cayó de 22,3 a 3,6 gigavatios en un solo día. Con frío y menos renovables, hay que tirar de centrales de gas y carbón, más caras.",
+          "Alemania, la más afectada. En los primeros días de diciembre, su precio medio fue de 341,25 euros/MWh, más del triple que en julio, según elEconomista.",
+          "Qué viene. AleaSoft prevé que la producción eólica aumente esta semana en todos los mercados que analiza, lo que podría aliviar los precios."
+        ],
+        "claves": [
+          "Ajuste: hasta 15.000 €/MWh",
+          "España: 225,13 €/MWh",
+          "Eólica alemana: −84%"
+        ],
+        "glosario": [
+          {
+            "termino": "MWh (megavatio hora)",
+            "definicion": "La unidad con la que se compra la electricidad al por mayor. Equivale a 1.000 kWh, lo que gasta un hogar medio en unos cuatro meses."
+          },
+          {
+            "termino": "Energía de ajuste",
+            "definicion": "La electricidad que se compra a última hora para cuadrar la producción con el consumo real. Puede llegar a precios extremos."
+          },
+          {
+            "termino": "PVPC",
+            "definicion": "La tarifa regulada de la luz en España. Su precio cambia cada hora según el mercado mayorista."
+          }
+        ],
+        "ahora": "Si vuelve el viento y bajan los precios."
+      },
+      "fuentes": [
+        {
+          "nombre": "elEconomista: el «pánico eléctrico»",
+          "url": "https://www.eleconomista.es/energia/noticias/14034471/12/26/europa-vive-una-jornada-de-panico-electrico-con-precios-de-ajuste-record-y-alemania-al-limite.html"
+        },
+        {
+          "nombre": "elEconomista: la pesadilla eléctrica de Alemania",
+          "url": "https://www.eleconomista.es/energia/noticias/14034280/12/26/la-pesadilla-electrica-de-alemania-el-precio-de-la-luz-se-triplica-desde-julio-y-supera-los-550-euros-mwh.html"
+        },
+        {
+          "nombre": "AleaSoft (vía Girona Notícies): los mercados europeos",
+          "url": "https://gironanoticies.com/es/aleasoft-los-mercados-electricos-europeos-comenzaron-diciembre-con-maximos-de-precios-desde-2022-ante-la-caida-de-la-produccion-eolica"
+        }
+      ]
+    },
+    {
+      "tema": "BCE",
+      "titulo": "Hernández de Cos, aprobado en Bruselas: 41 votos a favor para presidir el BCE",
+      "cifra": {
+        "valor": "41-1",
+        "texto": "Votos a favor y en contra en la comisión de Economía"
+      },
+      "resumen": "La comisión de Economía del Parlamento Europeo respaldó ayer a Pablo Hernández de Cos para presidir el Banco Central Europeo, con 41 votos a favor, uno en contra y cuatro abstenciones. En su audiencia prometió actuar con firmeza para garantizar la estabilidad de precios.",
+      "porque": "El presidente del BCE marca el rumbo de los tipos de interés del euro, y con ellos el precio de hipotecas y préstamos.",
+      "teAfecta": "Un BCE «halcón» tiende a mantener los tipos altos: mejor para el ahorro, peor para quien tiene una hipoteca variable.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Su mensaje. «Cuando la situación lo requiera, actuaré con decisión», recoge ABC. Se comprometió a priorizar la estabilidad de precios en un contexto de incertidumbre económica y geopolítica, según Demócrata.",
+          "Lo que queda. El voto del pleno de la Eurocámara y la decisión final de los líderes de la UE en la cumbre del 17 y 18 de diciembre. Tomaría posesión en febrero.",
+          "Los otros dos. La comisión también respaldó a los candidatos al comité ejecutivo del BCE, Laurence Boone y Markus Brunnermeier, según Mundiario."
+        ],
+        "claves": [
+          "41 a favor, 1 en contra, 4 abstenciones",
+          "Cumbre: 17-18 de diciembre",
+          "Relevo: febrero"
+        ],
+        "glosario": [
+          {
+            "termino": "Halcón",
+            "definicion": "En política monetaria, quien prioriza frenar la inflación, aunque sea subiendo los tipos. Lo contrario es una «paloma»."
+          },
+          {
+            "termino": "Estabilidad de precios",
+            "definicion": "El objetivo principal del BCE: que la inflación ronde el 2% anual."
+          },
+          {
+            "termino": "Comité ejecutivo del BCE",
+            "definicion": "El órgano de seis miembros, con el presidente al frente, que gestiona el día a día del banco."
+          }
+        ],
+        "ahora": "El voto del pleno de la Eurocámara."
+      },
+      "fuentes": [
+        {
+          "nombre": "Demócrata: el resultado",
+          "url": "https://www.democrata.es/economia/la-comision-economica-del-parlamento-europeo-respalda-a-hernandez-de-cos-para-liderar-el-bce/"
+        },
+        {
+          "nombre": "Mundiario: el plácet de la Eurocámara",
+          "url": "https://www.mundiario.com/economia/hernandez-cos-paso-bce-eurocamara-da-placet-exige-hachazo-inflacion/20261208053153457251.html"
+        },
+        {
+          "nombre": "EFE (vía Infobae): las portadas",
+          "url": "https://www.infobae.com/america/agencias/2026/12/07/principales-titulares-de-los-periodicos-para-el-martes-8-de-diciembre/"
+        }
+      ]
+    }
+  ]
+}

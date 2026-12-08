@@ -1,0 +1,411 @@
+{
+  "fecha": "2026-12-08",
+  "numero": 26,
+  "minutos": 6,
+  "titular": "PP y Vox sellan su primer acuerdo: investigar el sistema electoral e impugnar Melilla. Feijóo pide 93 garantías a Sánchez para el traspaso de poderes.",
+  "entradilla": "Hoy, el primer pacto de PP y Vox, el pulso por el traspaso de poderes y la vuelta del puente. Además, la ruptura entre Tesla y SpaceX, el aval a Hernández de Cos, la votación que puede dar a la ultraderecha su primer Gobierno regional en Alemania, las primeras imágenes del telescopio Roman y el Barça-City.",
+  "dato": {
+    "seccion": "economia",
+    "cifra": "15.000 €/MWh",
+    "frase": "Es el precio que llegó a pagarse el lunes por la electricidad de ajuste en Alemania, Francia, Bélgica y Países Bajos, según elEconomista.",
+    "detalle": "La energía de ajuste es la que se compra a última hora para cuadrar producción y consumo. Faltaba viento y sobraba frío. En España, el precio medio del día fue de 225,13 €/MWh, y no hubo cortes de luz en Europa."
+  },
+  "noticias": [
+    {
+      "seccion": "espana",
+      "titulo": "Primer pacto PP-Vox: una comisión para investigar el sistema electoral y recurrir el resultado de Melilla",
+      "partidos": [
+        "pp",
+        "vox",
+        "psoe"
+      ],
+      "resumen": "PP y Vox han anunciado su primera iniciativa conjunta: impugnar ante la Junta Electoral Central el resultado de Melilla, donde ganó el PSOE, y crear en el Congreso una comisión de investigación sobre el censo electoral y el voto desde el extranjero, según EFE. Todavía no tienen un acuerdo de Gobierno.",
+      "porque": "Es la primera iniciativa conjunta de los dos partidos que sumarán mayoría, y la dedican a revisar el sistema electoral pese a haber ganado las elecciones.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Qué investigarán. Cómo se actualiza el censo cuando alguien cambia de residencia o adquiere la nacionalidad, la coordinación entre administraciones y la custodia de los votos que llegan del extranjero. La portavoz de Vox, Ainhoa García, dijo que el objetivo es «actualizar el censo electoral».",
+          "Melilla. La Junta Electoral de la ciudad ya rechazó el domingo las reclamaciones de ambos partidos. Vox habla de posible «fraude»; el PSOE defiende que ganó limpiamente.",
+          "El reparto, sin cerrar. Ainhoa García aseguró que aún no se discuten ministerios ni la vicepresidencia, y calificó de «un poco interesadas» las informaciones sobre cuatro ministerios para Vox.",
+          "Cómo lo ven los periódicos. El País titula que PP y Vox «ponen en duda la limpieza del sistema electoral»; ABC, que es su «primer acuerdo para investigar la limpieza del voto»."
+        ],
+        "claves": [
+          "Recurso a la Junta Electoral Central",
+          "Comisión sobre el censo",
+          "Sin pacto de Gobierno aún"
+        ],
+        "ahora": "La decisión de la Junta Electoral Central sobre Melilla."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): el primer pacto PP-Vox",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/07/primer-pacto-pp-vox-impugnar-las-elecciones-en-melilla-y-depurar-el-sistema-electoral/"
+        },
+        {
+          "nombre": "Libertad Digital: qué investigará la comisión",
+          "url": "https://www.libertaddigital.com/espana/politica/2026-12-07/pp-y-vox-alcanzan-su-primer-acuerdo-en-plenas-negociaciones-investigar-el-sistema-electoral-7502727/"
+        },
+        {
+          "nombre": "EFE (vía Infobae): las portadas del martes",
+          "url": "https://www.infobae.com/america/agencias/2026/12/07/principales-titulares-de-los-periodicos-para-el-martes-8-de-diciembre/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-08-censo.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "Feijóo pide a Sánchez 93 garantías para el traspaso de poderes; Moncloa no aceptará peticiones «ilegales o insidiosas»",
+      "partidos": [
+        "pp",
+        "psoe"
+      ],
+      "resumen": "El PP ha enviado al Gobierno en funciones un documento de diez páginas con 93 peticiones: conocer de antemano los asuntos de cada Consejo de Ministros, que no se concedan indultos, que no haya nombramientos ni gastos extraordinarios y recibir datos detallados de las cuentas. La Moncloa responde que respetará la ley, pero no aceptará peticiones «ilegales o insidiosas».",
+      "porque": "Marca el tono del relevo: de cómo se haga depende que el nuevo Gobierno empiece con toda la información.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Lo que pide el PP. Además de lo anterior, quiere saber cuánto dinero quedará pendiente de pago en enero, quiénes son los cien mayores beneficiarios de los fondos europeos y qué decisiones vencen el 31 de diciembre, según Demócrata y El Mundo.",
+          "La respuesta. Fuentes de la Moncloa prometen un traspaso «ejemplar» y aseguran que respetarán «escrupulosamente» los límites de un Gobierno en funciones, pero que no permitirán que ningún candidato los recorte «de forma arbitraria», según elDiario.es.",
+          "Qué puede hacer un Gobierno en funciones. La ley lo limita al «despacho ordinario» de los asuntos públicos, salvo urgencia o interés general.",
+          "Otro cambio. El ministro del Interior en funciones, Fernando Grande-Marlaska, no recogerá su acta de diputado y volverá a la carrera judicial. Su escaño lo ocupará Elena Arafat, asesora de Sánchez, según EFE."
+        ],
+        "claves": [
+          "93 peticiones",
+          "No a los indultos",
+          "Moncloa: traspaso «ejemplar»"
+        ],
+        "ahora": "La reunión entre Sánchez y Feijóo para el relevo."
+      },
+      "fuentes": [
+        {
+          "nombre": "COPE: las 93 exigencias",
+          "url": "https://cope.es/actualidad/espana/noticias/93-exigencias-feijoo-sanchez-traspaso-poderes-veto-indultos-gasto-extraordinario-nuevos-nombramientos-20261207_3489350.html"
+        },
+        {
+          "nombre": "Infobae: el documento del PP",
+          "url": "https://www.infobae.com/espana/2026/12/07/feijoo-blinda-el-traspaso-de-poderes-con-93-exigencias-a-sanchez-reclama-conocer-sus-planes-en-cada-consejo-de-ministros-y-que-no-comprometa-al-futuro-gobierno/"
+        },
+        {
+          "nombre": "elDiario.es: la respuesta del Gobierno",
+          "url": "https://www.eldiario.es/politica/gobierno-funciones-responde-pp-no-aceptara-exigencias-ilegales-insidiosas-traspaso-poderes_1_13720973.html"
+        },
+        {
+          "nombre": "Demócrata: el documento íntegro",
+          "url": "https://www.democrata.es/politica/vea-aqui-documento-integro-traspaso-poderes/"
+        },
+        {
+          "nombre": "EFE (vía Infobae): los temas del martes",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/07/temas-del-dia-de-efe-espana-del-martes-8-de-diciembre-de-2026/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-08-carpetas.svg"
+    },
+    {
+      "seccion": "sociedad",
+      "titulo": "Último día del puente: 7,5 millones de viajes por carretera y huelga en los controles de El Prat",
+      "partidos": [],
+      "resumen": "La DGT cierra a medianoche la operación especial del puente de la Constitución y la Inmaculada, en el que prevé 7,5 millones de desplazamientos largos por carretera, un 6% más que en 2025. En el aeropuerto de Barcelona-El Prat, los vigilantes de seguridad hacen una nueva jornada de huelga.",
+      "porque": "Si vuelves hoy a casa, te encontrarás más tráfico de lo normal y, si vuelas desde Barcelona, más espera en los controles.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Las carreteras. Es el último día de la operación especial. Si vas a conducir, consulta antes el estado del tráfico en la web o la app de la DGT.",
+          "El Prat. La huelga de los vigilantes de los controles de seguridad empieza a las 7:00, coincidiendo con el regreso del puente, según la agenda de EFE.",
+          "Trenes. El sindicato de maquinistas Semaf mantiene paros parciales en Ouigo por supuestos incumplimientos del convenio.",
+          "Hoy es festivo nacional por la Inmaculada Concepción, aunque la Bolsa abre con normalidad."
+        ],
+        "claves": [
+          "7,5 millones de viajes",
+          "+6% que en 2025",
+          "Huelga en El Prat"
+        ],
+        "ahora": "El balance de tráfico del puente."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): los temas del martes",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/07/temas-del-dia-de-efe-espana-del-martes-8-de-diciembre-de-2026/"
+        },
+        {
+          "nombre": "EFE (vía Infobae): la agenda del martes",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/07/martes-8-de-diciembre-de-2026/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-08-retorno.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "Tesla se hunde un 10% al romperse su fusión con SpaceX, y Nvidia arrastra a Wall Street",
+      "partidos": [],
+      "resumen": "Tesla y SpaceX, las dos empresas de Elon Musk, han dado por terminadas sus negociaciones para fusionarse porque no se pusieron de acuerdo en el precio. Tesla cayó un 10,36% en bolsa. Nvidia perdió otro 5,7%, y el Nasdaq cerró con una caída del 1,49%.",
+      "porque": "Habría sido la mayor fusión de la historia, y las dos empresas pesan mucho en los fondos de millones de inversores.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "La fusión rota. Los comités especiales de las dos empresas no lograron acordar la valoración ni otras condiciones, según el comunicado de Tesla al regulador bursátil de EE. UU.",
+          "Nvidia, bajo presión. Un comité del Congreso de EE. UU. asegura que el testimonio de un vicepresidente de Nvidia reveló un «acuerdo secreto» con China en 2020, vinculado a la compra de la empresa israelí Mellanox, que habría ayudado a compañías estatales chinas a sortear los controles de exportación de chips, según EFE. El consejero delegado, Jensen Huang, declara el jueves.",
+          "El cierre. El S&P 500 cayó un 1,02% y el Dow Jones un 0,67%. En el año, el S&P 500 sube un 5,5%."
+        ],
+        "claves": [
+          "Tesla: −10,36%",
+          "Nvidia: −5,7%",
+          "Nasdaq: −1,49%"
+        ],
+        "ahora": "La decisión de la Reserva Federal, mañana a las 20:00."
+      },
+      "fuentes": [
+        {
+          "nombre": "The Motley Fool (en inglés): la ruptura",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-tesla-and-spacex-call-off-historic-merger-sending-tesla-stock-tumbling-10/"
+        },
+        {
+          "nombre": "El Folio: por qué fracasó",
+          "url": "https://elfolio.es/tesla-se-desploma-tras-fracasar-la-fusion-con-spacex/"
+        },
+        {
+          "nombre": "EFE (vía Infobae): el cierre de Wall Street",
+          "url": "https://www.infobae.com/america/agencias/2026/12/07/wall-street-cierra-en-rojo-y-el-nasdaq-baja-el-149-lastrado-por-nvidia-y-tesla/"
+        },
+        {
+          "nombre": "EFE (vía Yahoo): el «pacto secreto» de Nvidia",
+          "url": "https://es-us.noticias.yahoo.com/testimonio-vicepresidente-nvidia-revela-pacto-192822911.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-08-coche-cohete.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "La Eurocámara avala a Hernández de Cos para presidir el BCE: «Actuaré con decisión»",
+      "partidos": [],
+      "resumen": "La comisión de Economía del Parlamento Europeo respaldó ayer a Pablo Hernández de Cos para presidir el Banco Central Europeo por 41 votos a favor, uno en contra y cuatro abstenciones. En su audiencia se comprometió a actuar con firmeza para controlar los precios.",
+      "porque": "Si se confirma, el primer español al frente del BCE decidirá los tipos de interés que marcan el precio de hipotecas y préstamos en la zona euro.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Su mensaje. «Cuando la situación lo requiera, actuaré con decisión», según la portada de ABC. El Mundo escribe que se presentó con «traje de halcón», como llaman en economía a quien prioriza frenar la inflación.",
+          "Los siguientes pasos. Votará el pleno de la Eurocámara y los líderes de la UE lo nombrarán en su cumbre del 17 y 18 de diciembre. Sustituiría a Christine Lagarde en febrero.",
+          "Un dato. Sería el quinto presidente de la historia del BCE, según El Español."
+        ],
+        "claves": [
+          "41 a favor, 1 en contra",
+          "Cumbre: 17 y 18 de diciembre",
+          "Relevo: febrero"
+        ],
+        "ahora": "El voto del pleno de la Eurocámara."
+      },
+      "fuentes": [
+        {
+          "nombre": "Demócrata: el resultado de la votación",
+          "url": "https://www.democrata.es/economia/la-comision-economica-del-parlamento-europeo-respalda-a-hernandez-de-cos-para-liderar-el-bce/"
+        },
+        {
+          "nombre": "El Español: los trámites que quedan",
+          "url": "https://www.elespanol.com/invertia/economia/bancos-centrales/20261207/eurocamara-respalda-nombramiento-hernandez-cos-presidente-banco-central-europeo/1003744486584_0.html"
+        },
+        {
+          "nombre": "EFE (vía Infobae): las portadas del martes",
+          "url": "https://www.infobae.com/america/agencias/2026/12/07/principales-titulares-de-los-periodicos-para-el-martes-8-de-diciembre/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-08-votacion.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "Alemania: la ultraderecha de AfD busca hoy su primer Gobierno regional",
+      "partidos": [],
+      "resumen": "El Parlamento de Sajonia-Anhalt vota hoy si inviste a Ulrich Siegmund, de Alternativa para Alemania (AfD), como presidente del estado. Sería el primer Gobierno regional de la ultraderecha en Alemania desde la Segunda Guerra Mundial. AfD tiene 39 de los 83 escaños y necesita 42 en las dos primeras votaciones.",
+      "porque": "Pondría a prueba el «cordón sanitario» con el que los demás partidos alemanes han aislado a la ultraderecha.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Las cuentas. AfD asegura tener apoyos suficientes y sugiere que algunos votos llegarán de la CDU del canciller Friedrich Merz. Su líder regional, Sven Schulze, lo niega. La votación es secreta.",
+          "Los rivales. La CDU presenta a Tamara Zieschang; la izquierda (SPD, Verdes y Die Linke) suma otros 39 escaños, pero con dos candidatas distintas. El partido BSW dice que no apoyará a la ultraderecha, pero tampoco la bloqueará activamente, según EFE.",
+          "Las reglas. Si nadie logra mayoría absoluta en dos rondas, en la tercera gana quien tenga más votos. AfD dice que no teme una repetición electoral.",
+          "En la calle. Sindicatos y organizaciones sociales han convocado protestas frente al Parlamento de Magdeburgo."
+        ],
+        "claves": [
+          "AfD: 39 de 83 escaños",
+          "Necesita 42",
+          "Hasta tres votaciones"
+        ],
+        "ahora": "El resultado de la votación."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): la incertidumbre",
+          "url": "https://www.infobae.com/america/agencias/2026/12/07/incertidumbre-en-sajonia-anhalt-en-visperas-de-investidura-de-gobierno-ultraderechista/"
+        },
+        {
+          "nombre": "El Español: la hora de la verdad",
+          "url": "https://www.elespanol.com/mundo/europa/20261208/hora-verdad-sajonia-anhalt-ultraderecha-afd-confia-gobernar-votos-transfugas-cdu/1003744486294_0.html"
+        },
+        {
+          "nombre": "Moncloa.com: la votación secreta",
+          "url": "https://www.moncloa.com/2026/12/07/afd-sajonia-anhalt-votos-gobernar-merz-3482376/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-08-parlamento.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "Irán corta el contacto directo con EE. UU. y solo hablará a través de mediadores",
+      "partidos": [],
+      "resumen": "El ministro de Exteriores de Irán, Abbas Araghchi, ha confirmado que su país ha suspendido la comunicación directa con Washington y que ahora todo se gestiona a través de intermediarios. Aun así, dice estar dispuesto a negociar con el vicepresidente de EE. UU., JD Vance, y su equipo.",
+      "porque": "La guerra en Irán es una de las causas de la subida de la energía que pagamos en la luz y la gasolina.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Dónde lo dijo. En una entrevista con el periodista estadounidense Tucker Carlson, grabada en el Foro de Doha (Catar).",
+          "Por qué. Araghchi asegura que los contactos con el enviado especial de EE. UU., Steve Witkoff, han terminado. Acusa a Washington de interpretar cada conversación a su conveniencia.",
+          "La puerta abierta. Irán mantiene la vía diplomática, pero a través de mediadores."
+        ],
+        "claves": [
+          "Sin contacto directo",
+          "Solo con mediadores",
+          "Abierto a hablar con Vance"
+        ],
+        "ahora": "Si se retoman las negociaciones."
+      },
+      "fuentes": [
+        {
+          "nombre": "Yeni Şafak (en inglés): la entrevista",
+          "url": "https://en.yenisafak.com/world/iran-suspends-direct-contacts-with-us-araghchi-says-3726429"
+        },
+        {
+          "nombre": "TRT Español: el resumen del día",
+          "url": "https://www.trtespanol.com/audio/207abfcf7bf9"
+        },
+        {
+          "nombre": "Herqles: las declaraciones de Araghchi",
+          "url": "https://herqles.com/2026/12/08/iran-niega-derribo-f16-guerra-cualquier-momento/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-08-telefono.svg"
+    },
+    {
+      "seccion": "sociedad",
+      "titulo": "Bruselas propone mañana acabar con las jaulas de las gallinas en 12 años",
+      "partidos": [],
+      "resumen": "La Comisión Europea presenta mañana su primera propuesta para prohibir las jaulas en las granjas de gallinas ponedoras, con un periodo de transición de 12 años. Llega obligada por una sentencia del Tribunal General de la UE que dio la razón a una iniciativa ciudadana con 1,4 millones de firmas.",
+      "porque": "España es uno de los países con más gallinas en jaula de la UE, y el cambio puede encarecer los huevos.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "España. Tiene unos 47 millones de plazas para gallinas, y casi el 60% están en jaulas, según datos recogidos por NeXus Avicultura. El sector calcula que adaptarse costará unos 2.300 millones de euros, según Infobae.",
+          "El precio. El impacto estimado es de unos 0,3 céntimos por huevo, según Zamora News. En mayo, el kilo de huevo de jaula costaba al por mayor 2,85 euros, frente a 3,16 el de suelo y 3,52 el campero.",
+          "Qué piden los productores. Apoyan el cambio en general, pero reclaman más tiempo y ayudas para hacerlo.",
+          "Es solo el principio. La propuesta tendrá que negociarse con el Parlamento Europeo y los Gobiernos de la UE."
+        ],
+        "claves": [
+          "Transición de 12 años",
+          "1,4 millones de firmas",
+          "~60% de jaulas en España"
+        ],
+        "ahora": "La presentación de la propuesta, mañana."
+      },
+      "fuentes": [
+        {
+          "nombre": "Moncloa.com: la sentencia y el calendario",
+          "url": "https://www.moncloa.com/2026/11/28/tjue-jaulas-granjas-ue-calendario-3476738/"
+        },
+        {
+          "nombre": "Infobae: el coste para España",
+          "url": "https://www.infobae.com/espana/2026/11/23/adios-a-las-gallinas-enjauladas-la-nueva-norma-europea-costara-2300-m-a-espana-y-amenaza-con-disparar-el-precio-de-los-huevos/"
+        },
+        {
+          "nombre": "Zamora News: el impacto por huevo",
+          "url": "https://www.zamoranews.com/magazine/zamora-magazine/bruselas-pone-fecha-caducidad-jaulas-adios-definitivo-sistema-2040-150-millones-gallinas/20261119080423423657.html"
+        },
+        {
+          "nombre": "NeXus Avicultura: las cifras del sector",
+          "url": "https://nexusavicultura.com/quien-pagara-el-fin-de-las-jaulas-el-ieep-mira-a-la-pac-2028-2034-y-pone-a-espana-en-el-centro-del-tablero/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-08-gallina.svg"
+    },
+    {
+      "seccion": "ciencia",
+      "titulo": "Las primeras imágenes del telescopio Roman: 300 millones de estrellas en una sola foto",
+      "partidos": [],
+      "resumen": "La NASA ha publicado las primeras imágenes de su telescopio espacial Nancy Grace Roman, lanzado en agosto. Una de ellas muestra el centro de la Vía Láctea con unos 300 millones de estrellas, en una imagen de más de 10.000 millones de píxeles. Su campo de visión es más de 100 veces mayor que el del Hubble.",
+      "porque": "Roman podrá cartografiar enormes zonas del cielo para estudiar la materia y la energía oscuras, dos de los grandes misterios del universo.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Las imágenes. Además del núcleo de la Vía Láctea, la NASA mostró la nebulosa de Carina, la de Orión, la galaxia Fornax A y la Gran Nube de Magallanes, a unos 163.000 años luz, según Euronews.",
+          "Dónde está. A unos 1,5 millones de kilómetros de la Tierra. Costó 4.300 millones de dólares y empezará a hacer ciencia el mes que viene.",
+          "Exoplanetas. Lleva un coronógrafo, un instrumento que tapa la luz de las estrellas para poder ver los planetas que giran a su alrededor.",
+          "El nombre. Homenajea a Nancy Grace Roman, la primera jefa de astronomía de la NASA y una de las impulsoras del Hubble."
+        ],
+        "claves": [
+          "300 millones de estrellas",
+          "100 veces el campo del Hubble",
+          "Ciencia, desde enero"
+        ],
+        "ahora": "Sus primeros resultados científicos."
+      },
+      "fuentes": [
+        {
+          "nombre": "Euronews: las primeras imágenes",
+          "url": "https://es.euronews.com/2026/12/08/nasa-presenta-las-primeras-imagenes-del-telescopio-roman-que-muestran-la-inmensidad-del-un"
+        },
+        {
+          "nombre": "EFE (vía Qué Pasa Media): la presentación",
+          "url": "https://quepasamedia.com/noticias/noticias-internacionales/la-nasa-revela-las-primeras-imagenes-ineditas-del-universo-captadas-por-el-telescopio-roman/"
+        },
+        {
+          "nombre": "NASA Ciencia: la misión",
+          "url": "https://ciencia.nasa.gov/mission/telescopio-espacial-roman/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-08-telescopio.svg"
+    },
+    {
+      "seccion": "deportes",
+      "titulo": "Noche grande de Champions: el Barça recibe hoy al Manchester City",
+      "partidos": [],
+      "resumen": "El Barcelona juega hoy a las 21:00 contra el Manchester City en el Spotify Camp Nou, en la sexta jornada de la Liga de Campeones. También juega el Villarreal, y mañana el Real Madrid visita al Arsenal en Londres.",
+      "porque": "Es el partido más atractivo de la jornada europea, con el Barça como líder destacado de LaLiga.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El contexto. El Barça llega tras ganar 4-1 al Celta y con ocho puntos de ventaja en LaLiga. El City lo entrena desde este verano Enzo Maresca, tras la salida de Pep Guardiola en mayo, y Rodri se marchó al Barça, según ASGAM.",
+          "El resto de la jornada. Hoy también se juegan, entre otros, Bayern-Slavia de Praga y Aston Villa-PSG. El Villarreal recibe al Sabah.",
+          "Mañana. El Madrid de José Mourinho visita al Arsenal."
+        ],
+        "claves": [
+          "Barça-City, 21:00",
+          "Madrid, mañana en Londres",
+          "Sexta jornada"
+        ],
+        "ahora": "El resultado, mañana en ephemeral."
+      },
+      "fuentes": [
+        {
+          "nombre": "FC Barcelona: la ficha del partido",
+          "url": "https://www.fcbarcelona.es/es/entradas/futbol/regular/champions-league/fcbarcelona-manchestercity"
+        },
+        {
+          "nombre": "EFE (vía Unitel): la jornada del martes",
+          "url": "https://unitel.bo/noticias/agencias/martes-8-de-diciembre-de-2026-KD25372833"
+        },
+        {
+          "nombre": "ASGAM (en inglés): la previa",
+          "url": "https://asgam.com/2026/12/04/fc-barcelona-vs-manchester-city-a-blockbuster-clash-before-the-winter-break/"
+        },
+        {
+          "nombre": "EFE (vía Infobae): la agenda",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/07/martes-8-de-diciembre-de-2026/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-08-estadio.svg"
+    }
+  ],
+  "bulo": {
+    "titulo": "Suecia, «primer país del mundo» en abandonar las vacunas de ARNm por «graves problemas de salud»",
+    "texto": "Falso. El Ministerio de Sanidad sueco ha dicho a Maldita.es que no ha emitido ninguna alerta sobre las vacunas de ARNm contra la COVID-19. Lo que ocurrió es que el organismo de compras eligió una vacuna de proteínas para la temporada 2027/28 por su relación calidad-precio. La vacuna de ARNm sigue siendo la más usada en Suecia.",
+    "verificador": "Maldita.es",
+    "url": "https://maldita.es/desinfo/20261204/suecia-se-convierte-en-el-primer-pais-del-mundo-en-abandonar-oficialmente-las-vacunas-de-arnm-alegando-graves-problemas-de-salud/",
+    "nota": "El bulo nació en The People's Voice, una web que difunde desinformación. Si una noticia sanitaria solo aparece en webs desconocidas, búscala en la fuente oficial."
+  }
+}

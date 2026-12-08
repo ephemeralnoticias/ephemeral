@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07",
+  "actualizado": "2026-12-08",
   "votacion": "2026-11-29T09:00:00+01:00",
   "porque": {
     "titulo": "Por qué votamos ahora",
@@ -866,6 +866,30 @@
     }
   },
   "diario": [
+    {
+      "fecha": "2026-12-08",
+      "titulo": "Primer pacto PP-Vox y 93 peticiones de Feijóo para el traspaso",
+      "partidos": [
+        "pp",
+        "vox",
+        "psoe"
+      ],
+      "texto": "PP y Vox anunciaron su primera iniciativa conjunta: recurrir ante la Junta Electoral Central el resultado de Melilla y crear una comisión de investigación sobre el censo y el voto exterior. Feijóo envió a Sánchez 93 peticiones para el traspaso de poderes; la Moncloa responde que no atenderá peticiones «ilegales o insidiosas». Marlaska no recogerá su acta de diputado.",
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): el primer pacto PP-Vox",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/07/primer-pacto-pp-vox-impugnar-las-elecciones-en-melilla-y-depurar-el-sistema-electoral/"
+        },
+        {
+          "nombre": "COPE: las 93 exigencias",
+          "url": "https://cope.es/actualidad/espana/noticias/93-exigencias-feijoo-sanchez-traspaso-poderes-veto-indultos-gasto-extraordinario-nuevos-nombramientos-20261207_3489350.html"
+        },
+        {
+          "nombre": "elDiario.es: la respuesta del Gobierno",
+          "url": "https://www.eldiario.es/politica/gobierno-funciones-responde-pp-no-aceptara-exigencias-ilegales-insidiosas-traspaso-poderes_1_13720973.html"
+        }
+      ]
+    },
     {
       "fecha": "2026-12-07",
       "titulo": "Primer saludo Sánchez-Feijóo y la Junta de Melilla rechaza las quejas de PP y Vox",
