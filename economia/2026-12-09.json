@@ -1,0 +1,333 @@
+{
+  "fecha": "2026-12-09",
+  "numero": 19,
+  "minutos": 10,
+  "titular": "El euro se mantiene en 1,086 a la espera de la Fed, el IBEX 35 abre al alza con Indra y Wall Street sube con Microsoft. Esta noche, la decisión sobre los tipos en EE. UU.",
+  "entradilla": "Las noticias económicas del día, explicadas desde cero. Pulsa «Abrir» en cada una para la versión larga, con un glosario y lo que significa para tu bolsillo.",
+  "dato": {
+    "cifra": "4%-4,25%",
+    "frase": "Es el nivel al que la mayoría de analistas espera que la Reserva Federal suba hoy los tipos de interés en EE. UU.",
+    "detalle": "Sería la segunda subida del año, tras la de septiembre. La decisión se conoce a las 20:00, hora española, y a las 20:30 comparece el presidente de la Fed, Kevin Warsh."
+  },
+  "noticias": [
+    {
+      "tema": "Divisas",
+      "titulo": "Euro-dólar: el euro se queda en 1,086 a la espera de la Fed",
+      "cifra": {
+        "valor": "1,086",
+        "texto": "Dólares por euro, miércoles por la mañana"
+      },
+      "resumen": "El euro cotiza esta mañana en torno a 1,086 dólares, casi sin cambios (−0,03%), según EFE. Los mercados esperan a la decisión de la Reserva Federal de esta noche, que puede mover con fuerza el dólar.",
+      "porque": "El euro-dólar decide cuánto pagamos por lo que se compra en dólares: petróleo, tecnología, viajes o suscripciones.",
+      "teAfecta": "Si la Fed sube los tipos y anticipa más subidas, el dólar podría fortalecerse y encarecer, por ejemplo, un viaje a EE. UU.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Por qué está quieto. Antes de una decisión importante de un banco central, los inversores suelen esperar en lugar de apostar. Por eso el euro apenas se mueve.",
+          "Qué puede pasar. Si la Fed sube los tipos, ahorrar en dólares será más rentable, y eso suele empujar el dólar al alza. Si además anticipa más subidas para 2027, el efecto podría ser mayor.",
+          "La semana. Mañana, jueves, se publica la inflación de EE. UU. de noviembre, otro dato que puede mover la moneda."
+        ],
+        "claves": [
+          "1,086 dólares",
+          "Fed: hoy, 20:00",
+          "Inflación de EE. UU.: mañana"
+        ],
+        "glosario": [
+          {
+            "termino": "Tipo de cambio",
+            "definicion": "Cuántas unidades de una moneda hacen falta para comprar otra. 1,086 significa que un euro vale 1,086 dólares."
+          },
+          {
+            "termino": "Banco central",
+            "definicion": "La institución que controla la moneda de un país o una zona y fija los tipos de interés: la Fed en EE. UU. y el BCE en la eurozona."
+          }
+        ],
+        "ahora": "La reacción del dólar a la decisión de la Fed, esta noche."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): la apertura de la bolsa",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/09/la-bolsa-espanola-abre-con-leve-subida-del-034-en-espera-de-decision-tipos-de-la-fed/"
+        },
+        {
+          "nombre": "Europa Press (vía Siglo XXI): el IBEX 35 se acerca a los 19.500",
+          "url": "https://www.diariosigloxxi.com/texto-ep/mostrar/20261209092255/ibex-35-abre-alza-03-acerca-19500-puntos-espera-fed"
+        }
+      ]
+    },
+    {
+      "tema": "Bolsa española",
+      "titulo": "El IBEX 35 abre al alza y se acerca a los 19.500 puntos, con Indra a la cabeza",
+      "cifra": {
+        "valor": "+0,34%",
+        "texto": "Subida del IBEX 35 en la apertura, según EFE"
+      },
+      "resumen": "El IBEX 35 abrió hoy con una subida del 0,34%, hasta unos 19.465 puntos, según EFE (Europa Press lo sitúa en 19.460, +0,31%). Ayer cerró con una caída del 0,51%, en 19.399,8 puntos. En lo que va de año gana un 12,58%.",
+      "porque": "El IBEX 35 resume cómo les va en bolsa a las 35 mayores empresas españolas.",
+      "teAfecta": "Si tienes un fondo indexado al IBEX 35 o un plan de pensiones con acciones españolas, su valor sube y baja con él.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Los que más suben. Indra (+2,3%), Enagás (+1,3%), Ferrovial (+1,2%) y Telefónica (+1%), según Europa Press.",
+          "Los que más bajan. Las eléctricas y renovables: Acciona Energía (−1%), Endesa (−0,9%), Iberdrola (−0,8%) y Solaria (−0,4%).",
+          "Europa. Las bolsas europeas también abren en verde: Fráncfort sube un 0,7%, París y Milán un 0,6% y Londres un 0,5%.",
+          "El bono. La rentabilidad del bono español a 10 años baja al 3,719%. Hoy el Tesoro subasta deuda por entre 1.500 y 2.500 millones de euros, según EFE."
+        ],
+        "claves": [
+          "Unos 19.465 puntos",
+          "+12,58% en el año",
+          "Indra, el que más sube"
+        ],
+        "glosario": [
+          {
+            "termino": "Rentabilidad del bono",
+            "definicion": "El interés anual que cobra quien presta dinero al Estado comprando su deuda. Si baja, al Estado le sale más barato endeudarse."
+          },
+          {
+            "termino": "Subasta del Tesoro",
+            "definicion": "El sistema con el que el Estado vende su deuda a los inversores para financiarse."
+          }
+        ],
+        "ahora": "El cierre de hoy y la reacción a la Fed, mañana por la mañana."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): la apertura de la bolsa",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/09/la-bolsa-espanola-abre-con-leve-subida-del-034-en-espera-de-decision-tipos-de-la-fed/"
+        },
+        {
+          "nombre": "Europa Press (vía Siglo XXI): el IBEX 35 se acerca a los 19.500",
+          "url": "https://www.diariosigloxxi.com/texto-ep/mostrar/20261209092255/ibex-35-abre-alza-03-acerca-19500-puntos-espera-fed"
+        },
+        {
+          "nombre": "Press Digital: la apertura",
+          "url": "https://www.pressdigital.es/articulo/economia/2026-12-09/6124902-ibex-35-abre-alza-03-acerca-19500-puntos-espera-fed"
+        },
+        {
+          "nombre": "El Folio: el cierre del martes",
+          "url": "https://elfolio.es/bolsa-del-8-de-diciembre-de-2026/"
+        }
+      ]
+    },
+    {
+      "tema": "Wall Street",
+      "titulo": "Wall Street sube antes de la Fed, impulsado por Microsoft",
+      "cifra": {
+        "valor": "+0,84%",
+        "texto": "Subida del Nasdaq el martes"
+      },
+      "resumen": "Las bolsas de EE. UU. cerraron ayer al alza: el Dow Jones subió un 0,63%, hasta 50.738,80 puntos; el S&P 500, un 0,48%, hasta 7.257,08, y el Nasdaq, un 0,84%, hasta 24.026,11. Se recuperaron así de las caídas del lunes.",
+      "porque": "Lo que pasa en Wall Street suele marcar el tono de las bolsas del resto del mundo al día siguiente.",
+      "teAfecta": "Muchos fondos indexados y planes de pensiones invierten en el S&P 500, el índice de las 500 mayores empresas de EE. UU.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Los protagonistas. Microsoft subió un 3,99%, según Economía Responsable. Charter (+11,5%) y Comcast (+8,5%), dos grandes empresas de televisión e internet, también subieron con fuerza, según Comercio TV.",
+          "Los que bajaron. Nvidia cayó un 0,77% y Tesla un 0,93%. AutoZone, una cadena de recambios de coche, se dejó un 6,8%.",
+          "Hoy. Además de la Fed, presenta resultados Broadcom, uno de los grandes fabricantes de chips, según XTB.",
+          "Otros activos. El oro cotizaba en torno a 3.797 dólares la onza y el Bitcoin, en unos 47.446 dólares, según Economía Responsable."
+        ],
+        "claves": [
+          "Dow Jones: 50.738,80",
+          "S&P 500: 7.257,08",
+          "Nasdaq: 24.026,11"
+        ],
+        "glosario": [
+          {
+            "termino": "Dow Jones",
+            "definicion": "Índice de 30 grandes empresas de EE. UU. Es el más antiguo y conocido."
+          },
+          {
+            "termino": "Nasdaq",
+            "definicion": "Índice dominado por empresas tecnológicas, como Microsoft, Nvidia o Apple."
+          },
+          {
+            "termino": "Presentar resultados",
+            "definicion": "Publicar cuánto ha ingresado y ganado una empresa en un periodo, normalmente un trimestre."
+          }
+        ],
+        "ahora": "Cómo reacciona Wall Street a la Fed y a las cuentas de Broadcom."
+      },
+      "fuentes": [
+        {
+          "nombre": "Economía Responsable: los mercados del martes",
+          "url": "https://www.economiaresponsablefinanzas.com/inversiones/mercados/mercados-hoy-8-diciembre-2026/"
+        },
+        {
+          "nombre": "La Nación (AFP): Wall Street se recupera",
+          "url": "https://www.lanacion.com.ar/estados-unidos/wall-street-cierra-al-alza-y-se-recupera-antes-de-la-reunion-de-la-fed-nid08122026/"
+        },
+        {
+          "nombre": "Comercio TV: Charter y Comcast",
+          "url": "https://www.comercio.tv/p/wall-street-cierre-8-diciembre-charter-comcast"
+        },
+        {
+          "nombre": "El Financiero: la sesión del martes",
+          "url": "https://www.elfinanciero.com.mx/mercados/2026/12/08/bmv-wall-street-hoy-8-de-diciembre-de-2026/"
+        },
+        {
+          "nombre": "XTB: Broadcom y la Fed",
+          "url": "https://www.xtb.com/lat/analisis-y-noticias/analisis-de-mercado/la-bolsa-hoy-broadcom-presentara-resultados-mientras-la-fed-sube-los-tipos"
+        }
+      ]
+    },
+    {
+      "tema": "Bancos centrales",
+      "titulo": "La Fed decide hoy: por qué podría subir los tipos aunque Trump pida bajarlos",
+      "cifra": {
+        "valor": "+0,25",
+        "texto": "Puntos de subida que espera la mayoría de analistas"
+      },
+      "resumen": "La Reserva Federal anuncia esta noche su última decisión del año. Según una encuesta de Reuters a 93 economistas, lo más probable es una subida de 0,25 puntos, hasta el 4%-4,25%. Trump reclama lo contrario: bajar los tipos para abaratar el crédito.",
+      "porque": "Los tipos de la Fed influyen en el coste del dinero en todo el mundo, en el dólar y en las bolsas.",
+      "teAfecta": "Si la Fed sube los tipos, el BCE tiene menos margen para bajarlos, y eso puede mantener caras las hipotecas variables en España.",
+      "minutosMas": 3,
+      "detalle": {
+        "parrafos": [
+          "El contexto. La Fed subió los tipos en septiembre, por primera vez en más de tres años, y en octubre hizo una pausa. Hoy se espera la segunda subida del año.",
+          "Por qué subiría. La inflación lleva cinco años y medio por encima del objetivo del 2%, según El Boletín. El índice de precios que más vigila la Fed, el PCE, está en el 3,8%.",
+          "Cómo funciona. Subir los tipos encarece préstamos e hipotecas. La gente y las empresas gastan menos, la demanda se enfría y los precios suben más despacio. El coste es que la economía crece menos.",
+          "La presión de Trump. El presidente pide bajarlos para impulsar la economía. Los analistas de Ibercaja ven descartada una subida mayor, de 0,5 puntos, según KCH Comunicación.",
+          "Qué mirar. A las 20:30 comparece Kevin Warsh. El mercado se fijará en el «gráfico de puntos», donde cada miembro del comité indica dónde ve los tipos en el futuro."
+        ],
+        "claves": [
+          "20:00, la decisión",
+          "Se espera 4%-4,25%",
+          "PCE: 3,8%"
+        ],
+        "glosario": [
+          {
+            "termino": "Tipos de interés",
+            "definicion": "El precio del dinero: lo que cuesta pedir prestado y lo que se gana por ahorrar."
+          },
+          {
+            "termino": "PCE",
+            "definicion": "Índice de precios del consumo personal. Es la medida de inflación que la Fed usa como referencia."
+          },
+          {
+            "termino": "Gráfico de puntos",
+            "definicion": "Un gráfico en el que cada miembro del comité de la Fed marca dónde cree que estarán los tipos en los próximos años."
+          },
+          {
+            "termino": "Punto básico",
+            "definicion": "Una centésima de punto porcentual. 25 puntos básicos equivalen a 0,25 puntos."
+          }
+        ],
+        "ahora": "La decisión, a las 20:00, y las previsiones para 2027."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Boletín: la Fed, pendiente de subir tipos",
+          "url": "https://www.elboletin.com/la-reserva-federal-se-prepara-para-subir-los-tipos-de-interes-pese-a-las-presiones-de-trump/"
+        },
+        {
+          "nombre": "El Folio: lo que espera el mercado",
+          "url": "https://elfolio.es/subida-de-tipos-de-interes-de-la-fed/"
+        },
+        {
+          "nombre": "Bloomberg Línea: a qué hora habla Warsh",
+          "url": "https://www.bloomberglinea.com/economia/a-que-hora-habla-kevin-warsh-hoy-y-que-espera-el-mercado-de-la-fed-para-2027/"
+        },
+        {
+          "nombre": "KCH Comunicación: la previsión de Ibercaja",
+          "url": "https://kchcomunicacion.com/2026/12/09/fed-subira-tasas-de-interes-25-puntos-en-su-ultima-reunion-de-2026"
+        }
+      ]
+    },
+    {
+      "tema": "Empresas",
+      "titulo": "Ford abre hoy la negociación de un nuevo ERTE en Almussafes para 2027",
+      "cifra": {
+        "valor": "95.000",
+        "texto": "Coches que fabricará la planta en 2026, según el comité"
+      },
+      "resumen": "Ford negocia desde hoy con los sindicatos un ERTE por causas productivas para su fábrica de Almussafes (Valencia) en 2027. Sustituirá al actual, que acaba el 31 de diciembre. La empresa no ha dicho cuántos trabajadores se verán afectados.",
+      "porque": "Es una de las mayores fábricas de coches de España, con unos 4.200 trabajadores, y fabrica una fracción de lo que producía hace veinte años.",
+      "teAfecta": "Los ERTE se pagan en parte con prestaciones públicas, y lo que pasa con la industria del automóvil afecta a miles de empleos indirectos.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "El nuevo ERTE. Según Merca2, se apoya en el artículo 47 del Estatuto de los Trabajadores, que permite reducir jornadas o suspender contratos de forma temporal por causas económicas, técnicas, organizativas o de producción.",
+          "El que termina. El actual, ligado al Mecanismo RED, acaba el 31 de diciembre. Según Híbridos y Eléctricos, ha permitido mantener unos 1.000 empleos en dos años.",
+          "La producción. La planta llegó a fabricar 449.101 coches en 2004. En 2026 rondará los 95.000, menos que los 98.591 de 2025.",
+          "El plan de futuro. La china Geely comprará el 34% de una empresa conjunta con Ford por 221 millones de euros. Prevén fabricar cinco modelos nuevos a partir de 2028."
+        ],
+        "claves": [
+          "Negociación, hoy",
+          "Unos 4.200 trabajadores",
+          "Geely, 34%"
+        ],
+        "glosario": [
+          {
+            "termino": "ERTE",
+            "definicion": "Expediente de regulación temporal de empleo: suspende contratos o reduce jornadas durante un tiempo, sin despidos. Los trabajadores cobran una prestación del paro."
+          },
+          {
+            "termino": "Mecanismo RED",
+            "definicion": "Un tipo especial de ERTE para sectores en crisis o en transformación, que da más protección a los trabajadores y ayudas a las empresas."
+          },
+          {
+            "termino": "Empresa conjunta",
+            "definicion": "Una sociedad que crean dos empresas para un proyecto concreto, repartiéndose la propiedad. En inglés, joint venture."
+          }
+        ],
+        "ahora": "Cuántos trabajadores incluye el ERTE y en qué condiciones."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): los temas del miércoles",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/08/temas-del-dia-de-efe-espana-del-miercoles-9-de-diciembre-de-2026/"
+        },
+        {
+          "nombre": "Merca2: Ford abre la negociación del ERTE",
+          "url": "https://www.merca2.es/2026/12/07/erte-ford-almussafes-2027-2568563/"
+        },
+        {
+          "nombre": "Híbridos y Eléctricos: la planta y Geely",
+          "url": "https://www.hibridosyelectricos.com/coches/de-fabricar-450000-coches-a-no-llegar-a-100000-ford-confia-en-geely-para-recuperar-almussafes-y-cambiar-su-futuro_90917_102.html"
+        }
+      ]
+    },
+    {
+      "tema": "Materias primas",
+      "titulo": "El petróleo Brent sube a 91 dólares y el bono español baja",
+      "cifra": {
+        "valor": "91,1 $",
+        "texto": "Precio del barril de Brent esta mañana"
+      },
+      "resumen": "El barril de Brent, el petróleo de referencia en Europa, sube un 0,4% esta mañana, hasta 91,1 dólares, y el West Texas, de referencia en EE. UU., un 0,5%, hasta 82,7, según Europa Press.",
+      "porque": "El precio del petróleo influye en lo que pagamos por la gasolina, el transporte y muchos productos.",
+      "teAfecta": "Con el euro débil frente al dólar, el petróleo, que se paga en dólares, sale más caro en euros, y eso se nota en la gasolinera.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Las cifras. Brent, 91,1 dólares por barril; West Texas, 82,7 dólares.",
+          "Por qué importa el dólar. El petróleo se compra en dólares. Si el euro vale menos, a Europa le cuesta más cada barril aunque su precio en dólares no cambie.",
+          "El bono. La rentabilidad del bono español a 10 años baja al 3,719%, lo que abarata ligeramente la financiación del Estado."
+        ],
+        "claves": [
+          "Brent: 91,1 $",
+          "West Texas: 82,7 $",
+          "Bono a 10 años: 3,719%"
+        ],
+        "glosario": [
+          {
+            "termino": "Brent",
+            "definicion": "Petróleo del mar del Norte que sirve de referencia para el precio en Europa."
+          },
+          {
+            "termino": "West Texas",
+            "definicion": "El petróleo de referencia en EE. UU. Suele ser algo más barato que el Brent."
+          }
+        ],
+        "ahora": "Si la Fed y el dólar mueven el precio del crudo."
+      },
+      "fuentes": [
+        {
+          "nombre": "Europa Press (vía Siglo XXI): el IBEX 35 se acerca a los 19.500",
+          "url": "https://www.diariosigloxxi.com/texto-ep/mostrar/20261209092255/ibex-35-abre-alza-03-acerca-19500-puntos-espera-fed"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,417 @@
+{
+  "fecha": "2026-12-09",
+  "numero": 27,
+  "minutos": 6,
+  "titular": "La Fed decide esta noche si vuelve a subir los tipos. PP y Vox negocian en silencio y la gestora del PSOE celebra su primera reunión.",
+  "entradilla": "Hoy, la negociación discreta entre PP y Vox, el estreno de la gestora socialista y la despedida de Puigdemont en Bruselas antes de volver el sábado. Además, la Reserva Federal, el nuevo ERTE de Ford en Almussafes, el primer Gobierno regional de la AfD, la propuesta europea contra las jaulas, la huelga de médicos en Madrid, una mariposa que cruza el Sáhara y la victoria del Barça ante el City.",
+  "dato": {
+    "seccion": "ciencia",
+    "cifra": "1.800 km",
+    "frase": "Es la distancia del Sáhara que una mariposa cardera podría cruzar en entre dos y ocho días, según un estudio con participación del CSIC.",
+    "detalle": "Equivale a recorrer entre 225 y 871 kilómetros al día. Lo han calculado con el primer «reloj epigenético» para mariposas, que estima la edad de cada ejemplar a partir de su ADN."
+  },
+  "noticias": [
+    {
+      "seccion": "espana",
+      "titulo": "PP y Vox negocian con discreción mientras el Gobierno en funciones celebra su segundo Consejo de Ministros",
+      "partidos": [
+        "pp",
+        "vox",
+        "psoe"
+      ],
+      "resumen": "PP y Vox siguen negociando sin dar detalles públicos, según EFE. Hoy se reúne el segundo Consejo de Ministros desde las elecciones, y Feijóo insiste en que Sánchez le informe de las decisiones que tome en funciones. Desde hoy y hasta el 22 de diciembre, los diputados electos pueden acreditarse en el Congreso.",
+      "porque": "De esta negociación depende cómo será el próximo Gobierno, y la acreditación de los diputados es el primer trámite para que arranque la nueva legislatura.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Qué se sabe. Ninguno de los dos partidos ha detallado en qué punto está la negociación. Su única iniciativa conjunta anunciada hasta ahora es recurrir el resultado de Melilla y pedir una comisión de investigación sobre el censo electoral.",
+          "El traspaso. Feijóo envió el lunes a Sánchez 93 peticiones para el traspaso de poderes, entre ellas que le informe de lo que aprueba cada Consejo de Ministros. El Gobierno respondió que no atenderá peticiones que considere «ilegales o insidiosas».",
+          "Qué significa «en funciones». Tras unas elecciones, el Gobierno saliente sigue trabajando hasta que se elige uno nuevo, pero solo puede ocuparse de los asuntos ordinarios y no puede, por ejemplo, presentar presupuestos.",
+          "La acreditación. Cada diputado electo debe presentar en el Congreso su credencial, el documento de la Junta Electoral que certifica su elección. El plazo va del 9 al 22 de diciembre."
+        ],
+        "claves": [
+          "Negociación sin detalles",
+          "Segundo Consejo en funciones",
+          "Credenciales, hasta el 22"
+        ],
+        "ahora": "Si PP y Vox anuncian un acuerdo antes de que se constituyan las Cortes."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): los temas del miércoles",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/08/temas-del-dia-de-efe-espana-del-miercoles-9-de-diciembre-de-2026/"
+        },
+        {
+          "nombre": "EFE (vía Infobae): hoy será noticia",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/08/hoy-sera-noticia-miercoles-9-de-diciembre/"
+        },
+        {
+          "nombre": "Costa Digital: el boletín del miércoles",
+          "url": "https://costadigital.es/boletin-informativo-miercoles-9-de-diciembre-de-2026/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-09-negociacion.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "La gestora del PSOE se reúne por primera vez para preparar la oposición",
+      "partidos": [
+        "psoe",
+        "pp",
+        "vox"
+      ],
+      "resumen": "Francina Armengol preside hoy la primera reunión de la gestora que dirige el PSOE tras la dimisión de Pedro Sánchez. Según EFE, todavía no elegirá a los portavoces parlamentarios, pero empezará a organizar la oposición frente a lo que el partido llama la «involución» que espera de un Gobierno de PP y Vox.",
+      "porque": "Es el primer paso práctico del PSOE en su nueva etapa como principal partido de la oposición.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Quién la forma. La gestora tiene 22 miembros, uno por cada federación, la preside Armengol y la coordina Rebeca Torró. El Comité Federal la aprobó por unanimidad el sábado.",
+          "Qué decide hoy. Según EFE, no nombrará todavía a quienes hablarán en nombre del grupo en el Congreso y el Senado. La reunión se centrará en cómo plantear la oposición.",
+          "Las dos visiones. El PSOE habla de «involución» para referirse a lo que espera de un Gobierno con Vox. PP y Vox defienden que las urnas les han dado mayoría para cambiar el rumbo del país.",
+          "Lo que falta. No hay fecha para el congreso que elegirá al nuevo secretario general."
+        ],
+        "claves": [
+          "22 miembros",
+          "Portavoces, más adelante",
+          "Congreso, sin fecha"
+        ],
+        "ahora": "A quién elige el PSOE como portavoces en el Congreso y el Senado."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): los temas del miércoles",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/08/temas-del-dia-de-efe-espana-del-miercoles-9-de-diciembre-de-2026/"
+        },
+        {
+          "nombre": "EFE (vía Infobae): hoy será noticia",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/08/hoy-sera-noticia-miercoles-9-de-diciembre/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-09-gestora.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "Puigdemont se despide hoy de Bruselas y volverá a Cataluña el sábado",
+      "partidos": [
+        "junts"
+      ],
+      "resumen": "El expresident Carles Puigdemont celebra hoy un acto de despedida en Bruselas con el preestreno de un documental sobre su exilio. El sábado volverá a Cataluña tras nueve años en Bélgica: el Tribunal Supremo archivó su causa al aplicarle la ley de amnistía.",
+      "porque": "Es la vuelta del político que lideró el proceso independentista de 2017, y llega en plena negociación para formar un nuevo Gobierno en España.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Hoy. El acto en Bruselas incluye el preestreno del documental «Exili al cor d'Europa», según EFE.",
+          "El sábado. Según Crónica Global, Puigdemont saldrá en avión de Bruselas a las 9:00 y hacia las 12:00 aparecerá en el parque de la Ciutadella de Barcelona. Después entrará en el Parlament, donde lo recibirá su presidente, Josep Rull, y por la tarde irá a Amer (Girona), su pueblo natal. Lo protegerá una nueva unidad de los Mossos d'Esquadra.",
+          "Por qué puede volver. Se fue a Bélgica en 2017, tras la declaración unilateral de independencia. La ley de amnistía, aprobada en 2024, permitió al Supremo archivar su causa.",
+          "Lo que dijo. Al anunciar la fecha, en noviembre, afirmó: «Volveré a Cataluña sin pedir permiso y sin pedir perdón». Sus críticos sostienen que la amnistía le exime de responder ante la justicia; sus partidarios, que pone fin a un exilio político."
+        ],
+        "claves": [
+          "Despedida, hoy",
+          "Regreso, sábado 12",
+          "Nueve años fuera"
+        ],
+        "ahora": "Cómo se desarrolla el regreso y qué papel tendrá en Junts."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): los temas del miércoles",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/08/temas-del-dia-de-efe-espana-del-miercoles-9-de-diciembre-de-2026/"
+        },
+        {
+          "nombre": "Crónica Global: el programa del regreso",
+          "url": "https://cronicaglobal.elespanol.com/politica/20261208/puigdemont-regresa-cataluna-diciembre-llega-actos-previstos/1003742818687_0.html"
+        },
+        {
+          "nombre": "Cooperativa (EFE): el anuncio del regreso",
+          "url": "https://www.cooperativa.cl/noticias/mundo/espana/cataluna/carles-puigdemont-anuncio-su-regreso-a-cataluna-el-12-de-diciembre-tras/2026-11-25/092732.html"
+        },
+        {
+          "nombre": "Canal 4 Diario: «sin pedir permiso»",
+          "url": "https://canal4diario.com/cataluna/2026/11/25/puigdemont-anuncia-su-regreso-a-cataluna-el-12-de-diciembre-tras-ser-amnistiado-por-el-supremo/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-09-regreso.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "La Reserva Federal decide esta noche: se espera una subida de tipos al 4%-4,25%",
+      "partidos": [],
+      "resumen": "El banco central de EE. UU. anuncia a las 20:00 (hora española) su última decisión del año. La mayoría de analistas espera que suba los tipos de interés 0,25 puntos, hasta el 4%-4,25%, porque la inflación lleva años por encima de su objetivo. Trump, en cambio, pide bajarlos.",
+      "porque": "Lo que decide la Fed mueve el dólar, las bolsas y el coste del dinero en todo el mundo, también en Europa.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Qué se espera. Según una encuesta de Reuters a 93 economistas citada por El Folio, la previsión mayoritaria es una subida de 0,25 puntos. Sería la segunda del año, tras la de septiembre, la primera en más de tres años.",
+          "Por qué subiría. La inflación lleva cinco años y medio por encima del objetivo del 2%, según El Boletín. Subir los tipos encarece los préstamos, lo que enfría el consumo y ayuda a frenar los precios.",
+          "La presión política. Trump reclama bajadas de tipos para abaratar el crédito. La Fed es independiente y decide por votación de su comité.",
+          "Qué más mirar. El presidente de la Fed, Kevin Warsh, comparecerá a las 20:30. Los inversores se fijarán en las previsiones para 2027."
+        ],
+        "claves": [
+          "20:00, la decisión",
+          "Se espera +0,25 puntos",
+          "Warsh, a las 20:30"
+        ],
+        "ahora": "Si la Fed sube y qué anticipa para 2027. Mañana, el dato de inflación de EE. UU."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Boletín: la Fed, pendiente de subir tipos",
+          "url": "https://www.elboletin.com/la-reserva-federal-se-prepara-para-subir-los-tipos-de-interes-pese-a-las-presiones-de-trump/"
+        },
+        {
+          "nombre": "El Folio: lo que espera el mercado",
+          "url": "https://elfolio.es/subida-de-tipos-de-interes-de-la-fed/"
+        },
+        {
+          "nombre": "Bloomberg Línea: a qué hora habla Warsh",
+          "url": "https://www.bloomberglinea.com/economia/a-que-hora-habla-kevin-warsh-hoy-y-que-espera-el-mercado-de-la-fed-para-2027/"
+        },
+        {
+          "nombre": "KCH Comunicación: la previsión de Ibercaja",
+          "url": "https://kchcomunicacion.com/2026/12/09/fed-subira-tasas-de-interes-25-puntos-en-su-ultima-reunion-de-2026"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-09-tipos.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "Ford negocia desde hoy un nuevo ERTE en Almussafes para 2027",
+      "partidos": [],
+      "resumen": "La dirección de Ford abre hoy con los sindicatos la negociación de un expediente de regulación temporal de empleo (ERTE) para la fábrica de Almussafes (Valencia) en 2027. Sustituirá al ERTE actual, que acaba el 31 de diciembre. La empresa no ha dicho a cuántos trabajadores afectará.",
+      "porque": "Es una de las mayores fábricas de coches de España, con unos 4.200 trabajadores, y produce mucho menos que hace unos años.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Qué es un ERTE. Permite a una empresa suspender contratos o reducir jornadas de forma temporal sin despedir. Mientras dura, los trabajadores cobran una prestación pública y, si se pacta, un complemento de la empresa.",
+          "Por qué ahora. El ERTE en vigor, ligado al Mecanismo RED, termina el 31 de diciembre. Según Híbridos y Eléctricos, ha permitido mantener unos 1.000 empleos en dos años. El nuevo se basa en causas productivas: hay menos trabajo del que la plantilla puede hacer.",
+          "Las cifras. Según el comité de empresa, la planta fabricará unos 95.000 coches en 2026, frente a los casi 450.000 de 2004.",
+          "El futuro. Ford y la china Geely crearán una empresa conjunta en la planta, con un 34% para Geely, que prevé fabricar nuevos modelos a partir de 2028."
+        ],
+        "claves": [
+          "Negociación, hoy",
+          "Unos 4.200 trabajadores",
+          "Nuevos modelos, en 2028"
+        ],
+        "ahora": "Cuántos trabajadores incluye el ERTE y en qué condiciones."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): los temas del miércoles",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/08/temas-del-dia-de-efe-espana-del-miercoles-9-de-diciembre-de-2026/"
+        },
+        {
+          "nombre": "Merca2: Ford abre la negociación del ERTE",
+          "url": "https://www.merca2.es/2026/12/07/erte-ford-almussafes-2027-2568563/"
+        },
+        {
+          "nombre": "Híbridos y Eléctricos: la planta y Geely",
+          "url": "https://www.hibridosyelectricos.com/coches/de-fabricar-450000-coches-a-no-llegar-a-100000-ford-confia-en-geely-para-recuperar-almussafes-y-cambiar-su-futuro_90917_102.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-09-fabrica.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "La ultraderecha alemana logra su primer Gobierno regional: Siegmund (AfD), elegido en Sajonia-Anhalt",
+      "partidos": [],
+      "resumen": "Ulrich Siegmund, de Alternativa para Alemania (AfD), fue elegido ayer ministro-presidente de Sajonia-Anhalt con 44 de los 83 votos, en la segunda votación. Es el primer Gobierno regional de la extrema derecha en Alemania desde 1945.",
+      "porque": "Pone en entredicho el «cordón sanitario» con el que los demás partidos alemanes habían evitado hasta ahora que la AfD gobernara.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Cómo fue. En la primera votación logró 41 votos, uno menos de los 42 necesarios. En la segunda llegó a 44. El candidato de la CDU, Sven Zieschang, obtuvo 26 y 25, y la de La Izquierda, Eva von Angern, 10 y 9.",
+          "La incógnita. La AfD tiene 39 escaños, así que al menos cinco diputados de otros partidos votaron por Siegmund. El voto fue secreto, y medios como Moncloa.com apuntan a la CDU, el partido del canciller Friedrich Merz, que no lo ha confirmado.",
+          "Qué es la AfD. Es un partido nacionalista y contrario a la inmigración. Los servicios de inteligencia alemanes la consideran extremista en varios estados; la AfD lo niega y lo atribuye a una persecución política.",
+          "Qué es Sajonia-Anhalt. Es uno de los 16 estados federados de Alemania, en el este del país, con unos dos millones de habitantes."
+        ],
+        "claves": [
+          "44 de 83 votos",
+          "Primero desde 1945",
+          "Voto secreto"
+        ],
+        "ahora": "La reunión de los presidentes regionales con Merz, en Berlín, en dos días."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Boletín: la AfD consigue su primer Gobierno regional",
+          "url": "https://www.elboletin.com/afd-hace-historia-en-alemania-al-conseguir-su-primer-gobierno-regional-en-sajonia-anhalt/"
+        },
+        {
+          "nombre": "Moncloa.com: la votación en Sajonia-Anhalt",
+          "url": "https://www.moncloa.com/2026/12/08/afd-sajonia-anhalt-siegmund-presidente-3483258"
+        },
+        {
+          "nombre": "Qué!: el primero desde 1945",
+          "url": "https://que.es/2026/12/08/afd-gobierno-sajonia-anhalt"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-09-llave.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "Bruselas presenta hoy su propuesta para acabar con las gallinas en jaulas",
+      "partidos": [],
+      "resumen": "La Comisión Europea tiene previsto aprobar hoy su propuesta para prohibir de forma progresiva las jaulas para gallinas ponedoras. Según lo filtrado, daría un periodo de transición de unos 12 años. Después, tendrán que negociarla el Parlamento Europeo y los Gobiernos.",
+      "porque": "España es uno de los países con más gallinas en jaula de la UE, y el cambio puede afectar al precio de los huevos.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "De dónde viene. En 2021, una iniciativa ciudadana europea con unos 1,4 millones de firmas pidió acabar con las jaulas, y la Comisión prometió una ley que no llegó. En noviembre, el Tribunal General de la UE le obligó a fijar un calendario, según Euronews.",
+          "Qué se espera. Según Moncloa.com, esta primera propuesta solo afectaría a las gallinas ponedoras. Según la estrategia ganadera que la Comisión presentó en verano, las normas para los cerdos llegarían en 2027.",
+          "España. Casi el 60% de las gallinas ponedoras españolas viven en jaulas, unos 47 millones de plazas, según NeXus Avicultura. Infobae calcula que la adaptación costaría al sector unos 2.300 millones de euros.",
+          "Los dos lados. La coalición de organizaciones de bienestar animal End the Cage Age considera que la transición filtrada es demasiado larga y pide más ambición, según Just Food. Desde el sector se advierte del coste de adaptar las granjas y de su posible efecto en el precio de los huevos, según Infobae."
+        ],
+        "claves": [
+          "Solo gallinas, por ahora",
+          "Transición de unos 12 años",
+          "España, casi el 60% en jaula"
+        ],
+        "ahora": "El texto definitivo y su plazo de aplicación."
+      },
+      "fuentes": [
+        {
+          "nombre": "Just Food (en inglés): la reunión del 9 de diciembre",
+          "url": "https://www.just-food.com/newsletters/eu-pushes-ahead-with-plan-to-ban-caged-hen-egg-farming"
+        },
+        {
+          "nombre": "Euronews: la sentencia que obliga a fijar fecha",
+          "url": "https://es.euronews.com/2026/11/25/tribunal-de-la-ue-obliga-a-la-comision-a-fijar-fecha-para-prohibir-las-jaulas-en-granjas"
+        },
+        {
+          "nombre": "Moncloa.com: qué se espera de la propuesta",
+          "url": "https://www.moncloa.com/2026/11/28/tjue-jaulas-granjas-ue-calendario-3476738/"
+        },
+        {
+          "nombre": "Ecoticias: el calendario de la estrategia ganadera",
+          "url": "https://www.ecoticias.com/naturaleza/la-union-europea-presenta-la-mayor-transformacion-de-la-ganaderia-hasta-2040"
+        },
+        {
+          "nombre": "NeXus Avicultura: cuántas gallinas viven en jaula en España",
+          "url": "https://nexusavicultura.com/quien-pagara-el-fin-de-las-jaulas-el-ieep-mira-a-la-pac-2028-2034-y-pone-a-espana-en-el-centro-del-tablero/"
+        },
+        {
+          "nombre": "Infobae: el coste para España",
+          "url": "https://www.infobae.com/espana/2026/11/23/adios-a-las-gallinas-enjauladas-la-nueva-norma-europea-costara-2300-m-a-espana-y-amenaza-con-disparar-el-precio-de-los-huevos/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-09-jaula.svg"
+    },
+    {
+      "seccion": "sociedad",
+      "titulo": "Los médicos de Madrid inician hoy un nuevo bloque de huelga",
+      "partidos": [
+        "pp"
+      ],
+      "resumen": "Los médicos de la sanidad pública madrileña empiezan hoy otro bloque de huelga, el último de los cuatro convocados desde octubre. Reclaman a la Comunidad de Madrid, gobernada por el PP, una nueva carrera profesional, guardias voluntarias y mejores sueldos.",
+      "porque": "Puede retrasar consultas y operaciones no urgentes en hospitales y centros de salud de Madrid.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Quién la convoca. El comité de huelga, formado por varios sindicatos médicos, entre ellos Amyts. Una consulta a 1.299 facultativos dio un 53,1% a favor de los paros.",
+          "Qué piden. Un nuevo modelo de carrera profesional, que las guardias sean voluntarias, mejores retribuciones y agendas con un número máximo de pacientes en atención primaria.",
+          "Las dos versiones. Los sindicatos acusan a la Consejería de Sanidad de no negociar desde julio. ephemeral no ha encontrado una respuesta pública reciente de la Consejería a la convocatoria.",
+          "Servicios mínimos. En las huelgas sanitarias, la Comunidad fija unos servicios mínimos para garantizar las urgencias y la atención imprescindible.",
+          "No es la única. Los docentes madrileños cumplen su novena semana de huelga, según EFE."
+        ],
+        "claves": [
+          "Cuarto bloque",
+          "53,1% a favor",
+          "Guardias y carrera profesional"
+        ],
+        "ahora": "El seguimiento de la huelga y si hay negociación."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): los temas del miércoles",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/08/temas-del-dia-de-efe-espana-del-miercoles-9-de-diciembre-de-2026/"
+        },
+        {
+          "nombre": "elDiario.es: el calendario de la huelga en Madrid",
+          "url": "https://www.eldiario.es/1_cf45f3"
+        },
+        {
+          "nombre": "Qué!: la consulta a los médicos",
+          "url": "https://www.que.es/2026/10/14/huelga-medicos-madrid-otono/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-09-medicos.svg"
+    },
+    {
+      "seccion": "ciencia",
+      "titulo": "Un «reloj» en el ADN revela la edad de las mariposas y cuánto tardan en cruzar el Sáhara",
+      "partidos": [],
+      "resumen": "Un equipo liderado desde Barcelona ha creado el primer reloj epigenético para mariposas: calcula la edad de un ejemplar con un error de unos cuatro días. Con él han estimado que la mariposa cardera podría cruzar unos 1.800 kilómetros del Sáhara en entre dos y ocho días.",
+      "porque": "Saber la edad de un insecto salvaje era casi imposible, y esto ayuda a entender sus migraciones, que dependen del clima.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Quién lo ha hecho. Investigadores del Institut Botànic de Barcelona (IBB-CSIC), el Museu de Ciències Naturals de Barcelona y la Universidad de Uppsala (Suecia). Lo publican en Proceedings of the Royal Society B.",
+          "Cómo funciona. El ADN tiene marcas químicas, llamadas metilación, que cambian con la edad. Con ayuda de un análisis estadístico encontraron 64 genes cuyas marcas permiten estimarla.",
+          "Las pruebas. Funcionó con 53 mariposas criadas en laboratorio y con 10 salvajes: cinco recién nacidas en Europa y cinco capturadas al sur del Sáhara.",
+          "La mariposa. La cardera (Vanessa cardui) vive unas cuatro semanas como adulta y migra miles de kilómetros entre Europa y África."
+        ],
+        "claves": [
+          "Error de unos cuatro días",
+          "64 genes",
+          "1.800 km en 2 a 8 días"
+        ],
+        "ahora": "Aplicarlo a otros insectos migratorios."
+      },
+      "fuentes": [
+        {
+          "nombre": "Ecoticias: el reloj de la mariposa cardera",
+          "url": "https://www.ecoticias.com/naturaleza/adn-mariposa-cardera-edad-tiempo-cruzar-sahara"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-09-mariposa.svg"
+    },
+    {
+      "seccion": "deportes",
+      "titulo": "El Barça gana 2-1 al Manchester City y hoy juegan Madrid, Atlético y Betis",
+      "partidos": [],
+      "resumen": "El Barcelona venció anoche 2-1 al Manchester City en la Liga de Campeones, con goles de Fermín López y Raphinha. Hoy juegan el Real Madrid en el campo del Arsenal, el Atlético en el del PSV y el Betis, en casa, contra el Como.",
+      "porque": "La victoria deja al Barça entre los primeros de la clasificación de la Champions, a dos jornadas del final de la fase de liga.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El partido. Fermín López abrió el marcador en el minuto 34. Erling Haaland empató en el 73 y Raphinha marcó el 2-1 cinco minutos después, a pase de Dani Olmo. En el descuento, un disparo del City dio en el palo.",
+          "La clasificación. El Barça suma 10 puntos y, según Líbero, se coloca líder tras la jornada del martes.",
+          "El resto del martes. El Villarreal ganó al Sabah azerí, según EFE.",
+          "Hoy. El Madrid de José Mourinho visita al Arsenal. El Betis recibe al Como de Cesc Fábregas: ambos tienen 12 puntos, tres menos que el Madrid. El Atlético juega en Eindhoven."
+        ],
+        "claves": [
+          "Barça 2-1 City",
+          "Fermín y Raphinha",
+          "Hoy, Arsenal-Madrid"
+        ],
+        "ahora": "Los resultados de los equipos españoles, mañana en ephemeral."
+      },
+      "fuentes": [
+        {
+          "nombre": "ESPN: Barcelona-Manchester City",
+          "url": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401915285"
+        },
+        {
+          "nombre": "T13: los goles del partido",
+          "url": "https://www.t13.cl/noticia/deportes13/goles-del-barcelona-vs-manchester-city-resumen-videos-resultado-vivo-del-partid-8-12-2026"
+        },
+        {
+          "nombre": "Líbero: la clasificación",
+          "url": "https://libero.pe/futbol-internacional/champions-league/2026/12/07/barcelona-vs-manchester-city-en-vivo-champions-league-2026-hoy-via-espn-disney-plus-movistar-plus-344883"
+        },
+        {
+          "nombre": "EFE (vía Infobae): la agenda deportiva",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/08/miercoles-9-de-diciembre-de-2026/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-09-marcador.svg"
+    }
+  ],
+  "bulo": {
+    "titulo": "Un vídeo muestra a miles de personas celebrando con banderas de España la victoria de la derecha el 29N",
+    "texto": "Falso. El vídeo, grabado en la plaza de Colón de Madrid, no es de 2026. Es del 10 de febrero de 2019, al final de una manifestación convocada por el PP y Ciudadanos. Ya circuló en 2020 y 2021 atribuido a otras protestas.",
+    "verificador": "Maldita.es",
+    "url": "https://maldita.es/desinfo/20261204/video-muestra-a-miles-de-personas-celebrando-la-victoria-de-la-derecha-solo-con-banderas-de-espana/",
+    "nota": "Los vídeos antiguos se reciclan con cada acontecimiento. Antes de compartir uno, busca una imagen del vídeo en Google Lens o en un buscador de imágenes para ver cuándo apareció por primera vez."
+  }
+}

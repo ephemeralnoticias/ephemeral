@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08",
+  "actualizado": "2026-12-09",
   "votacion": "2026-11-29T09:00:00+01:00",
   "porque": {
     "titulo": "Por qué votamos ahora",
@@ -866,6 +866,26 @@
     }
   },
   "diario": [
+    {
+      "fecha": "2026-12-09",
+      "titulo": "Negociación discreta PP-Vox y primera reunión de la gestora del PSOE",
+      "partidos": [
+        "pp",
+        "vox",
+        "psoe"
+      ],
+      "texto": "PP y Vox siguen negociando sin dar detalles públicos, según EFE. El Gobierno en funciones celebra su segundo Consejo de Ministros desde las elecciones, y la gestora del PSOE, presidida por Francina Armengol, se reúne por primera vez. Los diputados electos pueden acreditarse en el Congreso del 9 al 22 de diciembre.",
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): los temas del miércoles",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/08/temas-del-dia-de-efe-espana-del-miercoles-9-de-diciembre-de-2026/"
+        },
+        {
+          "nombre": "EFE (vía Infobae): hoy será noticia",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/08/hoy-sera-noticia-miercoles-9-de-diciembre/"
+        }
+      ]
+    },
     {
       "fecha": "2026-12-08",
       "titulo": "Primer pacto PP-Vox y 93 peticiones de Feijóo para el traspaso",

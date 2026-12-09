@@ -1,6 +1,19 @@
 {
   "ediciones": [
     {
+      "fecha": "2026-12-09",
+      "numero": 27,
+      "resumen": "La Fed, la negociación PP-Vox, la gestora del PSOE, el regreso de Puigdemont y la AfD",
+      "secciones": [
+        "espana",
+        "economia",
+        "internacional",
+        "sociedad",
+        "ciencia",
+        "deportes"
+      ]
+    },
+    {
       "fecha": "2026-12-08",
       "numero": 26,
       "resumen": "El primer pacto PP-Vox, las 93 peticiones de Feijóo, Tesla, AfD y el telescopio Roman",
