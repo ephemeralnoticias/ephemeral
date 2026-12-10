@@ -1,0 +1,309 @@
+{
+  "fecha": "2026-12-10",
+  "numero": 20,
+  "minutos": 10,
+  "titular": "El euro cae a 1,087 tras la subida de tipos de la Fed, el IBEX 35 apunta a una apertura a la baja y Wall Street cierra plano. Hoy, la inflación de EE. UU.",
+  "entradilla": "Las noticias económicas del día, explicadas desde cero. Pulsa «Abrir» en cada una para la versión larga, con un glosario y lo que significa para tu bolsillo.",
+  "dato": {
+    "cifra": "4,625%",
+    "frase": "Es el nivel en el que los responsables de la Fed sitúan, de media, los tipos de interés de EE. UU. a finales de 2027.",
+    "detalle": "Hoy están en el 4%-4,25%, así que esa previsión supone dos subidas más de 0,25 puntos el año que viene. Diez de los 18 responsables de la Fed las anticipan."
+  },
+  "noticias": [
+    {
+      "tema": "Divisas",
+      "titulo": "Euro-dólar: el euro baja a 1,087 tras la subida de tipos en EE. UU.",
+      "cifra": {
+        "valor": "1,0872",
+        "texto": "Dólares por euro, jueves por la mañana"
+      },
+      "resumen": "El euro cotiza esta mañana en torno a 1,0872 dólares, un 0,19% menos, según Estrategias de Inversión. Está cerca de sus niveles más bajos en 21 meses, después de que la Reserva Federal subiera los tipos y anticipara más subidas.",
+      "porque": "El euro-dólar decide cuánto pagamos por lo que se compra en dólares: petróleo, tecnología, viajes o suscripciones.",
+      "teAfecta": "Con el euro más débil, viajar a EE. UU., comprar en tiendas estadounidenses o pagar suscripciones en dólares sale más caro.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Por qué baja. Si los tipos de EE. UU. suben y se espera que sigan subiendo, ahorrar en dólares es más rentable, y el dinero se mueve hacia esa moneda.",
+          "En el año. El euro ha perdido más de un 7% frente al dólar en 2026, según Investing.com. Su mínimo de las últimas 52 semanas está en 1,0790.",
+          "Lo que viene. Hoy se publican la inflación de Alemania y la de EE. UU. El Banco Central Europeo (BCE) decide el 17 de diciembre."
+        ],
+        "claves": [
+          "1,0872 dólares",
+          "−7% en el año",
+          "BCE: 17 de diciembre"
+        ],
+        "glosario": [
+          {
+            "termino": "Tipo de cambio",
+            "definicion": "Cuántas unidades de una moneda hacen falta para comprar otra. 1,0872 significa que un euro vale 1,0872 dólares."
+          },
+          {
+            "termino": "Divergencia monetaria",
+            "definicion": "Cuando dos bancos centrales van en direcciones distintas: uno sube tipos y el otro no. Suele mover con fuerza el tipo de cambio."
+          }
+        ],
+        "ahora": "La reacción del euro al dato de inflación de EE. UU., a las 14:30."
+      },
+      "fuentes": [
+        {
+          "nombre": "Estrategias de Inversión: la bolsa en directo",
+          "url": "https://www.estrategiasdeinversion.com/actualidad/la-bolsa-hoy-en-directo/10-12-2026"
+        },
+        {
+          "nombre": "Investing.com: la bolsa hoy",
+          "url": "https://es.investing.com/news/stock-market-news/la-bolsa-hoy-ibex-35-euro-dolar-ipc-de-eeuu-bitcoin-y-bancos-centrales-3960119"
+        }
+      ]
+    },
+    {
+      "tema": "Bolsa española",
+      "titulo": "El IBEX 35 apunta a una apertura a la baja tras la Fed",
+      "cifra": {
+        "valor": "19.467,2",
+        "texto": "Puntos al cierre del miércoles (+0,35%)"
+      },
+      "resumen": "El IBEX 35 cerró ayer con una subida del 0,35%, en 19.467,2 puntos, según Investing.com. Esta mañana, antes de la apertura, sus futuros bajaban un 0,21%, hasta los 19.470 puntos, después de que la Fed subiera los tipos.",
+      "porque": "El IBEX 35 resume cómo les va en bolsa a las 35 mayores empresas españolas.",
+      "teAfecta": "Si tienes un fondo indexado al IBEX 35 o un plan de pensiones con acciones españolas, su valor sube y baja con él.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "En el año. El índice gana un 12,48% en 2026, aunque ha caído un 1,39% en el último mes, según Investing.com.",
+          "Revisión del índice. El comité técnico que decide qué empresas forman el IBEX 35 celebra hoy su última reunión del año. Investing.com cita a Técnicas Reunidas como única candidata a sustituir a Acciona Energía, aunque su tamaño en bolsa lo pone difícil.",
+          "Europa. Los futuros del Euro Stoxx 50 bajaban un 0,34% y los del DAX alemán, un 0,43%."
+        ],
+        "claves": [
+          "19.467,2 puntos",
+          "+12,48% en el año",
+          "Revisión del índice, hoy"
+        ],
+        "glosario": [
+          {
+            "termino": "Futuros",
+            "definicion": "Contratos que apuestan por el precio de un índice en el futuro. Antes de abrir la bolsa, sirven para anticipar cómo empezará la sesión."
+          },
+          {
+            "termino": "Comité Asesor Técnico",
+            "definicion": "El grupo de expertos que revisa dos veces al año, en junio y diciembre, qué 35 empresas forman el IBEX 35."
+          }
+        ],
+        "ahora": "Si hay cambios en la composición del IBEX 35, anunciados hoy."
+      },
+      "fuentes": [
+        {
+          "nombre": "Investing.com: la bolsa hoy",
+          "url": "https://es.investing.com/news/stock-market-news/la-bolsa-hoy-ibex-35-euro-dolar-ipc-de-eeuu-bitcoin-y-bancos-centrales-3960119"
+        },
+        {
+          "nombre": "Estrategias de Inversión: la bolsa en directo",
+          "url": "https://www.estrategiasdeinversion.com/actualidad/la-bolsa-hoy-en-directo/10-12-2026"
+        },
+        {
+          "nombre": "EFE (vía Infobae): los temas del jueves",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/09/temas-del-dia-de-efe-espana-del-jueves-10-de-diciembre-de-2026/"
+        }
+      ]
+    },
+    {
+      "tema": "Wall Street",
+      "titulo": "Wall Street cierra plano tras un día de vaivenes por la Fed",
+      "cifra": {
+        "valor": "+0,16%",
+        "texto": "Variación del Nasdaq el miércoles"
+      },
+      "resumen": "Las bolsas de EE. UU. cerraron ayer casi sin cambios tras la subida de tipos: el Dow Jones cayó un 0,01%, hasta 50.735,17 puntos; el S&P 500 subió un 0,01%, hasta 7.258,07, y el Nasdaq, un 0,16%, hasta 24.063,38.",
+      "porque": "Lo que pasa en Wall Street suele marcar el tono de las bolsas del resto del mundo al día siguiente.",
+      "teAfecta": "Muchos fondos indexados y planes de pensiones invierten en el S&P 500, el índice de las 500 mayores empresas de EE. UU.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Un día movido. Tras el anuncio de la Fed, el S&P 500 llegó a caer un 1,4% y el Nasdaq un 1,5%, y el Dow Jones perdió cerca de 600 puntos, según CNBC. Al final recuperaron casi todo.",
+          "Quién tiró. Los fabricantes de chips, como Micron y Nvidia, ayudaron a cerrar en positivo, según Mi Bolsillo.",
+          "El miedo. El índice VIX, que mide la volatilidad esperada, subió un 5,22%, hasta 22,97, según Investing.com."
+        ],
+        "claves": [
+          "Dow Jones: 50.735,17",
+          "S&P 500: 7.258,07",
+          "Nasdaq: 24.063,38"
+        ],
+        "glosario": [
+          {
+            "termino": "VIX",
+            "definicion": "El llamado «índice del miedo». Mide cuánto esperan los inversores que se mueva la bolsa de EE. UU. Cuanto más alto, más nerviosismo."
+          },
+          {
+            "termino": "S&P 500",
+            "definicion": "Índice de las 500 mayores empresas cotizadas de EE. UU. Es la referencia más usada para medir su bolsa."
+          }
+        ],
+        "ahora": "La reacción al dato de inflación de hoy."
+      },
+      "fuentes": [
+        {
+          "nombre": "Bolsamanía: Wall Street tras la Fed",
+          "url": "https://www.bolsamania.com/noticias/mercados/wall-street-9-diciembre-2026-fed-nvidia-ia--24419890.html"
+        },
+        {
+          "nombre": "El Financiero: el cierre del miércoles",
+          "url": "https://www.elfinanciero.com.mx/mercados/2026/12/09/wall-street-abre-casi-plano-en-dia-de-la-fed-bmv-baja-010/"
+        },
+        {
+          "nombre": "CNBC (en inglés): la sesión en Wall Street",
+          "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+        },
+        {
+          "nombre": "Mi Bolsillo: Micron y Nvidia",
+          "url": "https://www.mibolsillo.com/noticias/wall-street-cierra-con-tendencia-mixta-tras-el-alza-de-tasas-de-la-fed-y-el-repunte-de-los-semiconductores-20261209-0033.html"
+        },
+        {
+          "nombre": "Investing.com: la bolsa hoy",
+          "url": "https://es.investing.com/news/stock-market-news/la-bolsa-hoy-ibex-35-euro-dolar-ipc-de-eeuu-bitcoin-y-bancos-centrales-3960119"
+        }
+      ]
+    },
+    {
+      "tema": "Bancos centrales",
+      "titulo": "La Fed sube los tipos al 4%-4,25%: qué significa y qué viene en 2027",
+      "cifra": {
+        "valor": "4%-4,25%",
+        "texto": "Nuevo rango de tipos de interés en EE. UU."
+      },
+      "resumen": "La Reserva Federal subió ayer los tipos 0,25 puntos, por unanimidad, hasta el 4%-4,25%. Es la segunda subida del año y sus previsiones apuntan a otras dos en 2027.",
+      "porque": "Los tipos de la Fed influyen en el coste del dinero en todo el mundo, en el dólar y en las bolsas.",
+      "teAfecta": "Si la Fed sigue subiendo, el dólar se fortalece y el BCE tiene menos margen para bajar tipos, lo que puede mantener caras las hipotecas variables en España.",
+      "minutosMas": 3,
+      "detalle": {
+        "parrafos": [
+          "La decisión. Los 12 miembros con voto del comité apoyaron la subida. Es el nivel más alto desde octubre de 2025, según Finect.",
+          "Lo que viene. En el «gráfico de puntos», 10 de los 18 responsables prevén dos subidas más en 2027. La previsión mediana sitúa los tipos en el 4,625% a finales de ese año.",
+          "Por qué. Warsh describió la inflación como demasiado alta. Subir tipos encarece préstamos e hipotecas, enfría el consumo y ayuda a frenar los precios, a costa de crecer menos.",
+          "El gráfico se queda. Warsh dijo que la Fed seguirá publicando su gráfico de puntos hasta que termine una revisión de cómo comunica sus previsiones, prevista para 2027."
+        ],
+        "claves": [
+          "+0,25 puntos",
+          "12 votos a 0",
+          "Dos subidas más en 2027"
+        ],
+        "glosario": [
+          {
+            "termino": "Tipos de interés",
+            "definicion": "El precio del dinero: lo que cuesta pedir prestado y lo que se gana por ahorrar."
+          },
+          {
+            "termino": "Gráfico de puntos",
+            "definicion": "Un gráfico en el que cada responsable de la Fed marca dónde cree que estarán los tipos en los próximos años."
+          },
+          {
+            "termino": "Mediana",
+            "definicion": "El valor que queda en el centro cuando se ordenan todas las previsiones de menor a mayor."
+          }
+        ],
+        "ahora": "El dato de inflación de hoy, que dirá si las subidas previstas se mantienen."
+      },
+      "fuentes": [
+        {
+          "nombre": "Finect: la Fed sube y prevé dos subidas más",
+          "url": "https://www.finect.com/usuario/davidcarmona/articulos/reunion-fed-diciembre-2026-tipos-de-interes"
+        },
+        {
+          "nombre": "Tu Plan de Bolsa: el gráfico de puntos",
+          "url": "https://www.tuplanabolsaytrading.com/tipos-interes-eeuu-suben-fed/"
+        },
+        {
+          "nombre": "Bloomingbit (en inglés): lo que dijo Warsh",
+          "url": "https://en.bloomingbit.io/feed/news/126293"
+        },
+        {
+          "nombre": "FinScans: la Fed y el dólar",
+          "url": "https://finscans.com/es/news/2026/12/09/la-fed-sube-los-tipos-al-425-mientras-warsh-senala-un"
+        }
+      ]
+    },
+    {
+      "tema": "Inflación",
+      "titulo": "EE. UU. publica hoy su inflación de noviembre: se espera un 3,7%",
+      "cifra": {
+        "valor": "3,7%",
+        "texto": "Inflación anual prevista en EE. UU."
+      },
+      "resumen": "La Oficina de Estadísticas Laborales de EE. UU. publica a las 14:30 (hora española) el índice de precios de consumo (IPC) de noviembre. Los analistas esperan una inflación anual del 3,7%, según Investing.com.",
+      "porque": "Es el primer dato importante tras la subida de tipos, y dirá si la Fed tendrá que seguir subiéndolos.",
+      "teAfecta": "Una inflación alta en EE. UU. empuja al dólar al alza y puede encarecer lo que se paga en dólares, como el petróleo.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Qué se espera. Un 3,7% anual y una subida mensual del 0,2% en la inflación subyacente, que excluye la energía y los alimentos frescos.",
+          "Los escenarios. Si sale más alta, reforzará las subidas que anticipa la Fed para 2027. Si sale más baja, se volverá a hablar de una pausa en enero.",
+          "Otros bancos centrales. Hoy el Banco Nacional Suizo mantendría sus tipos en el 0% y el Banco de Canadá podría subirlos del 2,5% al 2,75%."
+        ],
+        "claves": [
+          "14:30, el dato",
+          "Previsión: 3,7%",
+          "Canadá y Suiza, hoy"
+        ],
+        "glosario": [
+          {
+            "termino": "IPC",
+            "definicion": "Índice de precios de consumo. Mide cuánto suben los precios de una cesta de productos que compran los hogares."
+          },
+          {
+            "termino": "Inflación subyacente",
+            "definicion": "La inflación sin contar la energía y los alimentos frescos, que suben y bajan mucho. Sirve para ver la tendencia de fondo."
+          }
+        ],
+        "ahora": "El dato, a las 14:30."
+      },
+      "fuentes": [
+        {
+          "nombre": "Investing.com: la bolsa hoy",
+          "url": "https://es.investing.com/news/stock-market-news/la-bolsa-hoy-ibex-35-euro-dolar-ipc-de-eeuu-bitcoin-y-bancos-centrales-3960119"
+        }
+      ]
+    },
+    {
+      "tema": "Materias primas",
+      "titulo": "El oro cae tras la Fed y el Bitcoin sigue un 44% por debajo de enero",
+      "cifra": {
+        "valor": "−1,42%",
+        "texto": "Caída del oro esta mañana"
+      },
+      "resumen": "El oro baja esta mañana más de un 1%, hasta unos 3.779 dólares la onza, tras marcar ayer su máximo de tres semanas. El Bitcoin sube un 0,81%, hasta unos 48.518 dólares, pero pierde más de un 44% en el año. El barril de Brent está en torno a 89,8 dólares.",
+      "porque": "El oro y el Bitcoin compiten con el dólar como refugio, y suelen sufrir cuando suben los tipos.",
+      "teAfecta": "El precio del petróleo se traslada a la gasolina, y el del oro y el Bitcoin afecta a quien invierte en ellos.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "El oro. Unos 3.779 dólares la onza, un 1,42% menos, según Estrategias de Inversión. Los tipos altos lo perjudican, porque el oro no paga intereses.",
+          "El Bitcoin. Unos 48.518 dólares. Ha perdido más de un 44% en 2026, en parte por el temor a que la computación cuántica y la IA puedan romper el cifrado de las cadenas de bloques, según Investing.com.",
+          "El petróleo. El Brent sube un 0,14%, hasta 89,83 dólares, pero cae un 3,34% en la semana. Las reservas estratégicas de petróleo de EE. UU. están en su nivel más bajo desde 1982."
+        ],
+        "claves": [
+          "Oro: 3.779 $",
+          "Bitcoin: 48.518 $",
+          "Brent: 89,83 $"
+        ],
+        "glosario": [
+          {
+            "termino": "Activo refugio",
+            "definicion": "Una inversión a la que se acude en momentos de miedo, como el oro, porque se espera que conserve su valor."
+          },
+          {
+            "termino": "Reservas estratégicas",
+            "definicion": "El petróleo que guarda un Estado para usarlo en emergencias, como cortes de suministro."
+          }
+        ],
+        "ahora": "Cómo reaccionan oro y Bitcoin a la inflación de EE. UU."
+      },
+      "fuentes": [
+        {
+          "nombre": "Estrategias de Inversión: la bolsa en directo",
+          "url": "https://www.estrategiasdeinversion.com/actualidad/la-bolsa-hoy-en-directo/10-12-2026"
+        },
+        {
+          "nombre": "Investing.com: la bolsa hoy",
+          "url": "https://es.investing.com/news/stock-market-news/la-bolsa-hoy-ibex-35-euro-dolar-ipc-de-eeuu-bitcoin-y-bancos-centrales-3960119"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,431 @@
+{
+  "fecha": "2026-12-10",
+  "numero": 28,
+  "minutos": 6,
+  "titular": "Los recursos de Vox contra el voto exterior frenan la acreditación de los diputados. La Fed sube los tipos y anticipa dos subidas más en 2027.",
+  "entradilla": "Hoy, el parón en la entrega de credenciales a los diputados, el informe sobre la caja negra del Alvia de Adamuz y la subida de tipos en EE. UU. Además, el dato de inflación estadounidense, la amenaza de Washington a Irán, la entrega de los Nobel, el récord de consumo de tranquilizantes, la elección del nuevo director de la RAE y la noche europea del Madrid.",
+  "dato": {
+    "seccion": "sociedad",
+    "cifra": "20,7%",
+    "frase": "Es el porcentaje de mujeres de 35 a 64 años que tomaron hipnosedantes, como somníferos o ansiolíticos, en el último año, según la encuesta EDADES 2026.",
+    "detalle": "Es decir, una de cada cinco. El 11,2% los toma a diario. El consumo de estos fármacos ha alcanzado su máximo histórico en España, según el Plan Nacional sobre Drogas."
+  },
+  "noticias": [
+    {
+      "seccion": "espana",
+      "titulo": "Los recursos de Vox contra el voto exterior frenan la acreditación de los diputados",
+      "partidos": [
+        "vox",
+        "psoe",
+        "pp"
+      ],
+      "resumen": "El Congreso suspendió ayer la entrega de credenciales a los diputados elegidos el 29N. Vox ha recurrido en todas las juntas electorales provinciales el voto de los españoles que viven en el extranjero, que según el partido creció de forma «desproporcionada» a favor del PSOE. Algunas juntas ya han rechazado los recursos.",
+      "porque": "Sin credencial, un diputado no puede acreditarse, y los recursos podrían afectar al calendario para constituir las nuevas Cortes, previsto para el 23 de diciembre.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Qué es el voto CERA. Es el de los españoles inscritos en el Censo Electoral de Residentes Ausentes, es decir, los que viven fuera de España.",
+          "Qué ha pasado. Los recursos paralizaron la proclamación de los electos en las provincias, según fuentes de la Junta Electoral Central citadas por EFE. Sin proclamación no hay credencial, el documento que el diputado presenta en el Congreso.",
+          "Los primeros rechazos. La Junta Electoral de A Coruña desestimó el recurso por unanimidad, según The Objective, y otras juntas también lo han hecho. Según RTVC, el Congreso retomará la entrega de credenciales tras esos rechazos. Moncloa.com apunta a que la Junta Electoral Central resolverá el viernes o el lunes, y después Vox aún podría acudir al Supremo y al Constitucional.",
+          "Las posiciones. Vox sostiene que sus recursos no impiden que las Cortes se constituyan el 23 de diciembre. El Gobierno en funciones califica de «irresponsabilidad» que se cuestione el resultado, según RTVC."
+        ],
+        "claves": [
+          "Credenciales en pausa",
+          "Recurso al voto exterior",
+          "Cortes, previstas el 23"
+        ],
+        "ahora": "La decisión de la Junta Electoral Central sobre los recursos."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): Vox recurre el voto exterior",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/09/vox-recurre-el-voto-exterior-y-paraliza-la-entrega-de-credenciales-de-los-diputados/"
+        },
+        {
+          "nombre": "RTVC: el Congreso retomará la entrega",
+          "url": "https://rtvc.es/congreso-credenciales-recursos-vox-9-diciembre-2026/"
+        },
+        {
+          "nombre": "infoLibre: la suspensión",
+          "url": "https://www.infolibre.es/politica/congreso-suspende-entrega-credenciales-diputados-recursos-vox-voto-cera_1_2242204.html"
+        },
+        {
+          "nombre": "The Objective: A Coruña rechaza el recurso",
+          "url": "https://theobjective.com/espana/politica/2026-12-09/recursos-vox-paralizan-entrega-credenciales/"
+        },
+        {
+          "nombre": "Moncloa.com: el calendario del 23D",
+          "url": "https://www.moncloa.com/2026/12/09/voto-cera-congreso-credenciales-23d-3483927"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-10-credencial.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "La caja negra del Alvia de Adamuz concluye que el maquinista no pudo evitar el choque",
+      "partidos": [],
+      "resumen": "El tren Alvia que chocó con un Iryo en Adamuz (Córdoba) el 18 de enero no tenía distancia suficiente para frenar, según un informe técnico de Renfe y Actren al que ha tenido acceso Europa Press. El accidente causó 46 muertos y más de 150 heridos.",
+      "porque": "Es uno de los peores accidentes ferroviarios de la historia de España, y el informe descarta que el tren o su conducción contribuyeran al choque.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Qué dice el informe. El Alvia circulaba a 216,79 km/h en un tramo limitado a 250. El freno de emergencia se activó a 251 metros del punto del impacto, y el manual de conducción calcula que para parar desde 160 km/h hacen falta hasta 1.000 metros. Conclusión: «la detención del tren no era posible».",
+          "Sin fallos del tren. Los técnicos no identifican «ninguna causa ni factor contribuyente» atribuible al tren ni a su conducción.",
+          "Qué pasó antes. Según la Comisión de Investigación de Accidentes Ferroviarios (CIAF), el Iryo descarriló primero e invadió la vía contigua, en el tramo donde se localizó una fractura del carril. Entre el descarrilamiento y el choque pasaron 15 segundos.",
+          "Quién lo firma. Es un informe de Renfe, la empresa del Alvia, y de Actren. La investigación oficial de la CIAF y la causa judicial siguen abiertas."
+        ],
+        "claves": [
+          "216,79 km/h",
+          "251 metros para frenar",
+          "46 víctimas mortales"
+        ],
+        "ahora": "El informe final de la CIAF y el avance de la causa judicial."
+      },
+      "fuentes": [
+        {
+          "nombre": "Infobae: el informe de la caja negra",
+          "url": "https://www.infobae.com/espana/2026/12/09/la-caja-negra-del-tren-de-renfe-accidentado-en-adamuz-verifica-que-el-maquinista-no-pudo-evitar-el-choque-la-circulacion-fue-normal-hasta-430-segundos-antes-del-impacto/"
+        },
+        {
+          "nombre": "Cordópolis: «la detención del tren no era posible»",
+          "url": "https://cordopolis.eldiario.es/cordoba-hoy/tribunales/caja-negra-alvia-accidente-adamuz-confirma-detencion-tren-no-posible_1_13725668.html"
+        },
+        {
+          "nombre": "Herqles: los datos del freno",
+          "url": "https://herqles.com/2026/12/09/caja-negra-alvia-adamuz-descarta-fallos/"
+        },
+        {
+          "nombre": "Ara: la CIAF y la fractura del carril",
+          "url": "https://es.ara.cat/sociedad/cajas-negras-revelan-descarrilamiento-choque-trenes-adamuz-pasaron-quince-segundos_1_5674528.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-10-vias.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "La Fed sube los tipos al 4%-4,25% y anticipa dos subidas más en 2027",
+      "partidos": [],
+      "resumen": "La Reserva Federal de EE. UU. subió ayer los tipos de interés 0,25 puntos, por unanimidad, hasta el 4%-4,25%, su nivel más alto desde octubre de 2025. Sus previsiones apuntan a otras dos subidas el año que viene. Trump había pedido bajarlos.",
+      "porque": "La Fed marca el coste del dinero en la mayor economía del mundo, y sus decisiones mueven el dólar, las bolsas y las hipotecas también fuera de EE. UU.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "La decisión. Los 12 miembros con voto del comité apoyaron la subida, la segunda del año tras la de septiembre.",
+          "Lo que viene. En el «gráfico de puntos», donde cada responsable de la Fed indica dónde ve los tipos en el futuro, 10 de los 18 prevén dos subidas más en 2027. La previsión mediana sitúa los tipos en torno al 4,625% a finales del año que viene.",
+          "Lo que dijo Warsh. El presidente de la Fed describió la inflación como demasiado alta y aseguró que la decisión no era un mensaje al presidente Trump, que reclama bajadas.",
+          "La reacción. Las bolsas de EE. UU. llegaron a caer más de un 1% tras el anuncio, pero cerraron casi planas, según CNBC."
+        ],
+        "claves": [
+          "+0,25 puntos",
+          "Unanimidad: 12-0",
+          "Dos subidas más en 2027"
+        ],
+        "ahora": "El dato de inflación de EE. UU., que se publica hoy."
+      },
+      "fuentes": [
+        {
+          "nombre": "Finect: la Fed sube y prevé dos subidas más",
+          "url": "https://www.finect.com/usuario/davidcarmona/articulos/reunion-fed-diciembre-2026-tipos-de-interes"
+        },
+        {
+          "nombre": "Tu Plan de Bolsa: el gráfico de puntos",
+          "url": "https://www.tuplanabolsaytrading.com/tipos-interes-eeuu-suben-fed/"
+        },
+        {
+          "nombre": "Bloomingbit (en inglés): lo que dijo Warsh",
+          "url": "https://en.bloomingbit.io/feed/news/126293"
+        },
+        {
+          "nombre": "ByteWire (en inglés): la reacción de la Casa Blanca",
+          "url": "https://bytewire.news/fed-raises-rates-to-4-4-25-signals-steeper-2027-path/"
+        },
+        {
+          "nombre": "CNBC (en inglés): la sesión en Wall Street",
+          "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-10-escalones.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "EE. UU. publica hoy su inflación, con el euro cerca de mínimos de 21 meses",
+      "partidos": [],
+      "resumen": "Estados Unidos publica a las 14:30 (hora española) su dato de inflación de noviembre, y los analistas esperan un 3,7%, según Investing.com. Mientras, el euro cotiza en torno a 1,087 dólares, cerca de sus niveles más bajos en 21 meses.",
+      "porque": "Después de la subida de tipos de ayer, este dato dirá si la Fed tendrá que seguir subiéndolos, y eso afecta al dólar y al euro.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Qué se espera. Una inflación anual del 3,7%. Si sale más alta, reforzaría el camino de subidas que anticipa la Fed; si sale más baja, se volvería a hablar de una pausa en enero.",
+          "El euro. Cotiza en torno a 1,0872 dólares, según Estrategias de Inversión, y en lo que va de año ha perdido más de un 7% frente al dólar. Influye que la Fed sube tipos mientras el mercado espera que el Banco Central Europeo (BCE) suavice su tono.",
+          "Más bancos centrales. Hoy deciden el Banco Nacional Suizo, que mantendría sus tipos en el 0%, y el Banco de Canadá, que podría subirlos al 2,75%. El BCE se reúne el 17 de diciembre."
+        ],
+        "claves": [
+          "IPC de EE. UU., 14:30",
+          "Previsión: 3,7%",
+          "Euro: 1,087 dólares"
+        ],
+        "ahora": "El dato y la reacción de los mercados."
+      },
+      "fuentes": [
+        {
+          "nombre": "Investing.com: la agenda del jueves",
+          "url": "https://es.investing.com/news/stock-market-news/la-bolsa-hoy-ibex-35-euro-dolar-ipc-de-eeuu-bitcoin-y-bancos-centrales-3960119"
+        },
+        {
+          "nombre": "Estrategias de Inversión: la bolsa en directo",
+          "url": "https://www.estrategiasdeinversion.com/actualidad/la-bolsa-hoy-en-directo/10-12-2026"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-10-precios.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "EE. UU. amenaza a Irán con una «respuesta devastadora» y endurece las sanciones a su petróleo",
+      "partidos": [],
+      "resumen": "El secretario del Tesoro de EE. UU., Scott Bessent, advirtió el martes de que Irán recibirá una «respuesta devastadora» si ataca a fuerzas estadounidenses o a sus aliados. Washington ha sancionado una nueva red que, según el Tesoro, transportaba petróleo vinculado a la Guardia Revolucionaria iraní.",
+      "porque": "La presión sobre el petróleo iraní forma parte del conflicto entre EE. UU. e Irán, que influye en el precio de la energía en todo el mundo.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Lo que dijo. Bessent comparó a Irán con un animal «acorralado y gravemente herido» y, por tanto, peligroso. No precisó qué forma tendría la respuesta.",
+          "Las sanciones. La red incluye empresas en Moldavia, Hong Kong y el Reino Unido, según el Tesoro. Bessent también aseguró que Irán perderá la totalidad de sus ingresos petroleros a finales de diciembre.",
+          "La estrategia. Desde agosto, EE. UU. aplica una campaña de aislamiento económico contra Irán, con más de 280 personas y empresas sancionadas, según su balance de los primeros 100 días. También mantiene un bloqueo naval de los puertos iraníes.",
+          "La otra parte. ephemeral no ha encontrado una respuesta oficial de Irán a estas declaraciones."
+        ],
+        "claves": [
+          "«Respuesta devastadora»",
+          "Nuevas sanciones",
+          "Bloqueo naval"
+        ],
+        "ahora": "La reacción de Teherán."
+      },
+      "fuentes": [
+        {
+          "nombre": "Euronews: la amenaza de Bessent",
+          "url": "https://es.euronews.com/2026/12/08/eeuu-amenaza-a-iran-con-una-respuesta-devastadora"
+        },
+        {
+          "nombre": "France 24: las palabras del secretario del Tesoro",
+          "url": "https://www.france24.com/es/minuto-a-minuto/20261208-el-secretario-del-tesoro-amenaza-a-ir%C3%A1n-con-una-respuesta-devastadora-si-ataca-a-eeuu-o-a-sus-aliados"
+        },
+        {
+          "nombre": "Infobae: la operación contra Irán",
+          "url": "https://infobae.com/america/mundo/2026/12/08/bessent-advirtio-a-iran-con-una-respuesta-devastadora-si-ataca-a-fuerzas-de-estados-unidos-o-a-sus-aliados"
+        },
+        {
+          "nombre": "La Noticia: el bloqueo naval",
+          "url": "https://lanoticia.com.pe/ee-uu-amenaza-con-respuesta-devastadora-si-iran-los-ataca"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-10-barril.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "La jueza sudafricana Navi Pillay recibe hoy en Oslo el Nobel de la Paz",
+      "partidos": [],
+      "resumen": "Navanethem «Navi» Pillay, jurista sudafricana de 85 años, recoge hoy a las 13:00 (hora española) el Premio Nobel de la Paz en el Ayuntamiento de Oslo. El comité noruego se lo concedió «por sus esfuerzos para promover la paz y el derecho internacional».",
+      "porque": "El presidente del comité noruego lo definió como «un mensaje dirigido a quienes atacan y socavan el sistema internacional y sus instituciones».",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Quién es. Luchó contra el apartheid como abogada en Sudáfrica, fue jueza del tribunal internacional que juzgó el genocidio de Ruanda y de la Corte Penal Internacional, y Alta Comisionada de la ONU para los Derechos Humanos entre 2008 y 2014.",
+          "Por qué se lo dieron. El comité destacó su papel para que los crímenes de guerra, los de lesa humanidad y el genocidio se juzguen, y para exigir responsabilidades a los Estados y sus líderes.",
+          "Un cargo discutido. Presidió la comisión de investigación de la ONU que concluyó que Israel cometía genocidio en Gaza. Israel rechaza esa conclusión y acusa a la comisión de parcialidad.",
+          "La ceremonia. Se celebra cada 10 de diciembre, aniversario de la muerte de Alfred Nobel. Este año se cumplen 125 de la primera entrega."
+        ],
+        "claves": [
+          "Oslo, 13:00",
+          "85 años",
+          "Derecho internacional"
+        ],
+        "ahora": "Su discurso de aceptación."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): la agenda internacional",
+          "url": "https://www.infobae.com/america/agencias/2026/12/10/jueves-10-de-diciembre-de-2026-0200-gmt/"
+        },
+        {
+          "nombre": "Noticias ONU: quién es Navi Pillay",
+          "url": "https://news.un.org/es/story/2026/10/1542031"
+        },
+        {
+          "nombre": "Vatican News: el anuncio del premio",
+          "url": "https://www.vaticannews.va/es/mundo/news/2026-10/el-premio-nobel-de-la-paz-de-2026-para-lnavanethem-pillay.html"
+        },
+        {
+          "nombre": "Infobae: los motivos del comité",
+          "url": "https://www.infobae.com/america/mundo/2026/10/09/en-vivo-el-comite-noruego-del-nobel-anuncia-al-ganador-del-premio-nobel-de-la-paz-2026/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-10-medalla.svg"
+    },
+    {
+      "seccion": "sociedad",
+      "titulo": "El consumo de tranquilizantes y somníferos alcanza su máximo histórico en España",
+      "partidos": [],
+      "resumen": "El consumo de hipnosedantes, fármacos como los somníferos y los ansiolíticos, está en su nivel más alto desde que hay registros, según la Encuesta sobre Alcohol y otras Drogas en España (EDADES) 2026. El perfil más habitual es una mujer de 49 años que vive sola y gana menos de 2.000 euros al mes.",
+      "porque": "Son medicamentos útiles con receta, pero un uso prolongado puede generar dependencia, y la encuesta muestra que su consumo se concentra en mujeres.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Las cifras. El 16,6% de las mujeres los ha tomado en el último año, frente al 10,1% de los hombres, según Público. Entre las mujeres de 35 a 64 años, la cifra sube al 20,7%, y el 11,2% los toma a diario, según EFE.",
+          "El perfil. Además de ser mujer, pesa estar separada, divorciada o viuda, vivir sola y tener ingresos bajos, según el Plan Nacional sobre Drogas.",
+          "Lo que baja. La encuesta muestra menos consumo de tabaco, alcohol y drogas ilegales.",
+          "La reacción. «Como sociedad deberíamos pensar qué está pasando con las mujeres de este país», dijo la ministra de Sanidad en funciones, Mónica García, al presentarla."
+        ],
+        "claves": [
+          "Máximo histórico",
+          "Mujer, 49 años",
+          "Menos tabaco y alcohol"
+        ],
+        "ahora": "Las medidas que proponga Sanidad."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): quién consume tranquilizantes",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/10/quien-consume-tranquilizantes-en-espana-mujer-49-anos-sola-y-con-ingresos-modestos/"
+        },
+        {
+          "nombre": "Público: las cifras por sexo",
+          "url": "https://www.publico.es/sociedad/sanidad/tranquilizantes-somniferos-cifras-muestran-sesgos-genero-consultas.html"
+        },
+        {
+          "nombre": "Headtopics: el resumen de la encuesta",
+          "url": "https://es.headtopics.com/news/edades-2026-menos-tabaco-y-alcohol-pero-m-ximos-90589795"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-10-pastillas.svg"
+    },
+    {
+      "seccion": "sociedad",
+      "titulo": "La RAE elige hoy nuevo director entre Juan Luis Cebrián e Inés Fernández-Ordóñez",
+      "partidos": [],
+      "resumen": "Los académicos de la Real Academia Española votan esta tarde, a las 18:30, para elegir a quien sucederá a Santiago Muñoz Machado. Es la segunda votación: en la primera, la semana pasada, ni el periodista Juan Luis Cebrián ni la filóloga Inés Fernández-Ordóñez lograron la mayoría absoluta.",
+      "porque": "La RAE fija las normas del español, y su director marca las prioridades de la institución durante los próximos años.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Los candidatos. Cebrián es periodista y fue fundador y primer director de El País. Fernández-Ordóñez es catedrática de Lengua Española y especialista en dialectos.",
+          "Un posible hito. Si gana Fernández-Ordóñez, sería la primera mujer en dirigir la RAE en sus más de 300 años de historia.",
+          "Por qué hay elección. Muñoz Machado, director durante ocho años, decidió no presentarse a un tercer mandato, para el que habría necesitado dos tercios de los votos.",
+          "Cómo se vota. Votan los académicos de número. Para ganar hace falta la mayoría absoluta."
+        ],
+        "claves": [
+          "Votación, 18:30",
+          "Segunda vuelta",
+          "Cebrián o Fernández-Ordóñez"
+        ],
+        "ahora": "El resultado, mañana en ephemeral."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): los temas del jueves",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/09/temas-del-dia-de-efe-espana-del-jueves-10-de-diciembre-de-2026/"
+        },
+        {
+          "nombre": "EFE (vía Infobae): hoy será noticia",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/09/hoy-sera-noticia-jueves-10-de-diciembre/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-10-diccionario.svg"
+    },
+    {
+      "seccion": "ciencia",
+      "titulo": "Estocolmo entrega hoy los Nobel de ciencia, en el 125 aniversario de los premios",
+      "partidos": [],
+      "resumen": "El rey Carlos XVI Gustavo de Suecia entrega esta tarde los Nobel de Física, Química, Medicina, Literatura y Economía. Este año se cumplen 125 años de la primera entrega, y 120 desde que Santiago Ramón y Cajal recogió el suyo.",
+      "porque": "Los Nobel de ciencia reconocen descubrimientos que han cambiado cómo entendemos el universo, el cerebro o la materia.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Física. El belga Francis Halzen, por detectar neutrinos llegados del espacio con un observatorio enterrado en el hielo de la Antártida. Los neutrinos son partículas diminutas que casi no interactúan con nada.",
+          "Química. El francés Henri B. Kagan y el japonés Kenso Soai, por sus trabajos sobre las «moléculas espejo», que tienen la misma fórmula pero son imágenes especulares, como las manos.",
+          "Medicina. Karl Deisseroth, Peter Hegemann y Georg Nagel, por la optogenética, la técnica que usa la luz para encender o apagar neuronas.",
+          "Los demás. La poeta canadiense Anne Carson recibe el de Literatura, y Michael Woodford, el de Economía. Los seis premiados en ciencia son hombres."
+        ],
+        "claves": [
+          "Estocolmo, 16:00",
+          "125 años",
+          "Seis premiados en ciencia"
+        ],
+        "ahora": "El banquete en el Ayuntamiento de Estocolmo."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): la agenda internacional",
+          "url": "https://www.infobae.com/america/agencias/2026/12/10/jueves-10-de-diciembre-de-2026-0200-gmt/"
+        },
+        {
+          "nombre": "Impacto TIC: los Nobel de ciencia",
+          "url": "https://impactotic.co/ciencia/premios-nobel-2026-de-ciencia-ganadores/"
+        },
+        {
+          "nombre": "Diario La Libertad: 125 años de los Nobel",
+          "url": "https://diariolalibertad.com/2026/12/09/en-estocolmo-los-premios-nobel-celebran-125-anos-de-historia-con-una-ceremonia/"
+        },
+        {
+          "nombre": "El Folio: las efemérides del día",
+          "url": "https://elfolio.es/efemerides-de-hoy-10-de-diciembre-de-2026/"
+        },
+        {
+          "nombre": "NobelPrize.org (en inglés): la semana Nobel",
+          "url": "https://www.nobelprize.org/ceremonies/nobel-week-2026/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-10-moleculas.svg"
+    },
+    {
+      "seccion": "deportes",
+      "titulo": "El Madrid gana 2-4 al Arsenal y sigue perfecto; el Atlético y el Betis empatan",
+      "partidos": [],
+      "resumen": "El Real Madrid de José Mourinho venció 2-4 al Arsenal en Londres con dos goles de Mbappé y suma 18 puntos de 18 en la Liga de Campeones. El Atlético empató 1-1 en Eindhoven ante el PSV y el Betis, 0-0 ante el Como.",
+      "porque": "El Madrid nunca había ganado al Arsenal, y el empate deja al Atlético lejos de los ocho primeros puestos, que dan el pase directo a octavos.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El Madrid. Mbappé marcó en los minutos 2 y 19, y Diomande y Bellingham completaron el 2-4 antes del descanso. Mantiene el pleno de victorias y tiene casi asegurado el pase directo a octavos.",
+          "El Atlético. Grimaldo adelantó a los rojiblancos de penalti en el minuto 20 y Pepi empató en el 86. Es 19.º con ocho puntos, a falta de jugar contra el Bodø/Glimt y el Fenerbahçe. «Tendremos que jugar dieciseisavos, octavos o lo que Dios quiera», dijo Simeone.",
+          "El Betis. Estrelló tres balones en la madera ante el Como de Cesc Fábregas. Ambos suman 13 puntos y siguen entre los ocho primeros.",
+          "Qué queda. Dos jornadas de la fase de liga, en enero."
+        ],
+        "claves": [
+          "Arsenal 2-4 Madrid",
+          "PSV 1-1 Atlético",
+          "Betis 0-0 Como"
+        ],
+        "ahora": "La séptima jornada, en enero."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Gol Digital: la crónica del Arsenal-Madrid",
+          "url": "https://www.elgoldigital.com/futbol/champions-league/arsenal-real-madrid-resultado-cronica-mbappe-doblete-champions-jornada-6"
+        },
+        {
+          "nombre": "Futbolred: el Madrid, líder perfecto",
+          "url": "https://www.futbolred.com/champions-league/real-madrid-vencio-4-2-al-arsenal-y-es-lider-perfecto-de-champions-league-resumen-y-goles-276309"
+        },
+        {
+          "nombre": "EFE (vía Yahoo): el empate del Atlético",
+          "url": "https://es-us.noticias.yahoo.com/atl%C3%A9tico-empata-eindhoven-ve-desvanecerse-231144883.html"
+        },
+        {
+          "nombre": "Europa Press (vía El Periódico de Ceuta): la clasificación del Atlético",
+          "url": "https://www.elperiodicodeceuta.es/el-atletico-de-madrid-no-pasa-del-empate-ante-el-psv-1-1-y-se-aleja-del-top-ocho-en-la-champions-league/"
+        },
+        {
+          "nombre": "The Objective: Betis-Como",
+          "url": "https://theobjective.com/deportes/futbol/champions-league/2026-12-09/el-real-betis-y-el-como-logran-un-punto-mas-para-acercarse-al-top-8/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-10-porteria.svg"
+    }
+  ],
+  "bulo": {
+    "titulo": "Un vídeo muestra a la Policía Nacional deportando desde Madrid a «63 argelinos» este diciembre",
+    "texto": "Falso. El vídeo no se grabó en Madrid ni es de diciembre de 2026. Se grabó en Ceuta el 16 de septiembre de 2026, y El Faro de Ceuta lo publicó entonces.",
+    "verificador": "Maldita.es",
+    "url": "https://maldita.es/desinfo/20261209/la-policia-nacional-de-madrid-interviene-a-63-inmigrantes-irregulares-argelinos-que-seran-deportados/",
+    "nota": "Tras el 29N circulan vídeos antiguos de operativos policiales presentados como nuevas políticas migratorias. Maldita.es calcula que algunos suman más de 10 millones de visualizaciones en siete idiomas."
+  }
+}

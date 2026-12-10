@@ -1,6 +1,19 @@
 {
   "ediciones": [
     {
+      "fecha": "2026-12-10",
+      "numero": 28,
+      "resumen": "Los recursos de Vox frenan las credenciales, la Fed sube tipos, Adamuz, los Nobel y el Madrid",
+      "secciones": [
+        "espana",
+        "economia",
+        "internacional",
+        "sociedad",
+        "ciencia",
+        "deportes"
+      ]
+    },
+    {
       "fecha": "2026-12-09",
       "numero": 27,
       "resumen": "La Fed, la negociación PP-Vox, la gestora del PSOE, el regreso de Puigdemont y la AfD",

@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09",
+  "actualizado": "2026-12-10",
   "votacion": "2026-11-29T09:00:00+01:00",
   "porque": {
     "titulo": "Por qué votamos ahora",
@@ -866,6 +866,30 @@
     }
   },
   "diario": [
+    {
+      "fecha": "2026-12-10",
+      "titulo": "Los recursos de Vox al voto exterior paralizan la entrega de credenciales",
+      "partidos": [
+        "vox",
+        "psoe",
+        "pp"
+      ],
+      "texto": "El Congreso suspendió la entrega de credenciales a los diputados electos después de que Vox recurriera en todas las juntas provinciales el voto de los residentes en el extranjero (CERA), que según el partido favoreció de forma «desproporcionada» al PSOE. Varias juntas, como la de A Coruña, ya han rechazado los recursos. Vox sostiene que no impiden constituir las Cortes el 23 de diciembre.",
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): Vox recurre el voto exterior",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/09/vox-recurre-el-voto-exterior-y-paraliza-la-entrega-de-credenciales-de-los-diputados/"
+        },
+        {
+          "nombre": "RTVC: el Congreso retomará la entrega",
+          "url": "https://rtvc.es/congreso-credenciales-recursos-vox-9-diciembre-2026/"
+        },
+        {
+          "nombre": "The Objective: A Coruña rechaza el recurso",
+          "url": "https://theobjective.com/espana/politica/2026-12-09/recursos-vox-paralizan-entrega-credenciales/"
+        }
+      ]
+    },
     {
       "fecha": "2026-12-09",
       "titulo": "Negociación discreta PP-Vox y primera reunión de la gestora del PSOE",
