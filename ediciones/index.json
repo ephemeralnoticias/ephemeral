@@ -1,6 +1,19 @@
 {
   "ediciones": [
     {
+      "fecha": "2026-12-12",
+      "numero": 29,
+      "resumen": "Vuelve Puigdemont, la JEC rechaza los recursos de Vox, semana negra en bolsa y la primera directora de la RAE",
+      "secciones": [
+        "espana",
+        "economia",
+        "internacional",
+        "sociedad",
+        "ciencia",
+        "deportes"
+      ]
+    },
+    {
       "fecha": "2026-12-10",
       "numero": 28,
       "resumen": "Los recursos de Vox frenan las credenciales, la Fed sube tipos, Adamuz, los Nobel y el Madrid",

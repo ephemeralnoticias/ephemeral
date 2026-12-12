@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10",
+  "actualizado": "2026-12-12",
   "votacion": "2026-11-29T09:00:00+01:00",
   "porque": {
     "titulo": "Por qué votamos ahora",
@@ -866,6 +866,30 @@
     }
   },
   "diario": [
+    {
+      "fecha": "2026-12-12",
+      "titulo": "La JEC rechaza los recursos de Vox al voto exterior; Sánchez y Feijóo se reúnen el lunes",
+      "partidos": [
+        "vox",
+        "psoe",
+        "pp"
+      ],
+      "texto": "La Junta Electoral Central rechazó 13 recursos de Vox contra el recuento del voto CERA por presentarse fuera de plazo y sin «indicios objetivos» de irregularidades, y ordenó expedir las credenciales de los diputados. También rechazó los recursos de PP y Vox sobre Melilla. Sánchez y Feijóo se reunirán el lunes 14 en la Moncloa para empezar el traspaso de poderes.",
+      "fuentes": [
+        {
+          "nombre": "Europa Press (vía Lanza): la JEC avala el rechazo",
+          "url": "https://www.lanzadigital.com/nacional/la-jec-avala-el-rechazo-de-las-juntas-provinciales-a-los-recursos-de-vox-al-recuento-del-voto-de-emigrados/"
+        },
+        {
+          "nombre": "Moncloa.com: el caso de Melilla",
+          "url": "https://www.moncloa.com/2026/12/11/jec-melilla-vox-rechazo-recursos-3485369"
+        },
+        {
+          "nombre": "Vozpópuli: la reunión del lunes",
+          "url": "https://www.vozpopuli.com/espana/politica/feijoo-y-sanchez-se-reuniran-en-moncloa-el-lunes-14-de-diciembre-para-iniciar-el-traspaso-de-poderes.html"
+        }
+      ]
+    },
     {
       "fecha": "2026-12-10",
       "titulo": "Los recursos de Vox al voto exterior paralizan la entrega de credenciales",

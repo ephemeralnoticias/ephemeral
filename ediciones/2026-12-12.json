@@ -1,0 +1,443 @@
+{
+  "fecha": "2026-12-12",
+  "numero": 29,
+  "minutos": 6,
+  "titular": "Puigdemont vuelve hoy a Cataluña tras nueve años. La Junta Electoral rechaza los recursos de Vox y desbloquea las credenciales de los diputados.",
+  "entradilla": "Hoy, el regreso de Puigdemont, el rechazo de la Junta Electoral Central a los recursos de Vox y la reunión del lunes entre Sánchez y Feijóo. Además, una semana negra en bolsa, la inflación de EE. UU., el nuevo Gobierno de Israel sin Netanyahu, el cierre evitado en Washington, la primera directora de la RAE, las corrientes del Atlántico y la jornada de Liga.",
+  "dato": {
+    "seccion": "sociedad",
+    "cifra": "313 años",
+    "frase": "Es el tiempo que ha pasado desde la fundación de la Real Academia Española, en 1713, hasta que una mujer ha sido elegida para dirigirla.",
+    "detalle": "Inés Fernández-Ordóñez ganó la votación del jueves con 20 votos frente a los 14 de Juan Luis Cebrián. Tomará posesión el 14 de enero."
+  },
+  "noticias": [
+    {
+      "seccion": "espana",
+      "titulo": "Puigdemont vuelve hoy a Cataluña tras nueve años en Bélgica",
+      "partidos": [
+        "junts",
+        "erc"
+      ],
+      "resumen": "Carles Puigdemont aterriza esta mañana en Barcelona desde Bruselas, una vez amnistiado. El Parlament le ofrece al mediodía una recepción institucional, con los expresidentes de la Generalitat y del Parlament, y por la tarde irá a Amer (Girona), su pueblo natal.",
+      "porque": "Es la vuelta del político que lideró el proceso independentista de 2017, y llega mientras se forma un nuevo Gobierno en España.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El programa. Vuelo desde Bruselas a las 9:00 y concentración de entidades y simpatizantes en el parque de la Ciutadella. A las 12:00, recepción de la Mesa del Parlament y después un acto en el Auditorio. A las 19:00, recibimiento en el Ayuntamiento de Amer.",
+          "Quién estará. Los expresidentes de la Generalitat Pere Aragonès, Quim Torra, Artur Mas y Jordi Pujol, y los del Parlament Laura Borràs, Carme Forcadell, Ernest Benach y Núria de Gispert. Ningún miembro del Govern actual participará en el acto institucional, según el Diari de Tarragona.",
+          "Por qué puede volver. Se fue a Bélgica en 2017, tras la declaración unilateral de independencia. La ley de amnistía, aprobada en 2024, permitió al Tribunal Supremo archivar su causa.",
+          "Las posiciones. Artur Mas dice que su regreso «repara una anomalía», aunque no supone volver a la normalidad. Los críticos de la amnistía sostienen que le exime de responder ante la justicia; sus partidarios, que pone fin a un exilio político.",
+          "Lo que viene. Los días 16 y 17 de diciembre están previstas una conferencia nacional y su asistencia al pleno del Parlament, según Ara."
+        ],
+        "claves": [
+          "Recepción, 12:00",
+          "Amer, 19:00",
+          "Nueve años fuera"
+        ],
+        "ahora": "Su discurso y su papel en Junts a partir de ahora."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): la agenda del sábado",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/11/sabado-12-de-diciembre-de-2026/"
+        },
+        {
+          "nombre": "Ara: así será el retorno",
+          "url": "https://es.ara.cat/politica/sera-retorno-puigdemont-12-diciembre_1_5929867.html"
+        },
+        {
+          "nombre": "Diari Més: la agenda del día",
+          "url": "https://www.diarimes.com/es/actualidad/cataluna/261203/puigdemont-encontrara-gobierno-1-expresidentes-generalitat-parlament-12-diciembre_245636.html"
+        },
+        {
+          "nombre": "Diari de Tarragona: quién asiste a la recepción",
+          "url": "https://www.diaridetarragona.com/catalunya/277887/aragones-torra-pujol-asistentes-recepcion-puigdemont-acudira-govern.html"
+        },
+        {
+          "nombre": "Diari de Tarragona: lo que dice Artur Mas",
+          "url": "https://www.diaridetarragona.com/catalunya/277754/defiende-regreso-puigdemont-repara-anomalia-supone-volver-normalidad.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-12-regreso.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "La Junta Electoral rechaza los recursos de Vox contra el voto exterior y desbloquea las credenciales",
+      "partidos": [
+        "vox",
+        "psoe",
+        "pp"
+      ],
+      "resumen": "La Junta Electoral Central rechazó ayer una primera tanda de 13 recursos de Vox contra el recuento del voto de los españoles que viven en el extranjero (CERA). Concluye que llegaron fuera de plazo y que no aportan «indicios objetivos» de irregularidades, y ordena expedir las credenciales de los diputados.",
+      "porque": "Despeja el camino para que los diputados se acrediten y para que las nuevas Cortes se constituyan el 23 de diciembre.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Qué ha decidido. Avala lo que ya habían hecho las juntas provinciales, que inadmitieron los recursos por presentarse tarde. En A Coruña, la junta también estudió el fondo y rechazó los argumentos de Vox.",
+          "Qué decía Vox. Que el voto exterior había crecido de forma «desproporcionada» a favor del PSOE, que lo ganó en la mayoría de circunscripciones.",
+          "Melilla. La Junta también rechazó los recursos de PP y Vox contra el resultado de Melilla, según Moncloa.com.",
+          "Lo que queda. La Junta seguirá examinando hoy otros recursos, y ya no caben más recursos administrativos contra lo decidido. Vox aún podría acudir a los tribunales."
+        ],
+        "claves": [
+          "13 recursos rechazados",
+          "Fuera de plazo",
+          "Credenciales, en marcha"
+        ],
+        "ahora": "Si Vox recurre ante el Supremo o el Constitucional."
+      },
+      "fuentes": [
+        {
+          "nombre": "Europa Press (vía Lanza): la JEC avala el rechazo",
+          "url": "https://www.lanzadigital.com/nacional/la-jec-avala-el-rechazo-de-las-juntas-provinciales-a-los-recursos-de-vox-al-recuento-del-voto-de-emigrados/"
+        },
+        {
+          "nombre": "Press Digital: «sin indicios objetivos»",
+          "url": "https://www.pressdigital.es/articulo/politica/2026-12-11/6129101-jec-avala-rechazo-juntas-provinciales-recursos-vox-contra-recuento-voto-emigrados"
+        },
+        {
+          "nombre": "Demócrata: recursos fuera de plazo",
+          "url": "https://democrata.es/politica/congreso-y-senado/la-jec-respalda-a-las-juntas-provinciales-y-rechaza-los-primeros-recursos-de-vox-sobre-el-voto-cera"
+        },
+        {
+          "nombre": "Moncloa.com: el caso de Melilla",
+          "url": "https://www.moncloa.com/2026/12/11/jec-melilla-vox-rechazo-recursos-3485369"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-12-sobres.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "Sánchez y Feijóo se reúnen el lunes en la Moncloa para empezar el traspaso de poderes",
+      "partidos": [
+        "psoe",
+        "pp"
+      ],
+      "resumen": "El presidente del Gobierno en funciones, Pedro Sánchez, y el líder del PP, Alberto Núñez Feijóo, se verán el lunes a las 10:00 en la Moncloa para «empezar a trabajar en el traspaso de poderes», según un comunicado idéntico de ambas partes.",
+      "porque": "Es el primer encuentro entre ambos tras el 29N, y según EFE recupera una práctica habitual desde la Transición que se interrumpió en 2018.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Los antecedentes. El PP envió a la Moncloa un documento con 93 peticiones para el traspaso. El Gobierno respondió que no tolerará que ningún candidato recorte sus atribuciones en funciones, y su portavoz, Elma Saiz, asegura que cumple «escrupulosamente» sus compromisos.",
+          "Quién lo prepara. Los jefes de gabinete de ambos, Diego Rubio y Marta Varela, ya han coordinado los trabajos.",
+          "Qué dice la ley. La Ley del Gobierno obliga al Ejecutivo en funciones a facilitar la formación del nuevo Gobierno y el traspaso de poderes.",
+          "Temas pendientes. La posición de España en el Consejo Europeo de los días 17 y 18 de diciembre, al que Sánchez acudirá en funciones."
+        ],
+        "claves": [
+          "Lunes, 10:00",
+          "93 peticiones del PP",
+          "Consejo Europeo, 17 y 18"
+        ],
+        "ahora": "Lo que acuerden el lunes y la constitución de las Cortes, el 23."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): los temas del sábado",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/11/temas-del-dia-de-efe-espana-del-sabado-12-de-diciembre-de-2026/"
+        },
+        {
+          "nombre": "Vozpópuli: la reunión del lunes",
+          "url": "https://www.vozpopuli.com/espana/politica/feijoo-y-sanchez-se-reuniran-en-moncloa-el-lunes-14-de-diciembre-para-iniciar-el-traspaso-de-poderes.html"
+        },
+        {
+          "nombre": "El Independiente: un comunicado idéntico",
+          "url": "https://www.elindependiente.com/?p=4836543"
+        },
+        {
+          "nombre": "Diari Més: el Consejo Europeo, pendiente",
+          "url": "https://www.diarimes.com/es/actualidad/261209/sanchez-feijoo-reuniran-14-diciembre-moncloa-empezar-traspaso-poderes_246255.html"
+        },
+        {
+          "nombre": "Demócrata: qué dice la ley",
+          "url": "https://www.democrata.es/politica/traspaso-poderes-sanchez-feijoo-obligaciones-ley-gobierno/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-12-llaves.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "Semana negra en bolsa: el IBEX 35 cae un 2,18% y Wall Street, un 3%",
+      "partidos": [],
+      "resumen": "El IBEX 35 cerró el viernes en 19.042,40 puntos, tras perder un 2,18% en la semana. En Wall Street, el Dow Jones y el S&P 500 bajaron un 3% en cinco días. Pesaron la subida de tipos de la Fed y las dudas sobre cómo se financiará la inversión en inteligencia artificial.",
+      "porque": "Las caídas afectan a los fondos de inversión y planes de pensiones de millones de personas.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El jueves negro. Wall Street se desplomó un 3% en una sola sesión: el Dow Jones perdió 1.586,58 puntos. 29 de los 30 valores del Dow Jones acabaron en rojo, según Nasdaq.com.",
+          "Por qué. Las dudas sobre si las empresas podrán pagar las enormes inversiones en centros de datos para la IA, una inflación todavía alta y la previsión de la Fed de subir más los tipos en 2027.",
+          "El viernes. El Nasdaq rebotó un 1,09%, pero la semana se cerró con pérdidas por segunda vez seguida. El IBEX 35 cayó un 1,04% y salvó por poco los 19.000 puntos.",
+          "Lo que se salva. IAG, la dueña de Iberia, subió un 3,04% el viernes gracias al abaratamiento del petróleo, que está en su nivel más bajo desde agosto."
+        ],
+        "claves": [
+          "IBEX 35: −2,18%",
+          "Dow Jones: −3%",
+          "Dudas sobre la IA"
+        ],
+        "ahora": "Los resultados de Oracle, el lunes, y de Micron, el jueves."
+      },
+      "fuentes": [
+        {
+          "nombre": "Estrategias de Inversión: el cierre del IBEX 35",
+          "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/ibex-35-cierre-de-la-bolsa-espanola-11-diciembre-n-978167"
+        },
+        {
+          "nombre": "EFE (vía Infobae): Wall Street y la IA",
+          "url": "https://www.infobae.com/america/agencias/2026/12/11/wall-street-termina-en-terreno-mixto-una-semana-marcada-de-nuevo-por-el-sector-de-la-ia/"
+        },
+        {
+          "nombre": "Nasdaq.com (en inglés): el jueves negro",
+          "url": "https://www.nasdaq.com/articles/stock-market-news-dec-11-2026"
+        },
+        {
+          "nombre": "El Boletín: la semana en Wall Street",
+          "url": "https://www.elboletin.com/wall-street-frena-las-ventas-con-el-rebote-de-los-chips-pero-pierde-mas-de-un-2-en-la-semana/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-12-velas.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "La inflación de EE. UU. se queda en el 3,7%, pero baja en el mes por la gasolina",
+      "partidos": [],
+      "resumen": "Los precios en EE. UU. subieron un 3,7% en el último año, según el dato de noviembre publicado el jueves, lo que esperaban los analistas. En el mes bajaron un 0,1%, gracias a que la gasolina se abarató un 8,6%.",
+      "porque": "Es el dato que mira la Reserva Federal para decidir si sigue subiendo los tipos de interés.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Las cifras. Inflación del 3,7% anual. La subyacente, que no cuenta la energía ni los alimentos, fue del 2,9% anual y subió un 0,2% en el mes.",
+          "Quién paga. Los ingresos semanales de los trabajadores, descontada la inflación, cayeron un 0,4% en un año, según El Diario NY. Es decir, el sueldo compra algo menos que hace un año.",
+          "La Fed. Un día antes había subido los tipos al 4%-4,25% y anticipado dos subidas más en 2027.",
+          "Para España. Una inflación alta en EE. UU. mantiene fuerte el dólar, y el euro ha caído a unos 1,078 dólares."
+        ],
+        "claves": [
+          "3,7% anual",
+          "−0,1% en el mes",
+          "Gasolina: −8,6%"
+        ],
+        "ahora": "La reunión del Banco Central Europeo, el 17 de diciembre."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Yahoo): la inflación de noviembre",
+          "url": "https://es-us.noticias.yahoo.com/inflaci%C3%B3n-interanual-ee-uu-subi%C3%B3-172841158.html"
+        },
+        {
+          "nombre": "Bolsamanía: el dato frente a octubre",
+          "url": "https://www.bolsamania.com/noticias/economia/inflacion-eeuu-37-noviembre-cae-respecto-octubre--24435722.html"
+        },
+        {
+          "nombre": "Noticias SIN: la caída de la gasolina",
+          "url": "https://noticiassin.com/estados-unidos/2026/12/10/la-inflacion-interanual-en-eeuu-sube-al-37-en-noviembre-2186879"
+        },
+        {
+          "nombre": "El Diario NY: los salarios",
+          "url": "https://eldiariony.com/2026/12/10/la-inflacion-sigue-en-3-7-y-mantiene-alto-el-costo-de-vida-en-ee-uu-pese-a-la-caida-de-la-gasolina/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-12-gasolinera.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "Israel tiene nuevo primer ministro: Gadi Eisenkot desbanca a Netanyahu",
+      "partidos": [],
+      "resumen": "El exjefe del Ejército Gadi Eisenkot juró el jueves como primer ministro de Israel tras ganar la votación de confianza en el Parlamento por 58 votos a favor, 50 en contra y 12 abstenciones. Pone fin a la etapa de Benjamín Netanyahu, el dirigente que más tiempo ha gobernado el país.",
+      "porque": "Cambia el liderazgo de Israel en plena tensión en Oriente Medio, y su nuevo Gobierno empieza sin mayoría propia.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Un Gobierno en minoría. Es el primero de la historia de Israel que arranca así, porque cuatro diputados de su propia coalición votaron en contra, según EFE.",
+          "Lo que promete. Cerrar «el capítulo del 7 de octubre», crear una comisión de investigación estatal sobre aquel ataque, reforzar el Ejército y recuperar la unidad del país.",
+          "La oposición. Netanyahu, que pasa a liderar la oposición desde el Likud, el partido con más escaños, lo acusó de formar un Gobierno de «fraude y mentiras» y vaticinó que caerá pronto.",
+          "Fuera. Trump celebró su llegada y dijo que será un «excelente» primer ministro. Hoy hay convocadas en Tel Aviv dos concentraciones, una a favor y otra en contra del nuevo Gobierno."
+        ],
+        "claves": [
+          "58 a favor, 50 en contra",
+          "Gobierno en minoría",
+          "Netanyahu, a la oposición"
+        ],
+        "ahora": "Si su Gobierno logra sacar adelante sus primeras votaciones."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Artículo14): la investidura",
+          "url": "https://www.articulo14.es/internacional/eisenkot-primer-ministro-israel-fin-netanyahu-20261210.html"
+        },
+        {
+          "nombre": "Portafolio (EFE): el primer Gobierno en minoría",
+          "url": "https://www.portafolio.co/internacional/tras-casi-dos-decadas-benjamin-netanyahu-deja-el-poder-en-israel-y-gadi-eisenkot-asume-como-primer-ministro-508077"
+        },
+        {
+          "nombre": "Teleamazonas (AFP): el juramento",
+          "url": "https://www.teleamazonas.com/actualidad/noticias/internacional/gadi-eisenkot-primer-ministro-israel-juramento-135537/"
+        },
+        {
+          "nombre": "El Financiero (AFP): el apoyo de Trump",
+          "url": "https://www.elfinancierocr.com/internacionales/el-gobierno-de-netanyahu-llego-a-su-fin-gadi/O5RG3ODL35HBVCINVFLGQALTR4/story/"
+        },
+        {
+          "nombre": "Ynet (en inglés): sus promesas",
+          "url": "https://ynetnews.com/article/sy9fswug7e"
+        },
+        {
+          "nombre": "EFE (vía Unitel): la agenda internacional del sábado",
+          "url": "https://unitel.bo/noticias/agencias/sabado-12-de-diciembre-de-2026-0200-gmt-DE25470003"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-12-hemiciclo.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "EE. UU. evita el cierre del Gobierno en Navidad y aplaza la pelea del presupuesto a marzo",
+      "partidos": [],
+      "resumen": "El Senado de EE. UU. aprobó el viernes por 82 votos a 14, a pocas horas del plazo, una ley que financia la mayoría de las agencias federales hasta el 19 de marzo. La Cámara de Representantes ya la había aprobado y ahora solo falta la firma de Trump.",
+      "porque": "Sin esa ley, muchos servicios federales habrían cerrado en plenas fiestas y cientos de miles de empleados públicos podrían haberse quedado sin cobrar.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Qué es un cierre. Si el Congreso no aprueba dinero para el Gobierno federal, las agencias dejan de funcionar salvo los servicios esenciales. El último, entre octubre y noviembre de 2025, duró 43 días.",
+          "Los votos. La Cámara la aprobó el miércoles por 344 a 74, y el Senado el viernes por 82 a 14. Muchos demócratas la apoyaron para no repetir el cierre de 2025.",
+          "Lo que no incluye. No limita el gasto en la guerra contra Irán, algo que pedían los demócratas, según El Debate.",
+          "Lo que queda. Las grandes disputas sobre gasto público y defensa se aplazan hasta marzo."
+        ],
+        "claves": [
+          "Senado: 82-14",
+          "Hasta el 19 de marzo",
+          "Falta la firma de Trump"
+        ],
+        "ahora": "La firma de Trump y la negociación de marzo."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): el Senado salva el presupuesto",
+          "url": "https://www.infobae.com/america/agencias/2026/12/12/el-senado-de-eeuu-salva-el-presupuesto-y-deja-para-marzo-las-grandes-negociaciones/"
+        },
+        {
+          "nombre": "El Español: la votación en el Senado",
+          "url": "https://elespanol.com/mundo/america/eeuu/20261212/senado-eeuu-aprueba-fondos-provisionales-evitar-cierre-gobierno-deja-negociaciones-marzo/1003744492113_0.html"
+        },
+        {
+          "nombre": "El Debate: lo que no incluye",
+          "url": "https://www.eldebate.com/internacional/20261212/senado-eeuu-evita-nuevo-cierre-gobierno-acuerdo-presupuestario_490955.html"
+        },
+        {
+          "nombre": "La República (Reuters): la votación en la Cámara",
+          "url": "https://www.larepublica.co/globoeconomia/representantes-de-ee-uu-aprueban-proyecto-que-evita-el-cierre-del-gobierno-4543399"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-12-cupula.svg"
+    },
+    {
+      "seccion": "sociedad",
+      "titulo": "Inés Fernández-Ordóñez, primera mujer en dirigir la RAE en sus más de 300 años",
+      "partidos": [],
+      "resumen": "La filóloga Inés Fernández-Ordóñez fue elegida el jueves directora de la Real Academia Española, con 20 votos frente a los 14 del periodista Juan Luis Cebrián. Es la primera mujer al frente de la institución desde su fundación, en 1713.",
+      "porque": "La RAE fija las normas del español, y su directora marcará sus prioridades durante los próximos cuatro años, también ante la inteligencia artificial.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Quién es. Nació en Madrid en 1961 y es catedrática de Lengua Española en la Universidad Autónoma de Madrid. Será la 32.ª persona en dirigir la Academia y presidirá también la Asociación de Academias de la Lengua Española.",
+          "Lo que dijo. «Soy consciente del valor simbólico que esta elección entraña», afirmó, en una institución que, reconoció, no ha tenido fama de valorar los méritos de las mujeres. Hoy hay 12 académicas, algo más del 27%.",
+          "Sus prioridades. Asegurar la financiación de la RAE y aprovechar la IA para mejorar los servicios a los hablantes.",
+          "El otro candidato. Para Cebrián, fundador de El País, era su segundo intento: en 2018 perdió frente a Santiago Muñoz Machado, que ahora deja el cargo tras ocho años."
+        ],
+        "claves": [
+          "20 votos a 14",
+          "Primera en 313 años",
+          "Toma posesión el 14 de enero"
+        ],
+        "ahora": "Su toma de posesión, el 14 de enero."
+      },
+      "fuentes": [
+        {
+          "nombre": "RTVC: la primera directora",
+          "url": "https://rtvc.es/ines-fernadez-ordonez-primera-mujer-directora-rae-10-diciembre-2026/"
+        },
+        {
+          "nombre": "EFE (vía Diari de Tarragona): el resultado",
+          "url": "https://www.diaridetarragona.com/cultura/277964/ines-fernandez-ordonez-primera-mujer-dirigira-rae-300-anos-historia.html"
+        },
+        {
+          "nombre": "Perfil: sus primeras palabras",
+          "url": "https://www.perfil.com/noticias/amp/sociedad/ines-fernandez-ordonez-sera-la-primera-mujer-en-dirigir-la-rae-en-sus-313-anos-aCCgg5r3nr9w.phtml"
+        },
+        {
+          "nombre": "C5N: el intento de Cebrián",
+          "url": "https://www.c5n.com/mundo/historico-una-mujer-quedo-al-frente-la-rae-primera-vez-mas-tres-siglos-n256705"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-12-pluma.svg"
+    },
+    {
+      "seccion": "ciencia",
+      "titulo": "El debilitamiento de las corrientes del Atlántico no enfriaría Europa antes de 2100, según un estudio",
+      "partidos": [],
+      "resumen": "Un nuevo estudio basado en decenas de simulaciones del clima concluye que, aunque las corrientes del Atlántico se debiliten, el calentamiento global pesará más en este siglo, y Europa en conjunto no se enfriaría antes de 2100. Algunas zonas, como Irlanda o Islandia, siguen expuestas.",
+      "porque": "Estas corrientes llevan calor a Europa, y su posible colapso es uno de los grandes riesgos del cambio climático.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Qué es la AMOC. La circulación de vuelco meridional del Atlántico transporta agua cálida desde los trópicos hacia el norte, donde se enfría, se hunde y vuelve al sur. El calentamiento puede alterarla al cambiar la temperatura y la salinidad del agua.",
+          "Lo que dice el estudio. Analiza simulaciones entre 2015 y 2100. Irlanda podría bajar de las temperaturas preindustriales si las corrientes se debilitan entre un 35% y un 50%. En Gran Bretaña e Islandia haría falta un debilitamiento de entre el 40% y el 70%.",
+          "Las advertencias. Ben Moat, del Centro Nacional de Oceanografía británico, señala que el estudio mira las temperaturas medias y no tanto los extremos, las lluvias o las tormentas. René van Westen, de la Universidad de Utrecht, recuerda que el riesgo a largo plazo tiene «una incertidumbre considerable».",
+          "Más allá de Europa. Un debilitamiento también podría subir el nivel del mar en la costa este de EE. UU. y alterar las lluvias en los trópicos."
+        ],
+        "claves": [
+          "Simulaciones hasta 2100",
+          "Irlanda, la más expuesta",
+          "Incertidumbre alta"
+        ],
+        "ahora": "Nuevas mediciones de cómo evolucionan estas corrientes."
+      },
+      "fuentes": [
+        {
+          "nombre": "La República: el estudio sobre las corrientes del Atlántico",
+          "url": "https://larepublica.pe/ciencia/2026/12/11/las-corrientes-del-atlantico-no-congelarian-a-europa-por-el-momento-pero-los-cientificos-advierten-que-el-peligro-sigue-1025178"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-12-corrientes.svg"
+    },
+    {
+      "seccion": "deportes",
+      "titulo": "El Barça visita hoy al Málaga; el Madrid recibe al Osasuna el domingo",
+      "partidos": [],
+      "resumen": "La jornada 16 de LaLiga sigue hoy con el Málaga-Barcelona, a las 18:30 en La Rosaleda. El domingo, el Atlético recibe al Valencia y el Real Madrid, al Osasuna, a las 21:00.",
+      "porque": "Es una de las últimas jornadas del año, con el Barça como líder destacado y el Madrid como su principal perseguidor.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Hoy. Levante-Alavés (14:00), Villarreal-Rayo Vallecano (16:15), Málaga-Barcelona (18:30) y Betis-Racing de Santander (21:00).",
+          "Mañana. El Atlético-Valencia y, a las 21:00, el Real Madrid-Osasuna en el Bernabéu.",
+          "La clasificación. El Barça lidera con holgura, y el Madrid es segundo, según El Heraldo.",
+          "Después. El Barça juega el martes 15 en Zaragoza los dieciseisavos de la Copa del Rey."
+        ],
+        "claves": [
+          "Málaga-Barça, 18:30",
+          "Madrid-Osasuna, domingo",
+          "Copa, el martes"
+        ],
+        "ahora": "Los resultados del fin de semana, el lunes en ephemeral."
+      },
+      "fuentes": [
+        {
+          "nombre": "Emesa: horarios de la jornada 16",
+          "url": "https://www.emesa-m30.es/laliga-jornada-16-horarios-donde-ver/"
+        },
+        {
+          "nombre": "FC Barcelona: el calendario",
+          "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/calendario"
+        },
+        {
+          "nombre": "El Heraldo: la clasificación",
+          "url": "https://www.elheraldo.hn/deportes/tabla-posiciones-liga-espana-real-madrid-tropieza-se-aleja-barcelona-EM32852251"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-12-focos.svg"
+    }
+  ],
+  "bulo": {
+    "titulo": "OkDiario publica que Puigdemont se reunió en secreto con el líder del batallón Azov para preparar un golpe de Estado",
+    "texto": "Falso. No es OkDiario, sino una web que lo imita con un dominio casi igual («okdiaro.es»). En la foto real que usa, quien aparece junto a Puigdemont es Jordi Turull, secretario general de Junts.",
+    "verificador": "Maldita.es",
+    "url": "https://maldita.es/desinfo/20261211/okdiario-ha-publicado-que-se-produjo-una-reunion-secreta-entre-puigdemont-y-biletsky-lider-del-batallon-azov-para-formar-militarmente-a-los-cdr-y-dar-un-golpe-de-estado-en-espana/",
+    "nota": "Antes de compartir una noticia sorprendente, mira la dirección de la web letra a letra: imitar un medio conocido con un dominio parecido es un truco habitual."
+  }
+}

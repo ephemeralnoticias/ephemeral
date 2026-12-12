@@ -1,0 +1,325 @@
+{
+  "fecha": "2026-12-12",
+  "numero": 21,
+  "minutos": 10,
+  "titular": "El IBEX 35 pierde un 2,18% en la semana, Wall Street pierde un 3% y el euro cae a 1,078. El petróleo baja a mínimos desde agosto.",
+  "entradilla": "Las noticias económicas del día, explicadas desde cero. Pulsa «Abrir» en cada una para la versión larga, con un glosario y lo que significa para tu bolsillo.",
+  "dato": {
+    "cifra": "1.586",
+    "frase": "Es el número de puntos que perdió el Dow Jones el jueves, una caída del 3,13% en una sola sesión.",
+    "detalle": "29 de sus 30 empresas acabaron en rojo. Pesaron las dudas sobre la financiación de la inteligencia artificial, la inflación y la previsión de más subidas de tipos."
+  },
+  "noticias": [
+    {
+      "tema": "Divisas",
+      "titulo": "Euro-dólar: el euro cae a 1,078 tras la Fed y la inflación de EE. UU.",
+      "cifra": {
+        "valor": "1,0783",
+        "texto": "Dólares por euro al cierre del viernes"
+      },
+      "resumen": "El euro terminó la semana en torno a 1,0783 dólares, según Estrategias de Inversión. El jueves por la mañana estaba en 1,0872, así que en dos días ha perdido cerca de un 0,8%. Está en la zona más baja en casi dos años.",
+      "porque": "El euro-dólar decide cuánto pagamos por lo que se compra en dólares: petróleo, tecnología, viajes o suscripciones.",
+      "teAfecta": "Con el euro más débil, un viaje a EE. UU., una compra en una tienda estadounidense o una suscripción en dólares salen más caros.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Por qué baja. La Reserva Federal subió los tipos el miércoles y anticipó dos subidas más en 2027. La inflación de EE. UU. del jueves, del 3,7%, confirmó que los precios siguen altos. Todo eso hace más atractivo ahorrar en dólares.",
+          "Lo que viene. El Banco Central Europeo (BCE) decide sus tipos el jueves 17 de diciembre. Si mantiene un tono más suave que la Fed, la presión sobre el euro podría seguir.",
+          "Para tus compras. Un producto de 100 dólares cuesta ahora unos 92,7 euros, frente a los 92 de hace dos días."
+        ],
+        "claves": [
+          "1,0783 dólares",
+          "−0,8% en dos días",
+          "BCE: 17 de diciembre"
+        ],
+        "glosario": [
+          {
+            "termino": "Tipo de cambio",
+            "definicion": "Cuántas unidades de una moneda hacen falta para comprar otra. 1,0783 significa que un euro vale 1,0783 dólares."
+          },
+          {
+            "termino": "Moneda fuerte",
+            "definicion": "Una moneda que gana valor frente a otras. Abarata lo que se importa y encarece lo que se exporta."
+          }
+        ],
+        "ahora": "La decisión del BCE, el jueves."
+      },
+      "fuentes": [
+        {
+          "nombre": "Estrategias de Inversión: la bolsa en directo",
+          "url": "https://www.estrategiasdeinversion.com/actualidad/la-bolsa-hoy-en-directo/11-12-2026"
+        },
+        {
+          "nombre": "EFE (vía Yahoo): la inflación de noviembre",
+          "url": "https://es-us.noticias.yahoo.com/inflaci%C3%B3n-interanual-ee-uu-subi%C3%B3-172841158.html"
+        }
+      ]
+    },
+    {
+      "tema": "Bolsa española",
+      "titulo": "El IBEX 35 salva por poco los 19.000 puntos, pero pierde un 2,18% en la semana",
+      "cifra": {
+        "valor": "19.042,4",
+        "texto": "Puntos al cierre del viernes (−1,04%)"
+      },
+      "resumen": "El IBEX 35 cerró el viernes en 19.042,40 puntos, tras caer un 1,04%. En la semana se ha dejado un 2,18% y ya está más de 1.000 puntos por debajo de sus máximos históricos de agosto, según Estrategias de Inversión.",
+      "porque": "El IBEX 35 resume cómo les va en bolsa a las 35 mayores empresas españolas.",
+      "teAfecta": "Si tienes un fondo indexado al IBEX 35 o un plan de pensiones con acciones españolas, esta semana ha perdido valor.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Día a día. Empezó la semana en 19.498,40 puntos. El miércoles fue el único día con subida, y el jueves cerró en 19.242,70 antes de la caída del viernes, según Teleceuta.",
+          "Quién baja. Repsol, por la caída del petróleo, Solaria y varios bancos fueron los más castigados el viernes.",
+          "Quién sube. IAG, la dueña de Iberia y Vueling, ganó un 3,04%, porque el petróleo más barato abarata el combustible de los aviones. También subieron Cellnex y Fluidra.",
+          "Europa. Fráncfort cayó el viernes un 1,13%, Milán un 1,11%, Londres un 0,79% y París un 0,37%."
+        ],
+        "claves": [
+          "19.042,40 puntos",
+          "−2,18% en la semana",
+          "IAG, +3,04%"
+        ],
+        "glosario": [
+          {
+            "termino": "Barrera psicológica",
+            "definicion": "Un número redondo, como 19.000 puntos, que los inversores vigilan aunque no tenga un significado económico especial."
+          },
+          {
+            "termino": "Máximo histórico",
+            "definicion": "El nivel más alto que ha alcanzado nunca un índice o una acción."
+          }
+        ],
+        "ahora": "La apertura del lunes y la decisión del BCE, el jueves."
+      },
+      "fuentes": [
+        {
+          "nombre": "Estrategias de Inversión: el cierre del IBEX 35",
+          "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/ibex-35-cierre-de-la-bolsa-espanola-11-diciembre-n-978167"
+        },
+        {
+          "nombre": "Benzinga: el IBEX 35 y Europa",
+          "url": "https://es.benzinga.com/news/spain/indices/ibex-35-cierre-semana-rojo-salva-19000-puntos-111226"
+        },
+        {
+          "nombre": "ON Economia: los valores de la semana",
+          "url": "https://www.elnacional.cat/oneconomia/es/economia/ibex-35-cierra-semana-con-caida-21_1739175_102.html"
+        },
+        {
+          "nombre": "El Diario de Madrid: el cierre del viernes",
+          "url": "https://www.eldiariodemadrid.es/economia/ibex-35-pierde-217-semana-mantiene-19000-puntos/20261211194443149409.html"
+        },
+        {
+          "nombre": "Teleceuta: la semana día a día",
+          "url": "https://teleceuta.com/ibex-35-cierra-con-una-caida-del-104-el-11-de-diciembre-de-2026/"
+        }
+      ]
+    },
+    {
+      "tema": "Wall Street",
+      "titulo": "Wall Street cierra la semana con un 3% de pérdidas tras su «jueves negro»",
+      "cifra": {
+        "valor": "−3,13%",
+        "texto": "Caída del Dow Jones el jueves"
+      },
+      "resumen": "El jueves, el Dow Jones se hundió un 3,13% y el Nasdaq un 3%. El viernes hubo un rebote parcial: el Dow Jones bajó un 0,31%, hasta 48.993,88 puntos; el S&P 500 subió un 0,28%, hasta 7.066,17, y el Nasdaq, un 1,09%, hasta 23.587,96.",
+      "porque": "Lo que pasa en Wall Street suele marcar el tono de las bolsas del resto del mundo.",
+      "teAfecta": "Muchos fondos indexados y planes de pensiones invierten en el S&P 500, que ha perdido un 3,2% en la semana.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Por qué cayó. Las dudas sobre si las grandes tecnológicas podrán pagar sus enormes inversiones en centros de datos para la IA, la inflación y la previsión de más subidas de tipos, según EFE y Nasdaq.com.",
+          "Contagio. La noche del jueves, las bolsas de Corea del Sur y Taiwán cayeron más de un 4%.",
+          "El rebote del viernes. Broadcom subió un 9% y Micron más de un 6%. Las aerolíneas se dispararon: United ganó un 11% y American, más de un 9%, por la caída del petróleo, según Comercio TV.",
+          "En el año. Tras esta semana, el Nasdaq solo gana un 1,5% en 2026 y el Dow Jones, un 1,9%, según El Boletín."
+        ],
+        "claves": [
+          "Dow Jones: 48.993,88",
+          "S&P 500: 7.066,17",
+          "Nasdaq: 23.587,96"
+        ],
+        "glosario": [
+          {
+            "termino": "Rebote",
+            "definicion": "Una subida después de una caída fuerte. No significa que la tendencia haya cambiado."
+          },
+          {
+            "termino": "Centro de datos",
+            "definicion": "Un edificio lleno de ordenadores que procesan y guardan información. La IA necesita muchos y muy caros."
+          }
+        ],
+        "ahora": "Los resultados de Oracle, el lunes, y de Micron, el jueves."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): Wall Street y la IA",
+          "url": "https://www.infobae.com/america/agencias/2026/12/11/wall-street-termina-en-terreno-mixto-una-semana-marcada-de-nuevo-por-el-sector-de-la-ia/"
+        },
+        {
+          "nombre": "Nasdaq.com (en inglés): el jueves negro",
+          "url": "https://www.nasdaq.com/articles/stock-market-news-dec-11-2026"
+        },
+        {
+          "nombre": "El Boletín: la semana en Wall Street",
+          "url": "https://www.elboletin.com/wall-street-frena-las-ventas-con-el-rebote-de-los-chips-pero-pierde-mas-de-un-2-en-la-semana/"
+        },
+        {
+          "nombre": "Comercio TV: aerolíneas y petróleo",
+          "url": "https://www.comercio.tv/p/wall-street-cierre-11-diciembre-nasdaq-aerolineas"
+        },
+        {
+          "nombre": "Invirtiendo desde el Teide: Asia tras el jueves",
+          "url": "https://invirtiendodesdeelteide.substack.com/p/wall-street-se-desploma-un-3-y-asia"
+        }
+      ]
+    },
+    {
+      "tema": "Inflación",
+      "titulo": "La inflación de EE. UU. se mantiene en el 3,7%: qué significa",
+      "cifra": {
+        "valor": "3,7%",
+        "texto": "Inflación anual de EE. UU. en noviembre"
+      },
+      "resumen": "Los precios de consumo en EE. UU. subieron un 3,7% en el último año, lo que esperaban los analistas. En el mes bajaron un 0,1%, porque la gasolina se abarató un 8,6%. La inflación subyacente fue del 2,9%.",
+      "porque": "Es el dato que mira la Reserva Federal para decidir si sigue subiendo los tipos.",
+      "teAfecta": "Una inflación alta en EE. UU. mantiene fuerte el dólar, y eso encarece lo que se paga en esa moneda.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Las cifras. 3,7% anual y −0,1% mensual. Sin energía ni alimentos, la inflación subyacente fue del 2,9% anual y subió un 0,2% en el mes.",
+          "Lo que sube. La vivienda se encareció un 0,4% en el mes y un 3,7% en el año, y los alimentos también subieron, según El Diario NY.",
+          "El bolsillo. Los ingresos semanales de los trabajadores, descontada la inflación, cayeron un 0,4% en un año: el sueldo compra algo menos.",
+          "La Fed. Un día antes había subido los tipos al 4%-4,25%. Con este dato, el mercado mantiene la previsión de más subidas en 2027."
+        ],
+        "claves": [
+          "3,7% anual",
+          "Subyacente: 2,9%",
+          "Salario real: −0,4%"
+        ],
+        "glosario": [
+          {
+            "termino": "Inflación subyacente",
+            "definicion": "La inflación sin contar la energía ni los alimentos, que suben y bajan mucho. Muestra la tendencia de fondo."
+          },
+          {
+            "termino": "Salario real",
+            "definicion": "Lo que puedes comprar con tu sueldo una vez descontada la subida de los precios."
+          }
+        ],
+        "ahora": "El índice de precios de producción de EE. UU., la semana que viene."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Yahoo): la inflación de noviembre",
+          "url": "https://es-us.noticias.yahoo.com/inflaci%C3%B3n-interanual-ee-uu-subi%C3%B3-172841158.html"
+        },
+        {
+          "nombre": "Bolsamanía: el dato frente a octubre",
+          "url": "https://www.bolsamania.com/noticias/economia/inflacion-eeuu-37-noviembre-cae-respecto-octubre--24435722.html"
+        },
+        {
+          "nombre": "Noticias SIN: la caída de la gasolina",
+          "url": "https://noticiassin.com/estados-unidos/2026/12/10/la-inflacion-interanual-en-eeuu-sube-al-37-en-noviembre-2186879"
+        },
+        {
+          "nombre": "El Diario NY: los salarios",
+          "url": "https://eldiariony.com/2026/12/10/la-inflacion-sigue-en-3-7-y-mantiene-alto-el-costo-de-vida-en-ee-uu-pese-a-la-caida-de-la-gasolina/"
+        }
+      ]
+    },
+    {
+      "tema": "Materias primas",
+      "titulo": "El petróleo cae a su nivel más bajo desde agosto y dispara a las aerolíneas",
+      "cifra": {
+        "valor": "≈ −5%",
+        "texto": "Caída del petróleo el viernes, según Comercio TV"
+      },
+      "resumen": "El petróleo cayó el viernes en torno a un 5%, hasta su nivel más bajo desde agosto, según Comercio TV. Las aerolíneas subieron con fuerza en bolsa, y las petroleras, como Repsol, Chevron o Exxon Mobil, bajaron.",
+      "porque": "El petróleo más barato abarata la gasolina, el transporte y los billetes de avión.",
+      "teAfecta": "Si la caída se mantiene, debería notarse en el precio del combustible en las gasolineras en las próximas semanas.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Por qué cae. Comercio TV lo relaciona con una resolución de la Cámara de Representantes de EE. UU. para frenar la guerra con Irán y con el cambio de Gobierno en Israel, que el mercado interpreta como una posible reducción de la tensión en Oriente Medio.",
+          "Los ganadores. United (+11%), American (+9%), Delta (+7%), JetBlue y Frontier (+14%), según Comercio TV. En España, IAG subió un 3,04%.",
+          "Los perdedores. Chevron y Exxon Mobil cayeron más de un 5% en Wall Street, y Repsol fue de los valores más castigados del IBEX 35.",
+          "Contexto. El combustible es uno de los mayores costes de una aerolínea, así que su precio pesa mucho en sus beneficios."
+        ],
+        "claves": [
+          "Mínimos desde agosto",
+          "Aerolíneas al alza",
+          "Petroleras a la baja"
+        ],
+        "glosario": [
+          {
+            "termino": "Brent",
+            "definicion": "El petróleo de referencia en Europa. Su precio se fija en dólares por barril."
+          },
+          {
+            "termino": "Prima de riesgo geopolítico",
+            "definicion": "Lo que sube el precio del petróleo por el miedo a conflictos que corten el suministro. Si el miedo baja, el precio también."
+          }
+        ],
+        "ahora": "Si la bajada llega a las gasolineras."
+      },
+      "fuentes": [
+        {
+          "nombre": "Comercio TV: aerolíneas y petróleo",
+          "url": "https://www.comercio.tv/p/wall-street-cierre-11-diciembre-nasdaq-aerolineas"
+        },
+        {
+          "nombre": "Estrategias de Inversión: el cierre del IBEX 35",
+          "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/ibex-35-cierre-de-la-bolsa-espanola-11-diciembre-n-978167"
+        }
+      ]
+    },
+    {
+      "tema": "Política económica",
+      "titulo": "EE. UU. evita el cierre del Gobierno: qué es una ley de financiación provisional",
+      "cifra": {
+        "valor": "82-14",
+        "texto": "Votos en el Senado a favor de la ley"
+      },
+      "resumen": "El Senado de EE. UU. aprobó el viernes, a pocas horas del plazo, una ley que financia la mayoría de las agencias federales hasta el 19 de marzo de 2027, con los niveles de gasto actuales. Solo falta la firma de Trump.",
+      "porque": "Un cierre del Gobierno paraliza servicios públicos y deja sin cobrar a muchos empleados federales, lo que frena la economía.",
+      "teAfecta": "Los cierres largos en EE. UU. retrasan datos económicos clave y suelen poner nerviosos a los mercados.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Qué es. En lugar de aprobar el presupuesto completo, el Congreso prorroga el gasto actual unos meses. Así se gana tiempo para negociar.",
+          "El precedente. El último cierre, entre octubre y noviembre de 2025, duró 43 días, el más largo de la historia del país.",
+          "Lo que se quedó fuera. El líder republicano del Senado, John Thune, intentó sumar a la ley la de defensa, una ley agrícola de cinco años y fondos extra para el Pentágono, según AFP. No salió adelante.",
+          "Lo que queda. Las grandes disputas sobre gasto, defensa y otras prioridades se aplazan hasta marzo."
+        ],
+        "claves": [
+          "Hasta el 19 de marzo",
+          "Senado: 82-14",
+          "Falta la firma de Trump"
+        ],
+        "glosario": [
+          {
+            "termino": "Cierre del Gobierno",
+            "definicion": "Cuando el Congreso no aprueba dinero a tiempo y las agencias federales dejan de funcionar, salvo los servicios esenciales."
+          },
+          {
+            "termino": "Resolución de continuidad",
+            "definicion": "Una ley que mantiene el gasto público al nivel actual durante un tiempo, mientras se negocia el presupuesto definitivo."
+          }
+        ],
+        "ahora": "La firma de Trump y la negociación de marzo."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): el Senado salva el presupuesto",
+          "url": "https://www.infobae.com/america/agencias/2026/12/12/el-senado-de-eeuu-salva-el-presupuesto-y-deja-para-marzo-las-grandes-negociaciones/"
+        },
+        {
+          "nombre": "Primicias: qué financia la ley",
+          "url": "https://www.primicias.ec/internacional/senado-estados-unidos-ley-financiacion-cierre-gobierno-trump-139273/"
+        },
+        {
+          "nombre": "AFP (vía Yahoo): el intento de Thune",
+          "url": "https://es-us.noticias.yahoo.com/congreso-eeuu-aprueba-ley-financiaci%C3%B3n-024835683.html"
+        }
+      ]
+    }
+  ]
+}
