@@ -229,6 +229,12 @@ async function portada() {
         "</aside>";
     }
     html += "</section>";
+    if (ed.audio && ed.audio.url) {
+      html += '<section class="podcast" aria-label="Podcast del día">' +
+        '<div class="podcast-texto"><b>Escucha la edición</b><span>Las noticias de hoy, en audio' + (ed.audio.duracion ? " · " + esc(ed.audio.duracion) : "") + "</span></div>" +
+        '<audio controls preload="none" src="' + esc(ed.audio.url) + '">Tu navegador no puede reproducir el audio. <a href="' + esc(ed.audio.url) + '">Descárgalo aquí</a>.</audio>' +
+        "</section>";
+    }
     html += (Date.now() >= Date.parse("2026-11-29T21:00:00+01:00")
       ? '<a class="aviso-29n aviso-resultados" href="resultados-29n.html"><span class="mini-bandera" aria-hidden="true"></span><b>Resultados 29N, en interactivo</b> El hemiciclo escaño a escaño, el pactómetro y lo que pasa ahora →</a>'
       : '<a class="aviso-29n" href="29n.html"><span class="punto" style="background:#E9C23F"></span><b>Especial 29N</b> Qué propone cada partido y el diario de la campaña →</a>');
