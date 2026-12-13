@@ -1,6 +1,19 @@
 {
   "ediciones": [
     {
+      "fecha": "2026-12-13",
+      "numero": 30,
+      "resumen": "Puigdemont vuelve al Parlament, la JEC tumba los recursos de Vox, el G20 en Miami y el 0-6 del Barça",
+      "secciones": [
+        "espana",
+        "economia",
+        "internacional",
+        "sociedad",
+        "ciencia",
+        "deportes"
+      ]
+    },
+    {
       "fecha": "2026-12-12",
       "numero": 29,
       "resumen": "Vuelve Puigdemont, la JEC rechaza los recursos de Vox, semana negra en bolsa y la primera directora de la RAE",

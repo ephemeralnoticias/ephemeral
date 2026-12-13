@@ -1,0 +1,430 @@
+{
+  "fecha": "2026-12-13",
+  "numero": 30,
+  "minutos": 6,
+  "titular": "Puigdemont vuelve al Parlament y pide «continuar la batalla». La Junta Electoral rechaza todos los recursos de Vox y desbloquea las credenciales.",
+  "entradilla": "Hoy, el regreso de Puigdemont y las reacciones, el fin de los recursos sobre el voto exterior y una semana con tres bancos centrales que podrían subir los tipos. Además, la Lotería de Navidad, la cumbre del G20 en el club de golf de Trump, los ataques en Zaporiyia, los timos navideños, por qué la cerveza atrae a los mosquitos, el 0-6 del Barça y la final del Mundial sub-17.",
+  "dato": {
+    "seccion": "ciencia",
+    "cifra": "45%",
+    "frase": "Es cuánto más atraían a los mosquitos las personas que habían bebido cerveza en las 12 horas anteriores, según un estudio en un festival de música neerlandés.",
+    "detalle": "Compartir cama la noche anterior aumentaba la atracción un 46%. En cambio, la crema solar la reducía un 48% en quienes se habían duchado hacía poco."
+  },
+  "noticias": [
+    {
+      "seccion": "espana",
+      "titulo": "Puigdemont vuelve al Parlament tras nueve años y llama a «continuar la batalla»",
+      "partidos": [
+        "junts",
+        "erc",
+        "pp",
+        "vox",
+        "psoe"
+      ],
+      "resumen": "Carles Puigdemont regresó ayer a Barcelona y entró en el Parlament por primera vez desde 2017. «Después de nueve años vuelvo a casa», dijo en un discurso en el que defendió que el referéndum de 2017 fue «democrático». PP y Vox criticaron la ley de amnistía que le ha permitido volver; el Govern habló de una etapa de «convivencia».",
+      "porque": "Su regreso reabre el debate sobre la amnistía justo cuando se negocia un nuevo Gobierno en España.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El día. Llegó al parque de la Ciutadella poco antes de las 12:00, donde le esperaban unas 8.000 personas, según El Nacional. Entró en la cámara con el presidente del Parlament, Josep Rull, que habló de un «día histórico», y se reencontró con Oriol Junqueras y los miembros de su Govern de 2017.",
+          "El discurso. Duró unos diez minutos. Dijo que el retorno «es una victoria» y que tiene «ganas de continuar», y terminó con un «¡Viva Cataluña libre!».",
+          "Las críticas. El PP lo calificó de «último ejemplo de la degradación» a la que, a su juicio, el PSOE ha sometido a España. Ignacio Garriga, de Vox, habló de «exaltación de una forma más de corrupción: garantizar impunidad a cambio de investiduras».",
+          "Los apoyos. El PSOE pidió vivirlo «con normalidad». La portavoz del Govern, Sílvia Paneque, habló de abrir una etapa de «convivencia, no confrontación y cohesión social». Según El Nacional, el president Salvador Illa lo recibirá en el Palau de la Generalitat la semana del 21 de diciembre."
+        ],
+        "claves": [
+          "«Vuelvo a casa»",
+          "Unas 8.000 personas",
+          "Illa lo recibirá antes de Navidad"
+        ],
+        "ahora": "Su encuentro con Illa y su papel en Junts."
+      },
+      "fuentes": [
+        {
+          "nombre": "Infobae: el discurso de Puigdemont",
+          "url": "https://www.infobae.com/espana/2026/12/12/carles-puigdemont-defiende-que-el-referendum-de-independencia-fue-democratico-y-legitimo-en-su-regreso-a-cataluna-nueve-anos-despues/"
+        },
+        {
+          "nombre": "The Objective: la llegada al Parlament",
+          "url": "https://theobjective.com/espana/politica/2026-12-12/regreso-carles-puigdemont-espana/directo/"
+        },
+        {
+          "nombre": "El Nacional: la entrada en la cámara",
+          "url": "https://www.elnacional.cat/es/politica/puigdemont-entra-nuevo-en-parlament-despues-mas-nueve-anos-exilio-con-canto-segadors_1739346_102.html"
+        },
+        {
+          "nombre": "El Nacional: el directo y las reacciones",
+          "url": "https://www.elnacional.cat/es/politica/puigdemont-en-catalunya-directo-ultima-hora-imagenes-reacciones-regreso-president_13401_126.html"
+        },
+        {
+          "nombre": "Última Hora: PP y Vox, contra la amnistía",
+          "url": "https://www.ultimahora.es/noticias/nacional/2026/12/12/2768755/vox-cargan-contra-ley-amnistia-tras-regreso-cataluna-puigdemont.html"
+        },
+        {
+          "nombre": "Infobae: las reacciones en directo",
+          "url": "https://www.infobae.com/espana/2026/12/12/ultima-hora-del-regreso-de-carles-puigdemont-a-espana-en-directo-su-vuelo-va-ya-camino-de-barcelona/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-13-puerta.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "La Junta Electoral rechaza todos los recursos de Vox contra el voto exterior",
+      "partidos": [
+        "vox",
+        "psoe",
+        "pp"
+      ],
+      "resumen": "La Junta Electoral Central rechazó ayer los 35 recursos de Vox que le quedaban sobre el voto de los españoles en el extranjero, después de tumbar una primera tanda el viernes. Ordena proclamar a los diputados electos, lo que desbloquea la entrega de credenciales en el Congreso.",
+      "porque": "Cierra la vía administrativa a la impugnación y deja despejado el camino para constituir las Cortes el 23 de diciembre.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Por qué los rechaza. Muchos llegaron fuera de plazo. En el resto, la Junta recuerda que la ley solo permite reclamar por incidencias recogidas en las actas, no pedir una revisión general, y que obtener resultados distintos de los esperados no es un indicio de irregularidad.",
+          "Las actas. En Madrid y Toledo, los representantes de Vox estuvieron presentes en el recuento y firmaron las actas sin objeciones, según la Junta.",
+          "La versión de Vox. Justificó presentar algunos recursos más tarde porque necesitaba conocer el voto exterior de otras provincias para detectar lo que considera anomalías, según Canal 4 Diario.",
+          "Lo que queda. Contra estos acuerdos no cabe recurso administrativo. Vox aún podría presentar un recurso contencioso-electoral ante los tribunales contra la proclamación de los electos."
+        ],
+        "claves": [
+          "35 recursos rechazados",
+          "Credenciales desbloqueadas",
+          "Queda la vía judicial"
+        ],
+        "ahora": "Si Vox acude a los tribunales y la reunión de Sánchez y Feijóo, mañana."
+      },
+      "fuentes": [
+        {
+          "nombre": "infoLibre: la JEC rechaza todos los recursos",
+          "url": "https://www.infolibre.es/politica/junta-electoral-central-rechaza-recursos-vox-voto-exterior_1_2242440.html"
+        },
+        {
+          "nombre": "The Objective: los motivos de la Junta",
+          "url": "https://theobjective.com/espana/politica/2026-12-12/junta-electoral-vox/"
+        },
+        {
+          "nombre": "Demócrata: 35 circunscripciones",
+          "url": "https://www.democrata.es/politica/la-jec-rechaza-los-recursos-de-vox-sobre-el-voto-exterior-en-35-circunscripciones/"
+        },
+        {
+          "nombre": "Canal 4 Diario: la explicación de Vox sobre los plazos",
+          "url": "https://canal4diario.com/29n/2026/12/12/la-junta-electoral-rechaza-el-recurso-de-vox-contra-el-voto-exterior-en-balears-y-otras-12-circunscripciones/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-13-sello.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "Supersemana de bancos centrales: el BCE, Inglaterra y Japón podrían subir los tipos el jueves",
+      "partidos": [],
+      "resumen": "Tras la subida de la Reserva Federal, los analistas esperan que el Banco Central Europeo (BCE), el Banco de Inglaterra y el Banco de Japón suban también los tipos de interés esta semana, 0,25 puntos cada uno. El BCE anunciará su decisión el jueves a las 14:15.",
+      "porque": "Una subida del BCE encarecería las hipotecas variables y los préstamos en España.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El BCE. Se espera que suba su tipo principal del 2,65% al 2,90%, según InvestingLive. Christine Lagarde dará una rueda de prensa a las 14:45.",
+          "Los demás. El Banco de Inglaterra, a las 13:00 del jueves, pasaría del 4% al 4,25%. El Banco de Japón decidiría en la madrugada del viernes, del 1,25% al 1,50%.",
+          "Más citas. El martes se publican los precios de producción de EE. UU.; el miércoles, sus ventas minoristas; el jueves, Micron presenta resultados, y el viernes, el Banco de España actualiza sus previsiones.",
+          "Para tu bolsillo. Si el BCE sube, el euríbor, al que están ligadas muchas hipotecas, suele moverse también al alza."
+        ],
+        "claves": [
+          "BCE: jueves, 14:15",
+          "Se espera +0,25 puntos",
+          "Tres bancos en dos días"
+        ],
+        "ahora": "La decisión del BCE y lo que diga Lagarde."
+      },
+      "fuentes": [
+        {
+          "nombre": "InvestingLive: la agenda de la semana",
+          "url": "https://investinglive.com/es/noticias/que-nos-espera-la-proxima-semana-ventas-minoristas-de-eeuu-y-tres-grandes-decisiones-de-bancos-centrales/"
+        },
+        {
+          "nombre": "El Boletín: la agenda financiera",
+          "url": "https://www.elboletin.com/la-reunion-sanchez-feijoo-y-la-cumbre-del-g20-marcan-la-agenda-financiera-y-politica-del-lunes/"
+        },
+        {
+          "nombre": "FX Broker Trust (en inglés): tres subidas previstas",
+          "url": "https://www.fxbrokertrust.com/insights/market-preview-dec-1418-us-retail-sales-and-three-central-bank-decisions"
+        },
+        {
+          "nombre": "The Connect Money (en inglés): Oracle y Micron",
+          "url": "https://www.theconnectmoney.com/en-us/articles/4785"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-13-bancos.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "La Lotería de Navidad repartirá 2.870 millones, 98 más que el año pasado",
+      "partidos": [],
+      "resumen": "El sorteo extraordinario de Navidad se celebra el martes 22 de diciembre en el Teatro Real de Madrid y repartirá 2.870 millones de euros en premios. El décimo cuesta 20 euros y el Gordo paga 400.000 euros por décimo.",
+      "porque": "Es el sorteo más popular del año: el año pasado cada habitante gastó de media unos 72 euros en él.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Las cifras. Se han emitido 205 millones de décimos, según Europa Press. Este año todas las bolas serán nuevas.",
+          "El año pasado. Las ventas sumaron 3.554 millones de euros, un 1,4% más, y el gasto medio fue de 72,36 euros por habitante. Castilla y León fue la comunidad que más gastó: 118 euros por persona.",
+          "Cuándo comprar. El último día para comprar un décimo es el 21 de diciembre, según Vozpópuli.",
+          "Ojo con Hacienda. Los premios de más de 40.000 euros pagan un 20% de impuesto sobre la parte que supera esa cantidad, así que un décimo del Gordo se queda en unos 328.000 euros."
+        ],
+        "claves": [
+          "2.870 millones en premios",
+          "Décimo: 20 euros",
+          "Sorteo: martes 22"
+        ],
+        "ahora": "El sorteo, el día 22 desde las 08:30."
+      },
+      "fuentes": [
+        {
+          "nombre": "Ara: todo sobre el sorteo",
+          "url": "https://es.ara.cat/sociedad/loteria-navidad-2026-premios-horario-has-sorteo-gorda_1_5933462.html"
+        },
+        {
+          "nombre": "Europa Press (vía Onda Vasca): 2.870 millones en premios",
+          "url": "https://www.ondavasca.com/los-decimos-de-la-loteria-de-navidad-2026-ya-estan-a-la-venta/amp/"
+        },
+        {
+          "nombre": "Vozpópuli: hasta cuándo se puede comprar",
+          "url": "https://www.vozpopuli.com/loterias/loteria-navidad/cuando-es-el-ultimo-dia-para-comprar-loteria-de-navidad-2026.html"
+        },
+        {
+          "nombre": "Noticias de Navarra: las ventas de 2025",
+          "url": "https://www.noticiasdenavarra.com/loteria-de-navidad/2025/12/22/cobrar-premios-sorteo-loteria-navidad-sorteo-10500909.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-13-bombo.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "El G20 se reúne mañana en el club de golf de Trump en Miami",
+      "partidos": [],
+      "resumen": "Los líderes de las grandes economías del mundo se reúnen el lunes y el martes en el Trump National Doral, un club de golf propiedad de la familia del presidente de EE. UU., cerca de Miami. España, invitada, enviará al vicepresidente primero, Carlos Cuerpo, en lugar de Pedro Sánchez.",
+      "porque": "El G20 reúne a los países que suman la mayor parte de la economía mundial, y la cumbre puede marcar las relaciones comerciales y la guerra de Ucrania.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Quién va. Diecinueve países, la Unión Europea, la Unión Africana y 15 invitados. Sudáfrica quedó excluida por decisión de Trump. Rusia estará representada por su ministro de Exteriores, Serguéi Lavrov, aunque Trump dijo que Putin participará por videoconferencia.",
+          "Los temas. Ucrania y las tensiones comerciales. El martes, Trump cenará con el presidente chino, Xi Jinping, en su cuarto encuentro del año.",
+          "La sede. La Casa Blanca asegura que el club de la familia Trump acoge la cumbre «a precio de coste».",
+          "Expectativas. Según El Tiempo, no se esperan grandes avances diplomáticos."
+        ],
+        "claves": [
+          "Lunes y martes",
+          "Carlos Cuerpo, por España",
+          "Cena Trump-Xi"
+        ],
+        "ahora": "Si hay declaración conjunta y lo que salga de la cena con Xi."
+      },
+      "fuentes": [
+        {
+          "nombre": "Excélsior: los líderes llegan a Miami",
+          "url": "https://www.excelsior.com.mx/internacional/lideres-g20-llegan-miami"
+        },
+        {
+          "nombre": "El Tiempo: lo que se espera de la cumbre",
+          "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/se-acerca-la-cumbre-del-g20-un-debilitado-donald-trump-buscara-deslumbrar-a-los-lideres-mundiales-desde-miami-3608719"
+        },
+        {
+          "nombre": "Revista Mercado: quién va a Doral",
+          "url": "https://revistamercado.do/money-invest/cumbre-g20-2026-doral-miami-quienes-van/"
+        },
+        {
+          "nombre": "EFE (vía Unitel): la agenda internacional",
+          "url": "https://unitel.bo/noticias/agencias/domingo-13-de-diciembre-de-2026-0200-gmt-NL25484584"
+        },
+        {
+          "nombre": "Infobae: el anuncio de la sede",
+          "url": "https://www.infobae.com/estados-unidos/2025/09/06/trump-anuncio-que-la-cumbre-de-lideres-del-g20-de-2026-se-celebrara-en-diciembre-en-la-ciudad-de-miami/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-13-cumbre.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "Ataques rusos contra dos autobuses en Zaporiyia dejan 27 muertos",
+      "partidos": [],
+      "resumen": "Los ataques rusos del viernes contra un minibús y un autobús urbano en Zaporiyia (sur de Ucrania) causaron 27 muertos, entre ellos un niño, y 50 heridos, según el Servicio de Emergencias ucraniano. El presidente Zelenski los calificó de «salvajes» y «deliberados».",
+      "porque": "Llega tras una semana de fuertes bombardeos sobre Ucrania y justo antes de la cumbre del G20, donde la guerra será uno de los temas.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Qué pasó. Un minibús fue alcanzado por la mañana y un autobús municipal, por la tarde. Entre los 50 heridos hay cinco niños.",
+          "Kiev. El viernes, un coche bomba mató a cuatro militares en el centro de la capital. El servicio de seguridad ucraniano atribuye el atentado a Rusia y ha identificado como sospechoso a un militar retirado con vínculos con ese país.",
+          "Más ataques. Rusia lanzó 16 misiles balísticos contra Kiev y Dnipro entre el jueves y el viernes, y 151 drones en la noche del viernes al sábado, de los que Ucrania dice haber neutralizado 134.",
+          "La versión rusa. Putin advirtió a Trump de que Rusia responderá con «duras medidas» si drones ucranianos atacan el enclave ruso de Kaliningrado."
+        ],
+        "claves": [
+          "27 muertos",
+          "50 heridos",
+          "Coche bomba en Kiev"
+        ],
+        "ahora": "Si Ucrania aparece en la cumbre del G20."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): suben a 27 los muertos",
+          "url": "https://www.infobae.com/america/agencias/2026/12/12/suben-a-27-los-civiles-muertos-por-los-ataques-rusos-del-viernes-contra-zaporiyia/"
+        },
+        {
+          "nombre": "Cooperativa: el coche bomba de Kiev",
+          "url": "https://www.cooperativa.cl/noticias/mundo/europa/ucrania/ataque-ruso-contra-dos-buses-en-zaporiyia-deja-al-menos-27-muertos/2026-12-12/074833.html"
+        },
+        {
+          "nombre": "Infobae: drones y Kaliningrado",
+          "url": "https://www.infobae.com/america/mundo/2026/12/12/ucrania-denuncio-otro-ataque-nocturno-ruso-con-151-drones-dijo-que-neutralizo-134/"
+        },
+        {
+          "nombre": "Infobae: 16 misiles contra Kiev y Dnipro",
+          "url": "https://www.infobae.com/america/mundo/2026/12/11/rusia-lanzo-un-nuevo-ataque-con-16-misiles-balisticos-contra-un-puente-y-otras-infraestructuras-de-kiev/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-13-ciudad.svg"
+    },
+    {
+      "seccion": "sociedad",
+      "titulo": "Tarjetas regalo, sorteos y premios de lotería falsos: los timos de estas Navidades",
+      "partidos": [],
+      "resumen": "Maldita.es alerta de varios timos que circulan estos días: una tarjeta regalo de 200 euros de Mercadona, un árbol de Navidad rebajado de una tienda estadounidense y un supuesto premio de lotería guardado en el Banco de España. Todos buscan tus datos o tu dinero.",
+      "porque": "En estas fechas, los estafadores usan la estética navideña y nombres de marcas conocidas para parecer creíbles.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "La falsa tarjeta de Mercadona. Te pide responder una encuesta, compartir el enlace por WhatsApp, descargar una app y dar tu teléfono. Mercadona asegura que no hace promociones ni sorteos en su web.",
+          "El falso premio de lotería. Llega por correo, fax o teléfono y te pide pagar antes de cobrar. El Banco de España recuerda que no ofrece servicios bancarios a particulares.",
+          "Cómo se cobra de verdad. Los premios pequeños se cobran en los puntos de venta, y los de más de 6.000 euros, solo en entidades financieras autorizadas.",
+          "Cómo detectarlo. Mira que la dirección web sea la oficial de la marca, desconfía de cualquier premio que exija pagar antes y no compartas datos personales ni bancarios para participar en un sorteo."
+        ],
+        "claves": [
+          "Revisa la dirección web",
+          "Nunca pagues para cobrar",
+          "No des tus datos"
+        ],
+        "ahora": "Más timos en la recta final hacia el sorteo del día 22."
+      },
+      "fuentes": [
+        {
+          "nombre": "Maldita.es: los timos de estas Navidades",
+          "url": "https://maldita.es/prebunking/20261211/cuidado-con-los-timos-que-te-estan-intentando-colar-en-las-navidades-de-2026/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-13-regalo.svg"
+    },
+    {
+      "seccion": "ciencia",
+      "titulo": "Beber cerveza te hace un 45% más atractivo para los mosquitos, según un estudio",
+      "partidos": [],
+      "resumen": "Un estudio con 465 personas en un festival de música de los Países Bajos ha encontrado que quienes habían bebido cerveza en las 12 horas anteriores atraían un 45% más a los mosquitos. La crema solar, en cambio, los alejaba.",
+      "porque": "Los mosquitos transmiten enfermedades como la malaria y el dengue, y saber qué los atrae ayuda a protegerse.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Cómo lo hicieron. Investigadores del Centro Médico de la Universidad Radboud colocaron mosquitos de una especie que transmite la malaria en una jaula. Podían oler el brazo de un voluntario a través de una barrera transparente, pero no picarle, o elegir agua con azúcar.",
+          "Los resultados. Además de la cerveza, haber compartido cama la noche anterior aumentaba la atracción un 46%. La crema solar la reducía un 48% en quienes se habían duchado en las seis horas previas. El perfume no influía.",
+          "Dónde se publica. En la revista PLOS Neglected Tropical Diseases, el 10 de diciembre.",
+          "Las limitaciones. Los autores reconocen que un festival es un entorno menos controlado que un laboratorio y que sus asistentes no representan a toda la población."
+        ],
+        "claves": [
+          "Cerveza: +45%",
+          "Crema solar: −48%",
+          "465 participantes"
+        ],
+        "ahora": "Explicar por qué el alcohol atrae a los mosquitos, algo que aún no se sabe."
+      },
+      "fuentes": [
+        {
+          "nombre": "Infobae: el estudio de los mosquitos",
+          "url": "https://www.infobae.com/peru/2026/12/12/dengue-beber-cerveza-atrae-mas-a-los-mosquitos-esto-encontro-un-estudio-cientifico/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-13-mosquito.svg"
+    },
+    {
+      "seccion": "deportes",
+      "titulo": "El Barça golea 0-6 al Málaga y saca 11 puntos al Madrid, que juega hoy",
+      "partidos": [],
+      "resumen": "El Barcelona ganó 0-6 en La Rosaleda con dobletes de Fermín López y Gabriel Jesus y goles de Raphinha y Adeyemi. Suma 48 puntos y saca 11 al Real Madrid y 14 al Atlético, que juegan hoy.",
+      "porque": "Es la décima victoria seguida del Barça en todas las competiciones, y amplía su ventaja como líder antes del parón navideño.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Los goles. Fermín marcó en los minutos 15 y 33; Raphinha, de penalti, en el descuento de la primera parte; Gabriel Jesus, en el 76 y el 80, y Adeyemi cerró la goleada en el 85.",
+          "La racha. Diez victorias seguidas entre todas las competiciones, siete de ellas en LaLiga, pese a tener seis bajas.",
+          "El rival. El Málaga sigue último y sin victorias.",
+          "Hoy. El Atlético recibe al Valencia en el Metropolitano y el Real Madrid, al Osasuna en el Bernabéu, a las 21:00. Si gana, se quedaría a ocho puntos."
+        ],
+        "claves": [
+          "Málaga 0-6 Barça",
+          "48 puntos",
+          "10 victorias seguidas"
+        ],
+        "ahora": "Los partidos del Madrid y el Atlético, hoy."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): crónica del Málaga-Barça",
+          "url": "https://www.infobae.com/america/agencias/2026/12/12/cronica-del-malaga-cf-fc-barcelona-0-6/"
+        },
+        {
+          "nombre": "Vavel: los minutos de los goles",
+          "url": "https://www.vavel.com/es/futbol/2026/12/12/1283382-malaga-vs-barcelona-en-vivo-y-en-directo-laliga.html"
+        },
+        {
+          "nombre": "Cinemedios: la racha del Barça",
+          "url": "https://cinemedios.com/noticias/malaga-barcelona-0-6-resumen-goles-laliga-2026/"
+        },
+        {
+          "nombre": "EFE (vía Infobae): la agenda deportiva del domingo",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/12/domingo-13-de-diciembre-de-2026/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-13-goleada.svg"
+    },
+    {
+      "seccion": "deportes",
+      "titulo": "España juega hoy la final del Mundial sub-17 ante Italia, el único título que le falta",
+      "partidos": [],
+      "resumen": "La selección española sub-17 se enfrenta hoy a Italia a las 17:00 en Doha (Catar) en la final del Mundial de la categoría. Es el único gran título que todavía no tiene la Federación Española de Fútbol.",
+      "porque": "Ninguno de los dos países lo ha ganado nunca, así que habrá un campeón inédito.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El camino. España eliminó a Senegal en semifinales en los penaltis (4-2), tras un 0-0. Italia goleó 3-0 a Francia.",
+          "Las finales anteriores. España ha jugado cuatro finales del Mundial sub-17, la última en 2017, y las perdió todas.",
+          "El partido. Se juega en el estadio Ahmed bin Ali y lo arbitrará el argentino Sebastián Zunino.",
+          "Lo que está en juego. Según la Federación, es el único título que falta en su palmarés."
+        ],
+        "claves": [
+          "Hoy, 17:00",
+          "España-Italia",
+          "Campeón inédito"
+        ],
+        "ahora": "El resultado, mañana en ephemeral."
+      },
+      "fuentes": [
+        {
+          "nombre": "RFEF: la final del Mundial sub-17",
+          "url": "https://rfef.es/es/noticias/espana-italia-fecha-hora-y-donde-ver-la-final-del-mundial-sub-17"
+        },
+        {
+          "nombre": "CRHoy: el camino a la final",
+          "url": "https://crhoy.com/deportes/espana-e-italia-disputaran-la-final-del-mundial-sub-17/"
+        },
+        {
+          "nombre": "El Gráfico: el árbitro de la final",
+          "url": "https://www.elgrafico.com.ar/articulo/1147/104413/habra-un-campeon-inedito-en-el-mundial-sub-17-cuando-y-quienes-jugaran-la-gran-final-con-presencia-argentina"
+        },
+        {
+          "nombre": "EFE (vía Infobae): la agenda deportiva del domingo",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/12/domingo-13-de-diciembre-de-2026/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-13-copa.svg"
+    }
+  ],
+  "bulo": {
+    "titulo": "Un vídeo de laSexta muestra a jóvenes marroquíes contando que les pagaron 50 euros por votar al PSOE en Melilla",
+    "texto": "Falso. El vídeo se ha generado con inteligencia artificial. Lleva la etiqueta de «contenido de IA» en las plataformas donde se ha publicado, y la cuenta que lo difunde se presenta como productora audiovisual de IA.",
+    "verificador": "Maldita.es",
+    "url": "https://maldita.es/desinfo/20261211/este-video-muestra-una-entrevista-de-la-sexta-a-jovenes-marroquies-explicando-que-les-ofrecieron-50-euros-a-cada-uno-para-incluirlos-en-el-censo-llevarlos-en-furgoneta-a-melilla-y-votar-al-psoe/",
+    "nota": "El Ministerio del Interior niega a Maldita.es que haya una investigación policial abierta sobre el voto en Melilla. Antes de compartir un vídeo, busca la etiqueta de IA y comprueba si el medio que aparece lo ha publicado."
+  }
+}

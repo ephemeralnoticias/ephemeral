@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12",
+  "actualizado": "2026-12-13",
   "votacion": "2026-11-29T09:00:00+01:00",
   "porque": {
     "titulo": "Por qué votamos ahora",
@@ -866,6 +866,30 @@
     }
   },
   "diario": [
+    {
+      "fecha": "2026-12-13",
+      "titulo": "La JEC rechaza todos los recursos de Vox y ordena proclamar a los diputados",
+      "partidos": [
+        "vox",
+        "psoe",
+        "pp"
+      ],
+      "texto": "La Junta Electoral Central rechazó el sábado los 35 recursos que le quedaban de Vox contra el voto exterior, muchos por llegar fuera de plazo y el resto por no aportar indicios objetivos, y ordenó proclamar a los diputados electos. Contra sus acuerdos no cabe recurso administrativo; queda la vía contencioso-electoral. Sánchez y Feijóo se reúnen el lunes en la Moncloa.",
+      "fuentes": [
+        {
+          "nombre": "infoLibre: la JEC rechaza todos los recursos",
+          "url": "https://www.infolibre.es/politica/junta-electoral-central-rechaza-recursos-vox-voto-exterior_1_2242440.html"
+        },
+        {
+          "nombre": "The Objective: los motivos de la Junta",
+          "url": "https://theobjective.com/espana/politica/2026-12-12/junta-electoral-vox/"
+        },
+        {
+          "nombre": "Demócrata: 35 circunscripciones",
+          "url": "https://www.democrata.es/politica/la-jec-rechaza-los-recursos-de-vox-sobre-el-voto-exterior-en-35-circunscripciones/"
+        }
+      ]
+    },
     {
       "fecha": "2026-12-12",
       "titulo": "La JEC rechaza los recursos de Vox al voto exterior; Sánchez y Feijóo se reúnen el lunes",

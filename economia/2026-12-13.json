@@ -1,0 +1,325 @@
+{
+  "fecha": "2026-12-13",
+  "numero": 22,
+  "minutos": 10,
+  "titular": "El euro acaba la semana en 1,078, el IBEX 35 en 19.042 y Wall Street pierde un 3%. Llega una semana con el BCE, el Banco de Inglaterra y el de Japón.",
+  "entradilla": "Las noticias económicas del día, explicadas desde cero. Pulsa «Abrir» en cada una para la versión larga, con un glosario y lo que significa para tu bolsillo.",
+  "dato": {
+    "cifra": "2,90%",
+    "frase": "Es el nivel al que los analistas esperan que el Banco Central Europeo suba su tipo de interés principal el jueves, desde el 2,65% actual.",
+    "detalle": "Sería una subida de 0,25 puntos. El mismo día decide el Banco de Inglaterra y, de madrugada, el Banco de Japón."
+  },
+  "noticias": [
+    {
+      "tema": "Divisas",
+      "titulo": "Euro-dólar: el euro cierra la semana en 1,078, a la espera del BCE",
+      "cifra": {
+        "valor": "1,0783",
+        "texto": "Dólares por euro al cierre del viernes"
+      },
+      "resumen": "El euro terminó la semana en torno a 1,0783 dólares, según Estrategias de Inversión. El mercado espera ahora la reunión del Banco Central Europeo del jueves, que podría subir los tipos de interés.",
+      "porque": "El euro-dólar decide cuánto pagamos por lo que se compra en dólares: petróleo, tecnología, viajes o suscripciones.",
+      "teAfecta": "Cuanto más vale el euro, más baratas salen las compras en dólares. Si el BCE sube los tipos el jueves, el euro podría fortalecerse.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "La semana pasada. La Fed subió los tipos y anticipó más subidas, y la inflación de EE. UU. se mantuvo en el 3,7%. Las dos cosas empujaron al dólar.",
+          "Esta semana. El jueves decide el Banco Central Europeo (BCE). Si sube los tipos, como esperan los analistas, la diferencia con EE. UU. se reduciría y eso suele apoyar al euro.",
+          "Más datos. El martes, los precios de producción de EE. UU.; el miércoles, sus ventas minoristas."
+        ],
+        "claves": [
+          "1,0783 dólares",
+          "Mercado cerrado hasta el lunes",
+          "BCE: jueves"
+        ],
+        "glosario": [
+          {
+            "termino": "Diferencial de tipos",
+            "definicion": "La diferencia entre los tipos de interés de dos países. El dinero tiende a ir hacia donde paga más, y eso mueve las monedas."
+          },
+          {
+            "termino": "Tipo de cambio",
+            "definicion": "Cuántas unidades de una moneda hacen falta para comprar otra. 1,0783 significa que un euro vale 1,0783 dólares."
+          }
+        ],
+        "ahora": "La decisión del BCE, el jueves a las 14:15."
+      },
+      "fuentes": [
+        {
+          "nombre": "Estrategias de Inversión: la bolsa del viernes",
+          "url": "https://www.estrategiasdeinversion.com/actualidad/la-bolsa-hoy-en-directo/11-12-2026"
+        },
+        {
+          "nombre": "InvestingLive: la agenda de la semana",
+          "url": "https://investinglive.com/es/noticias/que-nos-espera-la-proxima-semana-ventas-minoristas-de-eeuu-y-tres-grandes-decisiones-de-bancos-centrales/"
+        }
+      ]
+    },
+    {
+      "tema": "Bolsa española",
+      "titulo": "El IBEX 35 cerró la semana en 19.042 puntos (−2,18%): qué vigilar ahora",
+      "cifra": {
+        "valor": "19.042,4",
+        "texto": "Puntos al cierre del viernes"
+      },
+      "resumen": "El IBEX 35 terminó la semana en 19.042,40 puntos, tras perder un 2,18%, y está a más de 1.000 puntos de sus máximos de agosto. Esta semana, el foco estará en el Banco Central Europeo y en las nuevas previsiones del Banco de España.",
+      "porque": "El IBEX 35 resume cómo les va en bolsa a las 35 mayores empresas españolas.",
+      "teAfecta": "Si tienes un fondo indexado al IBEX 35 o un plan de pensiones con acciones españolas, la semana pasada perdió valor.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "La semana pasada. El viernes cayeron Repsol, Solaria y la banca, y subieron IAG, la dueña de Iberia, Cellnex y Fluidra. En Europa también hubo caídas: el DAX alemán perdió un 1,13%.",
+          "El petróleo. El barril de West Texas cayó un 7,37% en la semana, según TickDB, lo que suele pesar sobre las petroleras y aliviar a las aerolíneas.",
+          "El BCE. Una subida de tipos suele favorecer a los bancos, que ganan más con sus préstamos, y perjudicar a las empresas muy endeudadas.",
+          "Más citas. El viernes, el Banco de España publica sus nuevas previsiones económicas."
+        ],
+        "claves": [
+          "19.042,40 puntos",
+          "−2,18% en la semana",
+          "BCE: jueves"
+        ],
+        "glosario": [
+          {
+            "termino": "Dividendo",
+            "definicion": "La parte de los beneficios que una empresa reparte entre sus accionistas."
+          },
+          {
+            "termino": "Margen de intereses",
+            "definicion": "Lo que gana un banco por la diferencia entre lo que cobra por prestar y lo que paga por los depósitos. Suele crecer cuando suben los tipos."
+          }
+        ],
+        "ahora": "La apertura del lunes."
+      },
+      "fuentes": [
+        {
+          "nombre": "Estrategias de Inversión: el cierre del IBEX 35",
+          "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/ibex-35-cierre-de-la-bolsa-espanola-11-diciembre-n-978167"
+        },
+        {
+          "nombre": "Estrategias de Inversión: la bolsa del viernes",
+          "url": "https://www.estrategiasdeinversion.com/actualidad/la-bolsa-hoy-en-directo/11-12-2026"
+        },
+        {
+          "nombre": "TickDB: resumen semanal",
+          "url": "https://tickdb.ai/blog/market-analysis/resumen-semanal-13-dic-fed-vs-asia-y-supersemana-de-bancos-centrales-mxl925lc"
+        },
+        {
+          "nombre": "El Boletín: la agenda de la semana",
+          "url": "https://www.elboletin.com/la-reunion-sanchez-feijoo-y-la-cumbre-del-g20-marcan-la-agenda-financiera-y-politica-del-lunes/"
+        }
+      ]
+    },
+    {
+      "tema": "Wall Street",
+      "titulo": "Wall Street pierde un 3% en la semana; ahora, Oracle y Micron ponen a prueba a la IA",
+      "cifra": {
+        "valor": "−3,2%",
+        "texto": "Caída semanal del S&P 500"
+      },
+      "resumen": "El Dow Jones perdió un 3,5% la semana pasada, el S&P 500 un 3,2% y el Nasdaq un 2,5%, según Comercio TV. Esta semana presentan resultados Oracle, el lunes, y Micron, el jueves, dos empresas clave para saber si la inversión en inteligencia artificial está dando frutos.",
+      "porque": "Lo que pasa en Wall Street suele marcar el tono de las bolsas del resto del mundo.",
+      "teAfecta": "Muchos fondos indexados y planes de pensiones invierten en el S&P 500, que ha perdido un 3,2% en cinco días.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Por qué cayó. Las dudas sobre si las grandes tecnológicas podrán pagar sus enormes inversiones en IA, la inflación y la previsión de la Fed de subir más los tipos. El jueves, el Dow Jones se hundió un 3,13%.",
+          "Oracle. Presenta resultados el lunes tras el cierre. Es uno de los grandes proveedores de centros de datos para la IA.",
+          "Micron. Fabrica chips de memoria, imprescindibles para la IA. Publica sus cuentas el jueves.",
+          "Viernes de vencimientos. El viernes vencen a la vez muchos contratos de derivados en EE. UU., la llamada «cuádruple hora bruja», que suele traer movimientos bruscos."
+        ],
+        "claves": [
+          "Dow Jones: −3,5%",
+          "Nasdaq: −2,5%",
+          "Oracle y Micron"
+        ],
+        "glosario": [
+          {
+            "termino": "Cuádruple hora bruja",
+            "definicion": "El día en que vencen a la vez cuatro tipos de contratos de derivados. Ocurre cuatro veces al año y suele mover mucho las bolsas."
+          },
+          {
+            "termino": "Chip de memoria",
+            "definicion": "Un componente que guarda los datos con los que trabaja un ordenador. La IA necesita muchísima memoria."
+          }
+        ],
+        "ahora": "Los resultados de Oracle, el lunes."
+      },
+      "fuentes": [
+        {
+          "nombre": "Comercio TV: la semana en Wall Street",
+          "url": "https://www.comercio.tv/p/wall-street-cierre-11-diciembre-nasdaq-aerolineas"
+        },
+        {
+          "nombre": "TickDB: resumen semanal",
+          "url": "https://tickdb.ai/blog/market-analysis/resumen-semanal-13-dic-fed-vs-asia-y-supersemana-de-bancos-centrales-mxl925lc"
+        },
+        {
+          "nombre": "The Connect Money (en inglés): Oracle y Micron",
+          "url": "https://www.theconnectmoney.com/en-us/articles/4785"
+        }
+      ]
+    },
+    {
+      "tema": "Bancos centrales",
+      "titulo": "Supersemana de bancos centrales: qué esperar del BCE, Inglaterra y Japón",
+      "cifra": {
+        "valor": "3",
+        "texto": "Grandes bancos centrales que deciden entre el jueves y el viernes"
+      },
+      "resumen": "Los analistas esperan que el BCE, el Banco de Inglaterra y el Banco de Japón suban sus tipos de interés 0,25 puntos esta semana. Sería un giro coordinado para frenar una inflación que sigue alta.",
+      "porque": "Una subida del BCE afecta directamente a las hipotecas, los préstamos y los ahorros en España.",
+      "teAfecta": "Si el BCE sube los tipos, el euríbor, la referencia de muchas hipotecas variables, suele subir y las cuotas pueden encarecerse en la próxima revisión.",
+      "minutosMas": 3,
+      "detalle": {
+        "parrafos": [
+          "El BCE. Jueves a las 14:15. Se espera que suba su tipo principal del 2,65% al 2,90%. Christine Lagarde comparece a las 14:45.",
+          "El Banco de Inglaterra. Jueves a las 13:00. Del 4% al 4,25%, aunque se espera que uno de sus nueve miembros vote en contra.",
+          "El Banco de Japón. En la madrugada del viernes. Del 1,25% al 1,50%. Japón tuvo tipos negativos hasta hace poco, así que cada subida allí es noticia.",
+          "Por qué todos a la vez. La inflación sigue por encima del objetivo en muchas economías, y la Reserva Federal de EE. UU. ya ha subido los suyos."
+        ],
+        "claves": [
+          "BCE: 2,65% → 2,90%",
+          "Inglaterra: 4% → 4,25%",
+          "Japón: 1,25% → 1,50%"
+        ],
+        "glosario": [
+          {
+            "termino": "Tipo de refinanciación",
+            "definicion": "El interés al que el BCE presta dinero a los bancos. Es su herramienta principal para influir en el coste del dinero."
+          },
+          {
+            "termino": "Euríbor",
+            "definicion": "El tipo de interés al que se prestan dinero los bancos europeos. Muchas hipotecas variables se calculan a partir de él."
+          },
+          {
+            "termino": "Tipos negativos",
+            "definicion": "Cuando un banco central cobra a los bancos por guardar su dinero, para animarles a prestarlo."
+          }
+        ],
+        "ahora": "Las tres decisiones, entre el jueves y el viernes."
+      },
+      "fuentes": [
+        {
+          "nombre": "InvestingLive: la agenda de la semana",
+          "url": "https://investinglive.com/es/noticias/que-nos-espera-la-proxima-semana-ventas-minoristas-de-eeuu-y-tres-grandes-decisiones-de-bancos-centrales/"
+        },
+        {
+          "nombre": "FX Broker Trust (en inglés): tres subidas previstas",
+          "url": "https://www.fxbrokertrust.com/insights/market-preview-dec-1418-us-retail-sales-and-three-central-bank-decisions"
+        },
+        {
+          "nombre": "El Boletín: la agenda de la semana",
+          "url": "https://www.elboletin.com/la-reunion-sanchez-feijoo-y-la-cumbre-del-g20-marcan-la-agenda-financiera-y-politica-del-lunes/"
+        }
+      ]
+    },
+    {
+      "tema": "Consumo",
+      "titulo": "Lotería de Navidad: 2.870 millones en premios y cuánto se queda Hacienda",
+      "cifra": {
+        "valor": "2.870 M€",
+        "texto": "Premios del sorteo del 22 de diciembre"
+      },
+      "resumen": "El sorteo de Navidad del martes 22 repartirá 2.870 millones de euros, 98 millones más que el año pasado. El décimo cuesta 20 euros y el Gordo paga 400.000 euros por décimo, aunque Hacienda se queda una parte.",
+      "porque": "Es el gasto en juego más popular del año en España: el año pasado se vendieron 3.554 millones de euros.",
+      "teAfecta": "De cada 20 euros que juegas, Loterías destina una parte a premios y el resto a gastos y al Estado. En conjunto, el jugador recupera de media menos de lo que gasta.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Las cifras. 205 millones de décimos emitidos y 2.870 millones en premios, según Europa Press.",
+          "Los impuestos. Los premios de más de 40.000 euros pagan un 20% sobre la parte que supera esa cantidad. Un décimo del Gordo se queda en unos 328.000 euros netos.",
+          "Cómo se cobra. Los premios pequeños, en los puntos de venta. Los de más de 6.000 euros, solo en entidades financieras autorizadas, según Loterías y Apuestas del Estado.",
+          "El gasto. El año pasado, cada habitante gastó de media 72,36 euros. Castilla y León encabezó el ranking, con 118 euros por persona."
+        ],
+        "claves": [
+          "Décimo: 20 euros",
+          "Gordo: 400.000 euros",
+          "Retención: 20%"
+        ],
+        "glosario": [
+          {
+            "termino": "Retención",
+            "definicion": "La parte de un pago que se queda Hacienda directamente antes de que llegue a quien lo cobra."
+          },
+          {
+            "termino": "Valor esperado",
+            "definicion": "Lo que ganarías de media por cada euro jugado si repitieras la apuesta muchísimas veces. En la lotería es menor que lo que pagas."
+          }
+        ],
+        "ahora": "El sorteo, el martes 22 desde las 08:30."
+      },
+      "fuentes": [
+        {
+          "nombre": "Ara: todo sobre el sorteo",
+          "url": "https://es.ara.cat/sociedad/loteria-navidad-2026-premios-horario-has-sorteo-gorda_1_5933462.html"
+        },
+        {
+          "nombre": "Europa Press (vía Onda Vasca): 2.870 millones en premios",
+          "url": "https://www.ondavasca.com/los-decimos-de-la-loteria-de-navidad-2026-ya-estan-a-la-venta/amp/"
+        },
+        {
+          "nombre": "Noticias de Navarra: las ventas de 2025",
+          "url": "https://www.noticiasdenavarra.com/loteria-de-navidad/2025/12/22/cobrar-premios-sorteo-loteria-navidad-sorteo-10500909.html"
+        },
+        {
+          "nombre": "El Español: el precio del décimo",
+          "url": "https://www.elespanol.com/sociedad/20260701/loteria-navidad-venta-espana-precio-decimo-premios-fecha-limite-comprar/1003744306016_0.html"
+        },
+        {
+          "nombre": "Maldita.es: cómo se cobran los premios",
+          "url": "https://maldita.es/prebunking/20261211/cuidado-con-los-timos-que-te-estan-intentando-colar-en-las-navidades-de-2026/"
+        }
+      ]
+    },
+    {
+      "tema": "Economía global",
+      "titulo": "El G20 se reúne en Miami con el comercio y Ucrania sobre la mesa",
+      "cifra": {
+        "valor": "19 + 2",
+        "texto": "Países y organizaciones miembros que se reúnen en Doral"
+      },
+      "resumen": "Los líderes del G20 se reúnen el lunes y el martes en el club de golf de Trump en Doral, cerca de Miami. España, invitada, enviará al vicepresidente primero, Carlos Cuerpo. Se esperan pocos acuerdos, pero sí reuniones bilaterales importantes, como la cena del martes entre Trump y Xi Jinping.",
+      "porque": "Las decisiones sobre aranceles y comercio entre las grandes economías afectan a precios, empleos y exportaciones en todo el mundo.",
+      "teAfecta": "Los aranceles entre EE. UU., China y Europa pueden encarecer productos que compras a diario, de la tecnología a la ropa.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Qué es el G20. Un foro de 19 países, la Unión Europea y la Unión Africana. Juntos suman la mayor parte de la economía mundial.",
+          "Comercio. Las tensiones comerciales y los aranceles son, junto con Ucrania, los grandes temas de la cumbre, aunque se esperan pocos avances, según El Tiempo.",
+          "Trump y Xi. Su cena del martes será su cuarta reunión del año. Las relaciones comerciales entre EE. UU. y China marcan buena parte de la economía global.",
+          "España. Carlos Cuerpo, ministro de Economía y vicepresidente primero en funciones, representará al Gobierno."
+        ],
+        "claves": [
+          "Lunes y martes",
+          "Cena Trump-Xi",
+          "España: Carlos Cuerpo"
+        ],
+        "glosario": [
+          {
+            "termino": "Arancel",
+            "definicion": "Un impuesto que se paga por importar un producto de otro país. Encarece lo que viene de fuera."
+          },
+          {
+            "termino": "Reunión bilateral",
+            "definicion": "Un encuentro entre dos países, al margen de la cumbre general."
+          }
+        ],
+        "ahora": "Lo que salga de la cena entre Trump y Xi."
+      },
+      "fuentes": [
+        {
+          "nombre": "Revista Mercado: quién va a Doral",
+          "url": "https://revistamercado.do/money-invest/cumbre-g20-2026-doral-miami-quienes-van/"
+        },
+        {
+          "nombre": "Excélsior: los líderes llegan a Miami",
+          "url": "https://www.excelsior.com.mx/internacional/lideres-g20-llegan-miami"
+        },
+        {
+          "nombre": "El Tiempo: lo que se espera de la cumbre",
+          "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/se-acerca-la-cumbre-del-g20-un-debilitado-donald-trump-buscara-deslumbrar-a-los-lideres-mundiales-desde-miami-3608719"
+        }
+      ]
+    }
+  ]
+}
