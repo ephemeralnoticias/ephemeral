@@ -1,0 +1,330 @@
+{
+  "fecha": "2026-12-15",
+  "numero": 23,
+  "minutos": 10,
+  "titular": "El euro cae a 1,076 dólares, el IBEX 35 aguanta los 19.000 puntos y el S&P 500 entra en corrección. La inflación baja al 4% y fija una subida de las pensiones del 3,5%.",
+  "entradilla": "Las noticias económicas del día, explicadas desde cero. Pulsa «Abrir» en cada una para la versión larga, con un glosario y lo que significa para tu bolsillo.",
+  "dato": {
+    "cifra": "10%",
+    "frase": "Es lo que ha caído el S&P 500 desde su máximo histórico. A partir de ese umbral, en bolsa se habla de «corrección».",
+    "detalle": "El índice, que reúne a 500 grandes empresas de Estados Unidos, cerró el lunes en 6.984 puntos y perdió la barrera de los 7.000."
+  },
+  "noticias": [
+    {
+      "tema": "Divisas",
+      "titulo": "Euro-dólar: el euro cae a 1,076, en mínimos del último año, por la deuda europea y la Fed",
+      "cifra": {
+        "valor": "1,076",
+        "texto": "Dólares por euro el lunes"
+      },
+      "resumen": "El euro bajó el lunes hasta unos 1,076 dólares, más de un 1% menos que el jueves y alrededor de un 11% por debajo de su máximo del año, según Euronews. Pesan la subida de tipos de la Reserva Federal y los problemas de deuda de varios países europeos.",
+      "porque": "El euro-dólar decide cuánto pagamos por lo que se compra en dólares, como el petróleo, la tecnología o los viajes.",
+      "teAfecta": "Con un euro más débil, lo que se paga en dólares sale más caro: un viaje a Estados Unidos, compras en tiendas de ese país o algunas suscripciones.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "La Fed. Subió los tipos el miércoles, hasta el 4-4,25%, y anticipó más subidas. Eso hace más atractivo invertir en dólares, y el dólar se fortalece.",
+          "La deuda europea. Diez de los 27 países de la UE están bajo vigilancia de Bruselas por su déficit excesivo, según Euronews. En Bélgica, el Gobierno cayó el sábado tras dimitir el primer ministro, Bart De Wever, por no lograr un acuerdo para recortar el déficit. En Francia, el Gobierno intenta aprobar sus presupuestos con una mayoría frágil.",
+          "El BCE. Decide el jueves. Los mercados esperan una subida de 0,25 puntos, aunque el banco Rabobank cree que el mensaje del BCE puede ser menos duro de lo que esperan los inversores, según FinScans.",
+          "El nivel. El servicio de cambio Wise sitúa el euro en su nivel más bajo de los últimos doce meses."
+        ],
+        "claves": [
+          "1,076 dólares",
+          "−11% desde el máximo del año",
+          "BCE: jueves"
+        ],
+        "glosario": [
+          {
+            "termino": "Procedimiento de déficit excesivo",
+            "definicion": "Un mecanismo de vigilancia de la UE para los países que gastan mucho más de lo que ingresan. Les obliga a presentar planes para corregirlo."
+          },
+          {
+            "termino": "Dólar fuerte",
+            "definicion": "Cuando el dólar sube frente a otras monedas. Encarece lo que se compra en dólares para quien paga en euros."
+          }
+        ],
+        "ahora": "La decisión del BCE, el jueves."
+      },
+      "fuentes": [
+        {
+          "nombre": "Euronews: el euro cae por la deuda en la UE",
+          "url": "https://es.euronews.com/2026/12/14/el-euro-cae-frente-a-al-dolar-la-libra-y-el-yen-por-problemas-de-deuda-en-la-ue"
+        },
+        {
+          "nombre": "FinScans: el dólar, en máximos de 21 meses",
+          "url": "https://finscans.com/es/news/2026/12/14/el-eurusd-cae-a-10748-mientras-el-dolar-estadounidense"
+        },
+        {
+          "nombre": "FXStreet: el euro sigue presionado",
+          "url": "https://www.fxstreet.es/news/euro-persisten-los-riesgos-a-la-baja-frente-al-dolar-estadounidense-uob-202612150616"
+        }
+      ]
+    },
+    {
+      "tema": "Bolsa española",
+      "titulo": "El IBEX 35 cede un 0,13% y aguanta los 19.000 puntos a la espera del BCE",
+      "cifra": {
+        "valor": "19.018,4",
+        "texto": "Puntos al cierre del lunes"
+      },
+      "resumen": "El IBEX 35 cerró el lunes en 19.018,40 puntos, con una caída del 0,13%, su tercera sesión seguida en negativo. Telefónica lideró las subidas y ArcelorMittal y Amadeus, las caídas.",
+      "porque": "El IBEX 35 resume cómo les va en bolsa a las 35 mayores empresas españolas.",
+      "teAfecta": "Si tienes un fondo indexado al IBEX 35 o un plan de pensiones con acciones españolas, apenas se movió el lunes, pero acumula caídas en los últimos días.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Los que suben. Telefónica (+2,28%), Solaria (+1,97%), Iberdrola (+1,17%) y Endesa (+1,02%), según Demócrata.",
+          "Los que bajan. ArcelorMittal y Amadeus, según Estrategias de Inversión.",
+          "El contexto. Los analistas de Renta 4 explican que el mercado da por hecha una subida de tipos del BCE de 0,25 puntos el jueves.",
+          "El día. El índice se movió en un margen estrecho, entre 19.013 y 19.139 puntos."
+        ],
+        "claves": [
+          "19.018,40 puntos",
+          "−0,13%",
+          "Tercera caída seguida"
+        ],
+        "glosario": [
+          {
+            "termino": "Sesión",
+            "definicion": "Cada día de negociación en bolsa, desde la apertura hasta el cierre."
+          },
+          {
+            "termino": "Descontar",
+            "definicion": "Cuando los inversores ya dan por hecho algo que todavía no ha pasado y los precios lo reflejan antes."
+          }
+        ],
+        "ahora": "La apertura de hoy, tras el dato del IPC."
+      },
+      "fuentes": [
+        {
+          "nombre": "Demócrata: el IBEX 35 cede un 0,13%",
+          "url": "https://www.democrata.es/economia/el-ibex-35-cede-un-0-13-y-mantiene-los-19-000-puntos-a-la-espera-de-la-reunion-del-bce/"
+        },
+        {
+          "nombre": "Estrategias de Inversión: el cierre del IBEX 35",
+          "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-consolida-los-19000-puntos-bajo-la-n-978539"
+        },
+        {
+          "nombre": "Capital: el IBEX 35 mantiene los 19.000",
+          "url": "https://capital.es/economia/mercados-e-inversion/el-ibex-cierra-con-una-caida-del-0-13-pero-mantiene-los-19-000-puntos/242398"
+        }
+      ]
+    },
+    {
+      "tema": "Wall Street",
+      "titulo": "El S&P 500 entra en corrección y Oracle sorprende con sus resultados tras el cierre",
+      "cifra": {
+        "valor": "−1,15%",
+        "texto": "Caída del S&P 500 el lunes"
+      },
+      "resumen": "Wall Street cerró el lunes en rojo: el Dow Jones cayó un 1,01%, el S&P 500 un 1,15% y el Nasdaq un 1,18%. El S&P 500 ya está más de un 10% por debajo de su récord. Tras el cierre, Oracle presentó resultados mejores de lo esperado.",
+      "porque": "Lo que pasa en Wall Street marca el tono del resto de bolsas, y Oracle es una de las empresas clave del negocio de la inteligencia artificial.",
+      "teAfecta": "Muchos fondos indexados y planes de pensiones invierten en el S&P 500, que acumula una caída de más del 10% desde sus máximos.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "El cierre. Dow Jones, 48.499 puntos; S&P 500, 6.984, y Nasdaq, 23.308. Cayeron bancos como JPMorgan (−2,91%) y Bank of America (−2,36%), y empresas de chips como Intel (−5,11%) y Qualcomm (−4,69%), según EFE.",
+          "Por qué. Las dudas sobre cómo se financiará la enorme inversión en inteligencia artificial y la caída de los bancos borraron las subidas de la mañana, según El Tiempo Latino.",
+          "Oracle. Ingresó 22.089 millones de dólares en el trimestre, un 38% más, y su negocio en la nube creció un 80%. Pero invirtió más de 30.000 millones en centros de datos, y su caja libre fue negativa: unos −24.400 millones. Sus acciones llegaron a subir más de un 6% tras el cierre y luego recortaron parte de la subida.",
+          "Esta semana. Hoy se publican los precios de producción de Estados Unidos; mañana, sus ventas minoristas, y el jueves presenta resultados Micron."
+        ],
+        "claves": [
+          "S&P 500: 6.984 puntos",
+          "Corrección: −10%",
+          "Oracle: +38%"
+        ],
+        "glosario": [
+          {
+            "termino": "Corrección",
+            "definicion": "Una caída de al menos un 10% desde el último máximo. Si llega al 20%, se habla de mercado bajista."
+          },
+          {
+            "termino": "Flujo de caja libre",
+            "definicion": "El dinero que le queda a una empresa después de pagar sus gastos y sus inversiones. Si es negativo, gasta más de lo que genera."
+          }
+        ],
+        "ahora": "Cómo reacciona hoy la bolsa a los resultados de Oracle."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Unitel): Wall Street cierra en rojo",
+          "url": "https://unitel.bo/noticias/agencias/wall-street-cierra-en-rojo-arrastrado-por-los-bancos-y-el-sector-tecnologico-KA25521812"
+        },
+        {
+          "nombre": "Comercio TV: bancos, chips y Oracle",
+          "url": "https://www.comercio.tv/p/wall-street-cierre-14-diciembre-bancos-chips-oracle"
+        },
+        {
+          "nombre": "El Tiempo Latino: el S&P 500, en corrección",
+          "url": "https://eltiempolatino.com/2026/12/14/mercados/dow-jones-pierde-494-puntos-y-s-p-500-1-15-y-nasdaq-1-18-borran-el-rebote-de-la-manana-por-el-miedo-a-la-ia-y-la-caida-de-los-bancos/"
+        },
+        {
+          "nombre": "Quartz: los resultados de Oracle",
+          "url": "https://es.qz.com/oracle-cloud-revenue-80-percent-growth-fiscal-second-quarter-121426"
+        },
+        {
+          "nombre": "TradingKey: Oracle tras el cierre",
+          "url": "https://www.tradingkey.com/es/analysis/stocks/us-stocks/262348505-oracle-q2-earnings-oci-free-cash-flow-tradingkey"
+        }
+      ]
+    },
+    {
+      "tema": "Precios",
+      "titulo": "La inflación baja al 4% en noviembre gracias a los carburantes",
+      "cifra": {
+        "valor": "4%",
+        "texto": "Subida de los precios en un año"
+      },
+      "resumen": "El INE confirmó hoy que los precios subieron un 4% en noviembre respecto a hace un año, nueve décimas menos que en octubre y una décima menos de lo que había adelantado. Es el nivel más bajo desde julio.",
+      "porque": "La inflación mide cuánto suben los precios: cuanto más alta, menos puedes comprar con el mismo dinero.",
+      "teAfecta": "Si tu sueldo no sube al menos un 4% este año, en la práctica puedes comprar menos cosas que hace un año.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Por qué baja. Sobre todo por la gasolina y el diésel, que este noviembre bajaron mientras que el año pasado subieron. Sigue vigente la rebaja fiscal de 20 céntimos por litro.",
+          "En un mes. Los precios cayeron un 0,6% respecto a octubre, la mayor bajada mensual desde septiembre de 2024, según Demócrata.",
+          "La subyacente. Sin energía ni alimentos frescos, la inflación se queda en el 2,6%. Es la que mejor muestra la tendencia de fondo.",
+          "Los alimentos. Suben un 2,1% en un año, tres décimas menos que en octubre."
+        ],
+        "claves": [
+          "IPC: 4%",
+          "Mensual: −0,6%",
+          "Subyacente: 2,6%"
+        ],
+        "glosario": [
+          {
+            "termino": "IPC",
+            "definicion": "El Índice de Precios de Consumo. Mide cuánto cambia el precio de una cesta de productos y servicios que compran los hogares."
+          },
+          {
+            "termino": "Inflación subyacente",
+            "definicion": "La inflación sin contar la energía ni los alimentos frescos, que suben y bajan mucho. Sirve para ver la tendencia de fondo."
+          },
+          {
+            "termino": "Dato adelantado",
+            "definicion": "Una primera estimación que el INE publica a final de mes. El definitivo llega unas dos semanas después y puede cambiar alguna décima."
+          }
+        ],
+        "ahora": "El dato de diciembre, a final de mes."
+      },
+      "fuentes": [
+        {
+          "nombre": "Demócrata: el IPC baja al 4%",
+          "url": "https://www.democrata.es/economia/el-ipc-baja-al-4-en-noviembre-una-decima-menos-de-lo-previsto-por-los-combustibles/"
+        },
+        {
+          "nombre": "Europa Press (vía Press Digital): el dato definitivo del IPC",
+          "url": "https://www.pressdigital.es/articulo/economia/2026-12-15/6132276-ipc-modera-decima-esperado-noviembre-hasta-4-gasolinas"
+        },
+        {
+          "nombre": "INE: el dato adelantado de noviembre",
+          "url": "https://www.ine.es/dyngs/Prensa/adIPC1126.htm"
+        }
+      ]
+    },
+    {
+      "tema": "Pensiones",
+      "titulo": "Las pensiones subirán un 3,5% en 2027: quién cobra más y cómo se calcula",
+      "cifra": {
+        "valor": "3,5%",
+        "texto": "Subida de las pensiones contributivas"
+      },
+      "resumen": "El Gobierno en funciones prevé aprobar hoy en el Consejo de Ministros la subida de las pensiones para 2027: un 3,5% las contributivas y más para las mínimas y las no contributivas. Se aplicará desde el 1 de enero.",
+      "porque": "Afecta a cerca de 9,6 millones de pensionistas y es uno de los mayores gastos del Estado.",
+      "teAfecta": "Si cobras una pensión contributiva, a partir de enero subirá un 3,5%. La pensión media superará los 1.427 euros al mes, según El Español.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Cómo se calcula. La ley sube las pensiones según la inflación media entre diciembre del año anterior y noviembre de este. Con el dato de noviembre, esa media queda en el 3,5%.",
+          "Las mínimas y no contributivas. Las mínimas subirán al menos un 8,8%, y las no contributivas y el ingreso mínimo vital, en torno a un 14%, según Madrid Actual.",
+          "El decreto. Como hay un Gobierno en funciones, se aprueba por real decreto-ley, que luego tendrá que convalidar el Congreso.",
+          "El contexto. El Gobierno anunció la subida el 27 de noviembre, el último día de la campaña electoral."
+        ],
+        "claves": [
+          "Contributivas: +3,5%",
+          "Mínimas: al menos +8,8%",
+          "Desde el 1 de enero"
+        ],
+        "glosario": [
+          {
+            "termino": "Pensión contributiva",
+            "definicion": "La que se cobra por haber cotizado a la Seguridad Social durante la vida laboral."
+          },
+          {
+            "termino": "Pensión no contributiva",
+            "definicion": "La que reciben personas sin recursos suficientes que no han cotizado lo bastante para tener una contributiva."
+          },
+          {
+            "termino": "Real decreto-ley",
+            "definicion": "Una norma con rango de ley que aprueba el Gobierno por urgencia. El Congreso tiene 30 días para convalidarla o derogarla."
+          }
+        ],
+        "ahora": "La aprobación en el Consejo de Ministros de hoy."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Español: las pensiones subirán un 3,5%",
+          "url": "https://www.elespanol.com/invertia/economia/empleo/20261214/gobierno-funciones-aprueba-martes-subir-pensiones/1003744493376_0.html"
+        },
+        {
+          "nombre": "Madrid Actual: mínimas y no contributivas",
+          "url": "https://www.madridactual.es/nacional/economia-espana/gobierno-subira-pensiones-3-5-ciento-2027-20261214-8133470.html"
+        },
+        {
+          "nombre": "Noticias de Álava: cómo se calcula",
+          "url": "https://www.noticiasdealava.eus/economia/2026/12/14/subida-pensiones-ipc-poder-adquisitivo-seguridad-social-inflacion-ine-11854865.html"
+        }
+      ]
+    },
+    {
+      "tema": "Comercio",
+      "titulo": "Trump y Xi chocan por los aranceles en el G20",
+      "cifra": {
+        "valor": "34",
+        "texto": "Delegaciones en la cumbre de Doral"
+      },
+      "resumen": "Donald Trump abrió el G20 defendiendo sus aranceles como motor de la economía estadounidense. El presidente chino, Xi Jinping, respondió que los desequilibrios comerciales no se arreglan con restricciones, sino con más cooperación.",
+      "porque": "Las decisiones de Estados Unidos y China sobre aranceles mueven el comercio mundial y los precios.",
+      "teAfecta": "Los aranceles encarecen los productos importados, desde la electrónica hasta la ropa, y pueden acabar notándose en lo que pagas.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Trump. Habló de un «auge económico histórico» gracias a su política, «que incluye los aranceles», según EFE.",
+          "Xi. Defendió que la manera correcta de abordar los desequilibrios comerciales es «ampliar la cooperación y promover el equilibrio comercial al alza», según Reuters.",
+          "Qué está en juego. Estados Unidos importa de China mucho más de lo que le vende. Trump quiere reducir esa diferencia con aranceles; China quiere que se haga aumentando el comercio total.",
+          "Hoy. Trump y Xi cenan juntos, en su cuarto encuentro del año."
+        ],
+        "claves": [
+          "Trump: aranceles",
+          "Xi: cooperación",
+          "Cena Trump-Xi hoy"
+        ],
+        "glosario": [
+          {
+            "termino": "Arancel",
+            "definicion": "Un impuesto que se paga por importar un producto de otro país."
+          },
+          {
+            "termino": "Desequilibrio comercial",
+            "definicion": "Cuando un país compra a otro mucho más de lo que le vende, o al revés."
+          }
+        ],
+        "ahora": "Lo que salga de la cena entre Trump y Xi."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Yahoo): Trump defiende sus aranceles",
+          "url": "https://es-us.noticias.yahoo.com/trump-inaugura-cumbre-g20-defensa-171451700.html"
+        },
+        {
+          "nombre": "Reuters (vía Yahoo): las palabras de Xi",
+          "url": "https://es-us.finanzas.yahoo.com/noticias/xi-afirma-l%C3%ADderes-g20-pa%C3%ADses-164726947.html"
+        },
+        {
+          "nombre": "Bloomberg Línea: Trump y Xi exponen sus diferencias",
+          "url": "https://www.bloomberglinea.com/mundo/estados-unidos/trump-y-xi-jinping-exponen-sus-diferencias-sobre-los-aranceles-durante-la-cumbre-del-g20/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,432 @@
+{
+  "fecha": "2026-12-15",
+  "numero": 31,
+  "minutos": 6,
+  "titular": "Sánchez y Feijóo ponen en marcha el traspaso de poderes, con Vox en el grupo de trabajo. La inflación baja al 4% y las pensiones subirán un 3,5%.",
+  "entradilla": "Hoy, cómo será el traspaso de poderes, la inflación más baja desde julio y la subida de las pensiones. Además, Wall Street entra en corrección, el choque entre Trump y Xi en el G20, las treguas navideñas en Ucrania, la huelga de profesores en Madrid, la votación europea sobre el sistema de conducción de Tesla, el secreto de la medusa inmortal y la final perdida por la sub-17.",
+  "dato": {
+    "seccion": "economia",
+    "cifra": "3,5%",
+    "frase": "Es lo que subirán las pensiones contributivas en 2027, según el decreto que el Gobierno en funciones prevé aprobar hoy.",
+    "detalle": "La subida beneficia a cerca de 9,6 millones de pensionistas, según El Español. Las pensiones mínimas subirán al menos un 8,8%, y las no contributivas y el ingreso mínimo vital, en torno a un 14%."
+  },
+  "audio": {
+    "url": "assets/audio/2026-12-15.mp3",
+    "duracion": "5:24"
+  },
+  "noticias": [
+    {
+      "seccion": "espana",
+      "titulo": "Sánchez y Feijóo ponen en marcha el traspaso de poderes, y Vox entra en el grupo de trabajo",
+      "partidos": [
+        "pp",
+        "psoe",
+        "vox"
+      ],
+      "resumen": "Pedro Sánchez y Alberto Núñez Feijóo se reunieron ayer más de dos horas en la Moncloa y acordaron crear grupos de trabajo para el traspaso de poderes. Feijóo anunció después que Vox también participará, y presentó seis asuntos que considera prioritarios.",
+      "porque": "Es el primer paso formal del relevo en el Gobierno tras las elecciones del 29 de noviembre.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Los equipos. Por el Gobierno, el ministro de la Presidencia, Félix Bolaños, y el jefe de gabinete de Sánchez, Diego Rubio. Por el PP, la vicesecretaria Alma Ezcurra y la jefa de gabinete de Feijóo, Marta Varela. Cada parte tendrá cuatro o cinco personas, según Segre.",
+          "Vox. Feijóo explicó que ofreció a Vox participar en el traspaso y que Santiago Abascal aceptó, aunque aún no ha nombrado a su representante. El PP y Vox negocian un acuerdo de gobierno.",
+          "Las prioridades de Feijóo. Pidió información sobre el próximo Consejo Europeo, el acuerdo sobre Gibraltar, la relación con Marruecos, las sanciones de la UE a Delcy Rodríguez y el estado de los presupuestos. También pidió que el Gobierno en funciones no apruebe gasto para varios años ni el indulto al exfiscal general Álvaro García Ortiz.",
+          "Las dos versiones. Moncloa y Génova hablaron de un encuentro de «plena cordialidad institucional». Feijóo advirtió de que el traspaso «no es un trámite burocrático», y según El Español salió sin documentos ni plazos concretos. Según Segre, Sánchez no recogerá su acta de diputado ni irá a la constitución de las Cortes, el 23 de diciembre."
+        ],
+        "claves": [
+          "Más de dos horas de reunión",
+          "Bolaños y Rubio, por el Gobierno",
+          "Vox se suma al traspaso"
+        ],
+        "ahora": "La primera reunión de los equipos y si PP y Vox cierran su acuerdo antes del 23."
+      },
+      "fuentes": [
+        {
+          "nombre": "Segre: los equipos del traspaso y las seis prioridades de Feijóo",
+          "url": "https://www.segre.com/es/nacional-internacional/261214/feijoo-designa-alma-ezcurra-marta-varela-e-incluye-vox-grupo-trabajo-traspaso-poderes_1429127.html"
+        },
+        {
+          "nombre": "infoLibre: Bolaños y Rubio coordinarán el traspaso",
+          "url": "https://www.infolibre.es/politica/sanchez-confirma-bolanos-rubio-coordinar-traspaso-feijoo-anuncia-vox-participara_1_2242468.html"
+        },
+        {
+          "nombre": "El Español: Feijóo sale sin documentos ni plazos",
+          "url": "https://www.elespanol.com/espana/politica/20261214/feijoo-sigue-desconfiando-sanchez-cita-moncloa-no-adquirio-compromisos-entrego-ningun-papel/1003744494241_0.html"
+        },
+        {
+          "nombre": "Pamplona Actual: Vox participará en el traspaso",
+          "url": "https://pamplonaactual.com/elecciones-29n/feijoo-incorpora-a-vox-al-equipo-del-traspaso-de-poderes-tras-reunirse-con-sanchez-en-moncloa/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-15-mesa.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "La inflación baja al 4%, su nivel más bajo desde julio, y las pensiones subirán un 3,5% en 2027",
+      "partidos": [],
+      "resumen": "El INE confirmó hoy que la inflación bajó en noviembre al 4%, una décima menos de lo que había adelantado, sobre todo por el abaratamiento de los carburantes. Con este dato, el Gobierno en funciones prevé aprobar hoy la subida de las pensiones para 2027.",
+      "porque": "La inflación mide cuánto suben los precios, y el dato de noviembre es el último que se usa para calcular la subida de las pensiones.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El IPC. Bajó nueve décimas respecto a octubre. Los precios cayeron un 0,6% en un solo mes, la mayor bajada mensual desde septiembre de 2024, según Demócrata. Los alimentos suben un 2,1% en un año.",
+          "Por qué baja. Sobre todo por los carburantes, que este año bajaron en noviembre mientras que el año pasado subieron. Sigue en vigor la rebaja fiscal de 20 céntimos por litro de gasolina y diésel, según el Ministerio de Economía.",
+          "La subyacente. La inflación sin energía ni alimentos frescos se queda en el 2,6%. El Ministerio de Economía lo interpreta como una señal de que la subida de la energía no se ha extendido al resto de precios.",
+          "Las pensiones. La ley las sube según la inflación media de los últimos doce meses: un 3,5% las contributivas desde el 1 de enero, para unos 9,6 millones de pensionistas, según El Español. Las mínimas subirán al menos un 8,8%, y las no contributivas y el ingreso mínimo vital, en torno a un 14%."
+        ],
+        "claves": [
+          "IPC: 4%",
+          "Subyacente: 2,6%",
+          "Pensiones: +3,5%"
+        ],
+        "ahora": "La aprobación del decreto en el Consejo de Ministros de hoy."
+      },
+      "fuentes": [
+        {
+          "nombre": "Demócrata: el IPC baja al 4%",
+          "url": "https://www.democrata.es/economia/el-ipc-baja-al-4-en-noviembre-una-decima-menos-de-lo-previsto-por-los-combustibles/"
+        },
+        {
+          "nombre": "Europa Press (vía Press Digital): el dato definitivo del IPC",
+          "url": "https://www.pressdigital.es/articulo/economia/2026-12-15/6132276-ipc-modera-decima-esperado-noviembre-hasta-4-gasolinas"
+        },
+        {
+          "nombre": "El Español: las pensiones subirán un 3,5%",
+          "url": "https://www.elespanol.com/invertia/economia/empleo/20261214/gobierno-funciones-aprueba-martes-subir-pensiones/1003744493376_0.html"
+        },
+        {
+          "nombre": "Madrid Actual: mínimas y no contributivas",
+          "url": "https://www.madridactual.es/nacional/economia-espana/gobierno-subira-pensiones-3-5-ciento-2027-20261214-8133470.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-15-etiqueta.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "Wall Street entra en corrección: el S&P 500 cae más de un 10% desde su récord",
+      "partidos": [],
+      "resumen": "El S&P 500 cayó ayer un 1,15% y quedó más de un 10% por debajo de su máximo histórico, lo que en bolsa se llama una corrección. Pesaron los bancos y las dudas sobre la inteligencia artificial. Tras el cierre, Oracle presentó unos resultados mejores de lo esperado.",
+      "porque": "Lo que pasa en Wall Street suele marcar el tono de las bolsas de todo el mundo, también de la española.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El cierre. El Dow Jones perdió un 1,01% y el Nasdaq, un 1,18%. Cayeron bancos como JPMorgan, que se dejó casi un 3%, y empresas de chips como Intel y Qualcomm, según EFE.",
+          "Por qué. Wall Street abrió en positivo, pero perdió las ganancias por las dudas sobre cómo se financiará la enorme inversión en inteligencia artificial, según El Tiempo Latino.",
+          "Oracle. Sus ingresos crecieron un 38%, hasta 22.089 millones de dólares, y los de su negocio en la nube, un 80%. Pero gastó tanto en centros de datos que su caja libre fue negativa: unos 24.400 millones. Sus acciones llegaron a subir más de un 6% tras el cierre, aunque luego recortaron parte de la subida.",
+          "En España. El IBEX 35 cerró casi plano, con una caída del 0,13%, en 19.018 puntos, a la espera del Banco Central Europeo, que decide el jueves."
+        ],
+        "claves": [
+          "S&P 500: −1,15%",
+          "Más de un 10% bajo su récord",
+          "Oracle: +38% en ingresos"
+        ],
+        "ahora": "Cómo abre hoy Wall Street tras los resultados de Oracle."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Unitel): Wall Street cierra en rojo",
+          "url": "https://unitel.bo/noticias/agencias/wall-street-cierra-en-rojo-arrastrado-por-los-bancos-y-el-sector-tecnologico-KA25521812"
+        },
+        {
+          "nombre": "Comercio TV: bancos, chips y Oracle",
+          "url": "https://www.comercio.tv/p/wall-street-cierre-14-diciembre-bancos-chips-oracle"
+        },
+        {
+          "nombre": "El Tiempo Latino: el S&P 500 entra en corrección",
+          "url": "https://eltiempolatino.com/2026/12/14/mercados/dow-jones-pierde-494-puntos-y-s-p-500-1-15-y-nasdaq-1-18-borran-el-rebote-de-la-manana-por-el-miedo-a-la-ia-y-la-caida-de-los-bancos/"
+        },
+        {
+          "nombre": "Quartz: los resultados de Oracle",
+          "url": "https://es.qz.com/oracle-cloud-revenue-80-percent-growth-fiscal-second-quarter-121426"
+        },
+        {
+          "nombre": "TradingKey: Oracle tras el cierre",
+          "url": "https://www.tradingkey.com/es/analysis/stocks/us-stocks/262348505-oracle-q2-earnings-oci-free-cash-flow-tradingkey"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-15-grafica.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "Trump defiende sus aranceles en el G20 y Xi le responde criticando el proteccionismo",
+      "partidos": [],
+      "resumen": "Donald Trump inauguró ayer la cumbre del G20 en su club de golf de Doral, cerca de Miami, defendiendo los aranceles que ha impuesto a decenas de países. Justo después, el presidente chino, Xi Jinping, defendió un comercio «sin restricciones».",
+      "porque": "Los aranceles entre Estados Unidos, China y el resto del mundo afectan a los precios y al empleo de todos los países.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Trump. Atribuyó lo que llamó un «auge económico histórico» de Estados Unidos a su política, «que incluye los aranceles», según EFE. Dijo que el club es un lugar que lleva «en el corazón».",
+          "Xi. Sin citar a Trump, afirmó que la forma correcta de corregir los desequilibrios comerciales no es imponer restricciones, sino ampliar la cooperación, según Reuters.",
+          "La cumbre. Participan 34 delegaciones, con Xi en persona y Vladímir Putin por videoconferencia, según Diario Las Américas. Por España asiste el vicepresidente primero, Carlos Cuerpo.",
+          "Lo que queda. No está claro que haya una declaración final conjunta. Hoy está prevista la cena entre Trump y Xi."
+        ],
+        "claves": [
+          "Trump: aranceles",
+          "Xi: «sin restricciones»",
+          "34 delegaciones"
+        ],
+        "ahora": "La cena Trump-Xi y si la cumbre acaba con una declaración conjunta."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Yahoo): Trump defiende sus aranceles",
+          "url": "https://es-us.noticias.yahoo.com/trump-inaugura-cumbre-g20-defensa-171451700.html"
+        },
+        {
+          "nombre": "EFE (vía Yahoo): Xi critica el proteccionismo",
+          "url": "https://es-us.noticias.yahoo.com/xi-critica-proteccionismo-g20-defensa-170517323.html"
+        },
+        {
+          "nombre": "Reuters (vía Yahoo): las palabras de Xi",
+          "url": "https://es-us.finanzas.yahoo.com/noticias/xi-afirma-l%C3%ADderes-g20-pa%C3%ADses-164726947.html"
+        },
+        {
+          "nombre": "Diario Las Américas: arranca la cumbre",
+          "url": "https://www.diariolasamericas.com/florida/arranca-la-cumbre-del-g20-doral-sur-florida-n5406738"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-15-contenedores.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "Rusia y Ucrania aceptan tres treguas por Navidad y Año Nuevo, de 48 horas cada una",
+      "partidos": [],
+      "resumen": "Rusia anunció ayer que detendrá sus ataques en Ucrania en Navidad, Año Nuevo y la Navidad ortodoxa, después de que lo pidiera Donald Trump. El presidente ucraniano, Volodímir Zelenski, aseguró que su país también las respetará.",
+      "porque": "Serían las primeras pausas acordadas en los combates en mucho tiempo, aunque no suponen un acuerdo de paz.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Las fechas. Según el Ministerio de Defensa ruso, del 24 al 26 de diciembre, del 31 de diciembre al 2 de enero y del 6 al 8 de enero, 48 horas cada vez, según Canal 26.",
+          "Rusia. Afirma que suspenderá sus avances y sus ataques, pero que responderá si Ucrania incumple la tregua.",
+          "Ucrania. Zelenski habló de un alto el fuego total, también con drones y misiles, y dijo: «Nos gustaría que, después de este alto el fuego, no tuviéramos que volver a la guerra». Sigue culpando a Rusia de la guerra.",
+          "Más. Trump anunció también un intercambio de 3.404 prisioneros, 1.702 por cada lado. Mientras tanto, siguen los ataques: Rusia lanzó drones contra la red eléctrica ucraniana esta misma semana, según su Ministerio de Defensa."
+        ],
+        "claves": [
+          "Tres treguas de 48 horas",
+          "Mediación de Trump",
+          "3.404 prisioneros"
+        ],
+        "ahora": "Que se fijen los detalles militares de las treguas, en los próximos días."
+      },
+      "fuentes": [
+        {
+          "nombre": "Canal 26: las fechas de las treguas",
+          "url": "https://www.canal26.com/internacionales/2026/12/14/rusia-confirmo-un-alto-al-fuego-con-ucrania-durante-las-fiestas-de-fin-de-ano/"
+        },
+        {
+          "nombre": "EFE (vía El Informador): Zelenski garantizará la tregua",
+          "url": "https://www.informador.mx/internacional/rusia-vs-ucrania-zelenski-garantizara-tregua-navidena-pide-aprovecharla-para-hablar-de-paz-20261214-0152.html"
+        },
+        {
+          "nombre": "CGTN: los ataques continúan",
+          "url": "https://espanol.cgtn.com/2026/12/15/ARTI1797301640632509"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-15-vela.svg"
+    },
+    {
+      "seccion": "sociedad",
+      "titulo": "La huelga indefinida de profesores en Madrid cumple dos meses sin negociación",
+      "partidos": [],
+      "resumen": "Los docentes de la enseñanza pública de la Comunidad de Madrid cumplieron ayer dos meses de huelga indefinida. Piden negociar con el comité de huelga, algo que la Consejería de Educación rechaza: dice que solo negociará con los sindicatos en la mesa sectorial.",
+      "porque": "Afecta a los colegios e institutos públicos de toda la región y no hay una solución a la vista.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Qué piden. Según los convocantes, más recursos y más profesores, menos horas de clase, mejoras laborales y que se retiren unas instrucciones de «neutralidad» del profesorado que consideran una forma de presión.",
+          "La versión de la Consejería. La consejera Mercedes Zarzalejo cifra el seguimiento de la huelga en un 2 o 3%, defiende negociar solo en la mesa sectorial y afirma que «se está haciendo mucho daño a los niños», según Telemadrid.",
+          "Las elecciones sindicales. En las del 3 de diciembre, los sindicatos que apoyan la huelga lograron 162 de los 227 delegados, según Moncloa.com. Los convocantes lo presentan como un respaldo a su protesta.",
+          "Hoy. Los docentes tienen convocada una manifestación a las 12:00 desde la Consejería de Educación."
+        ],
+        "claves": [
+          "Desde el 14 de octubre",
+          "Seguimiento: 2-3%, según la Consejería",
+          "162 de 227 delegados"
+        ],
+        "ahora": "Si la Consejería y los convocantes se sientan a negociar."
+      },
+      "fuentes": [
+        {
+          "nombre": "La Marea: dos meses de huelga",
+          "url": "https://www.lamarea.com/2026/12/14/huelga-educacion-madrid-2-meses/"
+        },
+        {
+          "nombre": "Telemadrid: la versión de la consejera",
+          "url": "https://www.telemadrid.es/noticias/madrid/zarzalejo-cifra-seguimiento-huelga-educativa_1_2870561.html"
+        },
+        {
+          "nombre": "El Boletín: la marcha en bicicleta",
+          "url": "https://www.elboletin.com/docentes-madrilenos-recorren-madrid-en-bicicleta-tras-dos-meses-de-huelga/"
+        },
+        {
+          "nombre": "Moncloa.com: las elecciones sindicales",
+          "url": "https://www.moncloa.com/2026/12/05/mesa-sectorial-educacion-madrid-3481573/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-15-pizarra.svg"
+    },
+    {
+      "seccion": "sociedad",
+      "titulo": "La UE vota hoy si permite en toda Europa el sistema de conducción asistida de Tesla",
+      "partidos": [],
+      "resumen": "Un comité técnico de la Unión Europea vota hoy si el sistema de conducción asistida de Tesla, ya permitido en Países Bajos y en otros 11 países, puede usarse en toda la Unión, también en España, donde ahora no está autorizado.",
+      "porque": "Sería la primera vez que un sistema de este tipo se autoriza para toda la UE, y llegaría a los coches ya vendidos con una actualización.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Qué es. Un sistema de nivel 2: el coche puede girar, frenar o cambiar de carril solo, pero el conductor tiene que vigilar la carretera en todo momento y sigue siendo responsable de lo que pase, según Motor16.",
+          "Qué se vota. Si se extiende a toda la UE la aprobación provisional que Países Bajos concedió en abril. Hace falta una mayoría cualificada de los países. Francia ha anunciado su voto a favor, según Europa Press.",
+          "Las críticas. Una prueba en Bruselas detectó que el sistema superaba el límite de velocidad en 16 de 29 tramos de 30 km/h, según Motor16. Organizaciones de seguridad vial cuestionan el margen de velocidad que permite.",
+          "Si se rechaza. La aprobación de Países Bajos tendría que retirarse en seis meses."
+        ],
+        "claves": [
+          "Nivel 2: el conductor manda",
+          "Ya permitido en 12 países",
+          "España, pendiente de la UE"
+        ],
+        "ahora": "El resultado de la votación."
+      },
+      "fuentes": [
+        {
+          "nombre": "Motor16: qué se vota y qué cambiaría",
+          "url": "https://www.motor16.com/las-ultimas-noticias/conduccion-asistida-tesla-voto-ue"
+        },
+        {
+          "nombre": "Europa Press (vía Press Digital): la votación de hoy",
+          "url": "https://www.pressdigital.es/articulo/economia/2026-12-15/6132198-bruselas-votara-martes-autorizar-sistema-conduccion-autonoma-tesla-europa"
+        },
+        {
+          "nombre": "El Boletín: la homologación en la UE",
+          "url": "https://www.elboletin.com/la-ue-debatira-la-homologacion-del-sistema-de-conduccion-de-tesla/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-15-coche.svg"
+    },
+    {
+      "seccion": "ciencia",
+      "titulo": "Descubren cómo la «medusa inmortal» consigue volver a ser joven",
+      "partidos": [],
+      "resumen": "Un estudio publicado en la revista Cell explica cómo la medusa Turritopsis dohrnii vuelve a su fase juvenil cuando envejece o sufre estrés: sus células cambian directamente de un tipo a otro. Los investigadores lograron activar el proceso con fármacos contra el cáncer.",
+      "porque": "Ayuda a entender la regeneración y el envejecimiento, aunque los expertos advierten de que no es una vía para rejuvenecer a las personas.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El estudio. Lo lidera Evgeny Rogaev, de la Universidad Sirius de Ciencia y Tecnología (Rusia). El equipo mantuvo durante ocho años colonias de medusas recogidas en Italia y analizó decenas de miles de células, una a una, según SINC.",
+          "Qué descubrieron. Las células del adulto, como las de músculo o piel, no vuelven a ser células madre: se transforman directamente en tipos nuevos que no existen ni en la medusa ni en el pólipo.",
+          "La clave. Esta medusa tiene más copias de los genes RAS que cualquier otro animal estudiado. Al bloquearlos con fármacos contra el cáncer, empezó a retroceder en horas y formó nuevos pólipos en pocos días.",
+          "Las cautelas. La bióloga María Pascual-Torner, del ICM-CSIC, que no participó, dice que los resultados «no representan en ningún caso una vía directa para el rejuvenecimiento en humanos»."
+        ],
+        "claves": [
+          "Revista Cell",
+          "Células que cambian de tipo",
+          "No aplicable a humanos, de momento"
+        ],
+        "ahora": "Comprobar si algo parecido puede inducirse en mamíferos."
+      },
+      "fuentes": [
+        {
+          "nombre": "SINC: el secreto de la medusa inmortal",
+          "url": "https://www.agenciasinc.es/Noticias/el-secreto-de-la-medusa-inmortal-celulas-que-se-reinventan"
+        },
+        {
+          "nombre": "The Objective: células que se reinventan",
+          "url": "https://theobjective.com/sociedad/ciencia/2026-12-14/secreto-medusa-inmortal-celulas-reinventan/"
+        },
+        {
+          "nombre": "EFE (vía Yahoo): cómo vuelve a ser pólipo",
+          "url": "https://es-us.noticias.yahoo.com/estudio-detalla-medusa-inmortal-vuelve-003005084.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-15-medusa.svg"
+    },
+    {
+      "seccion": "deportes",
+      "titulo": "Italia gana a España (1-3) y se queda con el Mundial sub-17, el título que se le resiste a la Roja",
+      "partidos": [],
+      "resumen": "La selección española sub-17 perdió el domingo 1-3 ante Italia la final del Mundial, en Doha (Catar). Es la quinta final de esta categoría que pierde España, y el único gran título que falta en el palmarés de la Federación.",
+      "porque": "Italia gana su primer Mundial sub-17 y completa el doblete tras ganar también el Europeo, precisamente ante España en semifinales.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El partido. Italia se adelantó muy pronto con un gol de Landi. España empató, pero Diego Perillo aprovechó un error en la salida de balón para el 1-2 antes del descanso, y Casagrande sentenció al final.",
+          "La expulsión. Jordi Pesquer vio la roja en el descuento, y España terminó con diez.",
+          "El historial. España ha perdido las cinco finales del Mundial sub-17 que ha jugado, según EFE.",
+          "El tercer puesto. Senegal ganó a Francia en el partido por el bronce."
+        ],
+        "claves": [
+          "España 1-3 Italia",
+          "Quinta final perdida",
+          "Primer título para Italia"
+        ],
+        "ahora": "Las próximas convocatorias de esta generación, que dirige David García Cubillo."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía El Mostrador): Italia, campeona",
+          "url": "https://www.elmostrador.cl/noticias/2026/12/13/italia-es-campeon-mundial-sub-17-tras-vencer-3-1-a-espana-en-la-final/"
+        },
+        {
+          "nombre": "El Gráfico: la quinta final perdida",
+          "url": "https://www.elgrafico.com.ar/articulo/1147/104481/con-arbitro-argentino-italia-se-corono-campeon-del-mundial-sub-17-por-primera-vez"
+        },
+        {
+          "nombre": "TUDN: la expulsión de Pesquer",
+          "url": "https://www.tudn.com/mundial-sub-17/espana-vs-italia-resumen-resultado-goles-video-final-del-mundial-sub-17"
+        },
+        {
+          "nombre": "Excélsior: el doblete italiano",
+          "url": "https://www.excelsior.com.mx/deportes/italia-conquista-primer-mundial-sub-17-derrota-espana-y-hace-historia-qatar"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-15-medalla.svg"
+    },
+    {
+      "seccion": "deportes",
+      "titulo": "El Madrid golea 5-0 al Osasuna y recorta a ocho puntos; el Atlético empata con el Valencia",
+      "partidos": [],
+      "resumen": "El Real Madrid ganó 5-0 al Osasuna en el Bernabéu y se queda a ocho puntos del Barcelona, líder con 48. El Atlético de Madrid empató 2-2 con el Valencia y se queda a 13 del Barça.",
+      "porque": "Con el Madrid más cerca y el Atlético más lejos, la Liga se perfila como un duelo entre Barça y Madrid antes del parón navideño.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El Madrid. Marcaron Mbappé de penalti (23'), Bernardo Silva (51'), Arda Güler (69'), Vinícius (77') y Carlos Espí (87'). Cuatro de los cinco goles llegaron en la segunda parte.",
+          "El Atlético. El Valencia empató dos veces en el Metropolitano. El equipo de Simeone suma tres jornadas de Liga sin ganar, según El Gol Digital.",
+          "La clasificación. Barcelona 48 puntos, Real Madrid 40 y Atlético 35.",
+          "Lo próximo. El Madrid juega esta semana en la Copa del Rey ante el Real Ávila y el domingo visita al Deportivo."
+        ],
+        "claves": [
+          "Real Madrid 5-0 Osasuna",
+          "Atlético 2-2 Valencia",
+          "Madrid, a 8 del Barça"
+        ],
+        "ahora": "La Copa del Rey, esta semana."
+      },
+      "fuentes": [
+        {
+          "nombre": "Real Madrid: crónica del 5-0",
+          "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/cronicas/cronica-real-madrid-osasuna-j16-liga-13-12-2026"
+        },
+        {
+          "nombre": "Diario de México: la clasificación",
+          "url": "https://www.diariodemexico.com/arena-deportiva/real-madrid-golea-osasuna-suma-tres-puntos-clave-en-laliga"
+        },
+        {
+          "nombre": "101 Great Goals (en inglés): los minutos de los goles",
+          "url": "https://www.101greatgoals.com/match-reports/real-madrid-5-0-osasuna-report-result-goals/"
+        },
+        {
+          "nombre": "El Gol Digital: Atlético 2-2 Valencia",
+          "url": "https://www.elgoldigital.com/futbol/valencia-cf/atletico-valencia-resultado-cronica-danjuma-sadiq-grimaldo-jornada-16/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-15-porteria.svg"
+    }
+  ],
+  "bulo": {
+    "titulo": "Un vídeo muestra la construcción de un muro en la costa de Ceuta para impedir los cruces desde Marruecos",
+    "texto": "Falso. El vídeo muestra el muro que delimita unas obras de regeneración del litoral en la playa de La Almadraba, a unos dos kilómetros de la frontera. No es un muro fronterizo.",
+    "verificador": "Maldita.es",
+    "url": "https://maldita.es/desinfo/20261211/video-de-la-construccion-de-un-muro-en-ceuta-para-impedir-cruces-ilegales-desde-marruecos/",
+    "nota": "El vídeo original lo publicó en TikTok la empresa que hace las obras, y El Faro de Ceuta ya había publicado imágenes del mismo muro. Antes de compartir un vídeo, busca de dónde sale."
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13",
+  "actualizado": "2026-12-15",
   "votacion": "2026-11-29T09:00:00+01:00",
   "porque": {
     "titulo": "Por qué votamos ahora",
@@ -866,6 +866,30 @@
     }
   },
   "diario": [
+    {
+      "fecha": "2026-12-15",
+      "titulo": "Sánchez y Feijóo abren el traspaso de poderes, con Vox en el grupo de trabajo",
+      "partidos": [
+        "pp",
+        "psoe",
+        "vox"
+      ],
+      "texto": "Sánchez y Feijóo se reunieron el lunes más de dos horas en la Moncloa y acordaron crear grupos de trabajo para el traspaso: Bolaños y Rubio por el Gobierno, Ezcurra y Varela por el PP. Feijóo anunció que Vox también participará y pidió información sobre el Consejo Europeo, Gibraltar, Marruecos y los presupuestos. Las Cortes se constituyen el 23 de diciembre.",
+      "fuentes": [
+        {
+          "nombre": "Segre: los equipos del traspaso y las seis prioridades de Feijóo",
+          "url": "https://www.segre.com/es/nacional-internacional/261214/feijoo-designa-alma-ezcurra-marta-varela-e-incluye-vox-grupo-trabajo-traspaso-poderes_1429127.html"
+        },
+        {
+          "nombre": "infoLibre: Bolaños y Rubio coordinarán el traspaso",
+          "url": "https://www.infolibre.es/politica/sanchez-confirma-bolanos-rubio-coordinar-traspaso-feijoo-anuncia-vox-participara_1_2242468.html"
+        },
+        {
+          "nombre": "Pamplona Actual: Vox participará en el traspaso",
+          "url": "https://pamplonaactual.com/elecciones-29n/feijoo-incorpora-a-vox-al-equipo-del-traspaso-de-poderes-tras-reunirse-con-sanchez-en-moncloa/"
+        }
+      ]
+    },
     {
       "fecha": "2026-12-13",
       "titulo": "La JEC rechaza todos los recursos de Vox y ordena proclamar a los diputados",
