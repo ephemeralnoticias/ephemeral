@@ -1,0 +1,338 @@
+{
+  "fecha": "2026-12-16",
+  "numero": 24,
+  "minutos": 10,
+  "titular": "El euro ronda los 1,075 dólares, el IBEX 35 pierde los 19.000 puntos por la banca y el Dow Jones borra lo ganado en el año. Un ciberataque a Redsys expone 500.000 tarjetas.",
+  "entradilla": "Las noticias económicas del día, explicadas desde cero. Pulsa «Abrir» en cada una para la versión larga, con un glosario y lo que significa para tu bolsillo.",
+  "dato": {
+    "cifra": "8",
+    "frase": "Son las semanas seguidas que lleva cayendo el euro frente al dólar, según FXStreet.",
+    "detalle": "El lunes tocó su nivel más bajo en 21 meses, justo por encima de 1,07 dólares, antes de recuperarse algo."
+  },
+  "noticias": [
+    {
+      "tema": "Divisas",
+      "titulo": "Euro-dólar: el euro, en mínimos de 21 meses a la espera del BCE",
+      "cifra": {
+        "valor": "1,075",
+        "texto": "Dólares por euro, aproximadamente"
+      },
+      "resumen": "El euro cotiza en torno a 1,075 dólares. Cayó hasta su nivel más bajo en 21 meses, justo por encima de 1,07, y lleva ocho semanas seguidas bajando, según FXStreet. Esta mañana volvía a ceder, tras el dato de precios de Estados Unidos que ayer salió más alto de lo esperado.",
+      "porque": "El euro-dólar decide cuánto pagamos por lo que se compra en dólares, como el petróleo, la tecnología o los viajes.",
+      "teAfecta": "Un euro débil encarece las compras en dólares y los viajes a Estados Unidos, pero abarata lo que España vende fuera.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Por qué cae. Los precios mayoristas de Estados Unidos subieron más de lo previsto, lo que refuerza la idea de que la Reserva Federal seguirá subiendo los tipos, y eso fortalece al dólar, según FXStreet.",
+          "El BCE. Mañana decide, y se espera su tercera subida de tipos del año. Como el mercado ya la da por hecha, lo importante será lo que diga sobre las próximas subidas.",
+          "Las cifras. FinScans sitúa el euro en torno a 1,076 esta mañana. El banco Société Générale vio cómo se movía entre 1,0722 y 1,0746 durante la noche.",
+          "El relevo. Pablo Hernández de Cos, que hoy será nombrado próximo presidente del BCE, ha prometido seguir la línea de Lagarde."
+        ],
+        "claves": [
+          "Mínimos de 21 meses",
+          "Ocho semanas de caídas",
+          "BCE: mañana"
+        ],
+        "glosario": [
+          {
+            "termino": "Precios mayoristas",
+            "definicion": "Lo que cobran los productores por sus bienes antes de que lleguen a las tiendas. Si suben, los precios al consumidor suelen subir después."
+          },
+          {
+            "termino": "Descontar",
+            "definicion": "Cuando los inversores ya dan por hecho algo que todavía no ha pasado, y los precios lo reflejan antes."
+          }
+        ],
+        "ahora": "La decisión del BCE, mañana a las 14:15."
+      },
+      "fuentes": [
+        {
+          "nombre": "FXStreet: ocho semanas de caídas del euro",
+          "url": "https://www.fxstreet.es/news/el-euro-acumula-ocho-semanas-de-caidas-antes-de-una-subida-esperada-del-bce-202612152225"
+        },
+        {
+          "nombre": "FXStreet: el euro, esta mañana",
+          "url": "https://www.fxstreet.es/news/el-euro-cae-mientras-las-perspectivas-de-linea-dura-de-la-fed-apoyan-al-dolar-estadounidense-202612160106"
+        },
+        {
+          "nombre": "FinScans: el dato de precios de EE. UU.",
+          "url": "https://finscans.com/es/news/2026/12/16/eurusd-cae-a-10760-mientras-los-datos-del-ppi-subyacente-de"
+        }
+      ]
+    },
+    {
+      "tema": "Bolsa española",
+      "titulo": "El IBEX 35 pierde los 19.000 puntos, lastrado por los bancos tras el ciberataque a Redsys",
+      "cifra": {
+        "valor": "18.878,3",
+        "texto": "Puntos al cierre del martes"
+      },
+      "resumen": "El IBEX 35 cayó ayer un 0,74% y cerró en 18.878,3 puntos, por debajo de los 19.000. Los seis bancos del índice cayeron de media un 2,42% tras conocerse el ciberataque a Redsys.",
+      "porque": "El IBEX 35 resume cómo les va en bolsa a las 35 mayores empresas españolas, y los bancos pesan mucho en él.",
+      "teAfecta": "Si tienes un fondo indexado al IBEX 35, la caída de los bancos te afecta más que la de otros sectores.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Los que bajan. Unicaja (−4,73%, en parte porque pagó su dividendo), Bankinter (−2,50%), CaixaBank (−2,46%) y BBVA (−2,08%), según El Boletín.",
+          "Los que suben. Acerinox (+3,63%), por su plan de salir a bolsa en Estados Unidos, Indra (+1,98%), Cellnex y Grifols.",
+          "El contexto. Los bancos ya venían cayendo: en el último mes, entre un 8% y un 14,5%, según Benzinga. El IBEX 35 pierde un 2,69% en la semana, según Herqles.",
+          "En el año. Aun así, sube un 9,07% en 2026, según EFE."
+        ],
+        "claves": [
+          "18.878,3 puntos",
+          "−0,74%",
+          "Banca: −2,42%"
+        ],
+        "glosario": [
+          {
+            "termino": "Ex dividendo",
+            "definicion": "El día en que una acción deja de dar derecho al último dividendo. Su precio suele bajar en una cantidad parecida al dividendo pagado."
+          },
+          {
+            "termino": "Peso en el índice",
+            "definicion": "Cuánto influye una empresa en la subida o bajada del índice. Depende de su tamaño en bolsa."
+          }
+        ],
+        "ahora": "La apertura de hoy y la decisión del BCE, mañana."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): la bolsa pierde los 19.000",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/15/la-bolsa-espanola-pierde-los-19000-puntos-al-caer-un-074-lastrada-por-la-banca/"
+        },
+        {
+          "nombre": "El Boletín: los valores del día",
+          "url": "https://www.elboletin.com/el-ibex-35-pierde-los-18-900-puntos-arrastrado-por-la-banca-tras-el-ciberataque-a-redsys/"
+        },
+        {
+          "nombre": "Benzinga: los bancos y Redsys",
+          "url": "https://es.benzinga.com/news/spain/stocks/ciberataque-redsys-caida-bolsa-santander-bbva-caixabank-151226"
+        },
+        {
+          "nombre": "Herqles: la banca frena al IBEX 35",
+          "url": "https://herqles.com/2026/12/15/analisis-mercados-15-de-diciembre-de-2026/"
+        }
+      ]
+    },
+    {
+      "tema": "Wall Street",
+      "titulo": "El Dow Jones borra lo ganado en 2026; Oracle se dispara un 10%",
+      "cifra": {
+        "valor": "−1,62%",
+        "texto": "Caída del Dow Jones el martes"
+      },
+      "resumen": "Wall Street cerró ayer con fuertes caídas: el Dow Jones perdió un 1,62% y ya está en negativo en el año; el S&P 500 bajó un 1,30% y el Nasdaq, un 0,87%. Oracle fue la excepción y subió en torno a un 10%.",
+      "porque": "Lo que pasa en Wall Street marca el tono de las bolsas de todo el mundo.",
+      "teAfecta": "Si tu fondo o tu plan de pensiones invierte en Estados Unidos, acumula pérdidas en las últimas semanas.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "El cierre. Dow Jones, 47.713 puntos; S&P 500, 6.893, y Nasdaq, 23.106. Más del 80% de las empresas del S&P 500 cerraron en negativo, según Infobae.",
+          "Por qué. Un dato de precios mayoristas más alto de lo esperado hizo pensar en más subidas de tipos de la Reserva Federal. Nvidia volvió a caer y tocó su nivel más bajo del año.",
+          "Oracle. Subió tras unos resultados mejores de lo previsto y tras anunciar contratos de inteligencia artificial por 42.000 millones de dólares con grandes tecnológicas como Google y Meta, según KCH.",
+          "El mes. El S&P 500 cae más de un 9% en diciembre y va camino de su cuarto mes seguido de pérdidas."
+        ],
+        "claves": [
+          "Dow Jones: negativo en 2026",
+          "S&P 500: −1,30%",
+          "Oracle: +10%"
+        ],
+        "glosario": [
+          {
+            "termino": "Índice de precios al productor",
+            "definicion": "Mide cuánto cambian los precios que cobran las empresas a otras empresas. Anticipa la inflación que llegará al consumidor."
+          },
+          {
+            "termino": "Contrato de nube",
+            "definicion": "Un acuerdo por el que una empresa alquila a otra capacidad de computación en sus centros de datos."
+          }
+        ],
+        "ahora": "Las ventas minoristas de Estados Unidos, hoy, y los resultados de Micron, mañana."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Tiempo Latino: el Dow borra lo ganado en 2026",
+          "url": "https://eltiempolatino.com/2026/12/15/mercados/la-inflacion-mayorista-y-nvidia-tumban-a-wall-street-dow-jones-se-desploma-786-puntos-y-borra-lo-ganado-en-2026-s-p-500-cede-1-3-y-nasdaq-0-9/"
+        },
+        {
+          "nombre": "Estrategias de Inversión: el cierre de Wall Street",
+          "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-eeuu/dow-jones-sp-500-y-nasdaq-caen-al-cierre-tras-n-979147"
+        },
+        {
+          "nombre": "TradingKey: Oracle se dispara",
+          "url": "https://www.tradingkey.com/es/analysis/stocks/us-stocks/262350154-dow-falls-800-points-nvidia-hits-year-low-oracle-jumps-10-percent-tradingkey"
+        },
+        {
+          "nombre": "Infobae: el S&P 500 y el mes",
+          "url": "https://www.infobae.com/estados-unidos/2026/12/15/el-sp-500-acumula-una-caida-superior-al-9-y-se-encamina-su-cuarta-baja-mensual-consecutiva/"
+        },
+        {
+          "nombre": "KCH: Oracle y los contratos con Google y Meta",
+          "url": "https://kchcomunicacion.com/2026/12/15/sp-500-cae-mas-del-9-en-el-mes-cuarta-baja-consecutiva-desde-1941/"
+        }
+      ]
+    },
+    {
+      "tema": "Seguridad financiera",
+      "titulo": "Qué hacer tras el ciberataque a Redsys que expuso 500.000 tarjetas",
+      "cifra": {
+        "valor": "500.000",
+        "texto": "Tarjetas con datos expuestos"
+      },
+      "resumen": "Redsys, la plataforma que procesa los pagos con tarjeta de los bancos españoles, sufrió un ciberataque el 30 de noviembre que expuso el número, la caducidad y el código de seguridad de unas 500.000 tarjetas usadas en compras por internet durante el Black Friday.",
+      "porque": "Con esos datos, los delincuentes pueden intentar compras por internet a tu nombre.",
+      "teAfecta": "Si compraste por internet entre el 27 y el 30 de noviembre metiendo los datos de la tarjeta a mano, revisa tus movimientos y activa las alertas de tu banco.",
+      "minutosMas": 3,
+      "detalle": {
+        "parrafos": [
+          "Qué se robó. El número de tarjeta, el código CVV y la fecha de caducidad, pero no el nombre del titular. No afecta a pagos en tienda, Bizum, tarjetas guardadas ni pagos con el móvil, según Infobae.",
+          "Lo que dice Redsys. No ha detectado fraude, aplica controles adicionales a las tarjetas afectadas y avisó al Banco de España y a la Agencia de Protección de Datos. Retrasó el anuncio por seguridad.",
+          "Qué hacer. Activa las alertas de movimientos, revisa tus cargos y llama a tu banco por sus canales oficiales si ves algo raro. Desconfía de llamadas o mensajes que mencionen el ataque para pedirte datos: los estafadores suelen aprovechar estas noticias.",
+          "El riesgo. Según el experto Jorge Sorial, citado por Infobae, los atacantes solo podrían intentar compras por internet. Las de menos de 30 euros pueden no pedir una segunda verificación."
+        ],
+        "claves": [
+          "Número, CVV y caducidad",
+          "Compras del 27 al 30 de noviembre",
+          "Activa las alertas"
+        ],
+        "glosario": [
+          {
+            "termino": "Pasarela de pago",
+            "definicion": "El sistema que conecta una tienda en línea con los bancos para procesar el pago con tarjeta."
+          },
+          {
+            "termino": "CVV",
+            "definicion": "El código de tres cifras de la parte de atrás de la tarjeta. Sirve para comprobar que tienes la tarjeta física."
+          },
+          {
+            "termino": "Doble verificación",
+            "definicion": "Un segundo paso para confirmar un pago, como un código que llega al móvil o una confirmación en la app del banco."
+          }
+        ],
+        "ahora": "Si los bancos avisan a los clientes afectados o cambian sus tarjetas."
+      },
+      "fuentes": [
+        {
+          "nombre": "Infobae: qué datos se expusieron",
+          "url": "https://www.infobae.com/espana/2026/12/15/un-ciberataque-a-redsys-expuso-los-datos-de-500000-tarjetas-bancarias-el-pasado-30-de-noviembre/"
+        },
+        {
+          "nombre": "elDiario.es: el ataque a Redsys",
+          "url": "https://www.eldiario.es/economia/ciberataque-plataforma-pagos-redsys-roba-datos-tres-millones-tarjetas-credito-espanolas_1_13736423.html"
+        },
+        {
+          "nombre": "Cultura Interpolicial: bloqueos preventivos",
+          "url": "https://culturainterpolicialyseguridad.es/ciberataque-redsys-tarjetas-bloqueos-preventivos/"
+        },
+        {
+          "nombre": "Maldita.es: cómo protegerse tras la filtración",
+          "url": "https://maldita.es/"
+        }
+      ]
+    },
+    {
+      "tema": "Bancos centrales",
+      "titulo": "Hernández de Cos, nuevo presidente del BCE, y mañana una nueva subida de tipos",
+      "cifra": {
+        "valor": "477",
+        "texto": "Votos a favor en el Parlamento Europeo"
+      },
+      "resumen": "Los líderes de la UE nombran hoy a Pablo Hernández de Cos presidente del Banco Central Europeo, el primer español en el cargo. Tomará posesión el 8 de febrero de 2027. Mañana, el BCE de Lagarde decide sobre los tipos, y se espera una subida.",
+      "porque": "El BCE fija los tipos de interés de la zona euro, que deciden cuánto cuestan las hipotecas y los préstamos.",
+      "teAfecta": "Si el BCE sube los tipos mañana, el euríbor suele subir, y con él la cuota de muchas hipotecas variables.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "El nombramiento. El Parlamento Europeo lo respaldó con 477 votos a favor, 89 en contra y 37 abstenciones. Sustituirá a Christine Lagarde, cuyo mandato termina en febrero.",
+          "Quién es. Exgobernador del Banco de España (2018-2024) y actual director general del Banco de Pagos Internacionales. Ha prometido continuidad, con subidas graduales de tipos, según El Español.",
+          "Mañana. El BCE anunciará su decisión a las 14:15. Se espera que suba el tipo de depósito al 2,75%, según FXStreet.",
+          "Qué mirar. Lo que diga Lagarde sobre las próximas subidas, más que la decisión en sí."
+        ],
+        "claves": [
+          "Primer español al frente del BCE",
+          "Desde el 8 de febrero de 2027",
+          "Decisión de tipos: mañana"
+        ],
+        "glosario": [
+          {
+            "termino": "Tipo de depósito",
+            "definicion": "Lo que el BCE paga a los bancos por el dinero que dejan en él. Es la referencia principal de los tipos en la zona euro."
+          },
+          {
+            "termino": "Banco de Pagos Internacionales",
+            "definicion": "Una institución con sede en Suiza que reúne a los bancos centrales del mundo. Se la conoce como el banco de los bancos centrales."
+          }
+        ],
+        "ahora": "La decisión del BCE, mañana a las 14:15."
+      },
+      "fuentes": [
+        {
+          "nombre": "Parlamento Europeo: el respaldo a Hernández de Cos",
+          "url": "https://www.europarl.europa.eu/news/es/press-room/20261210IPR49332/el-pe-respalda-el-nombramiento-de-hernandez-de-cos-como-presidente-del-bce"
+        },
+        {
+          "nombre": "BCE: el dictamen sobre su futuro presidente",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.es.html"
+        },
+        {
+          "nombre": "El Español: el segundo mayor respaldo de la historia",
+          "url": "https://www.elespanol.com/invertia/economia/bancos-centrales/20261215/hernandez-cos-logra-segundo-mayor-respaldo-eurocamara-presidente-bce-toda-historia/1003744494914_0.html"
+        },
+        {
+          "nombre": "FXStreet: el BCE, el jueves",
+          "url": "https://www.fxstreet.es/news/el-euro-esta-en-camino-de-registrar-una-cuarta-caida-mensual-independientemente-de-la-subida-de-tasas-del-bce-202612142217"
+        }
+      ]
+    },
+    {
+      "tema": "Comercio",
+      "titulo": "La tregua de aranceles entre EE. UU. y China, sin prórroga tras la cena de Trump y Xi",
+      "cifra": {
+        "valor": "10 de enero",
+        "texto": "Fecha en que vence la tregua arancelaria"
+      },
+      "resumen": "Donald Trump y Xi Jinping cenaron dos horas y media para cerrar el G20 en Doral, pero China no confirmó que vaya a ampliar la tregua de aranceles con Estados Unidos, que vence el 10 de enero, según Amexi.",
+      "porque": "Si la tregua no se prorroga, podrían volver aranceles más altos entre las dos mayores economías del mundo.",
+      "teAfecta": "Una guerra comercial encarece productos importados y puede frenar el crecimiento de la economía mundial, también la española.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "La cena. Se centró en posibles salvaguardas mutuas sobre la inteligencia artificial, según Amexi. Trump dijo que Estados Unidos no pondrá restricciones a la IA si China tampoco lo hace, según El Nuevo Diario.",
+          "La declaración. El G20 cerró con la Declaración de Doral, centrada en la energía, la innovación y la reducción de regulaciones. Brasil no la firmó.",
+          "Lo que está en juego. Una tregua arancelaria es un acuerdo temporal para no subir los aranceles mientras se negocia.",
+          "Trump. Calificó la cumbre de «éxito tremendo»."
+        ],
+        "claves": [
+          "Tregua hasta el 10 de enero",
+          "Cena de dos horas y media",
+          "Sin anuncios oficiales"
+        ],
+        "glosario": [
+          {
+            "termino": "Arancel",
+            "definicion": "Un impuesto que se paga por importar un producto de otro país."
+          },
+          {
+            "termino": "Tregua arancelaria",
+            "definicion": "Un acuerdo temporal entre dos países para no subir los aranceles mientras negocian."
+          }
+        ],
+        "ahora": "Si Washington y Pekín prorrogan la tregua antes del 10 de enero."
+      },
+      "fuentes": [
+        {
+          "nombre": "Amexi: la Declaración de Doral, sin Brasil",
+          "url": "https://amexi.com.mx/internacionales/g20-brasil-rechaza-declaracion-doral/"
+        },
+        {
+          "nombre": "El Nuevo Diario: la cena Trump-Xi",
+          "url": "https://elnuevodiario.com.do/trump-y-xi-jinping-cierran-cumbre-del-g20-con-cena-privada-en-medio-de-diferencias-comerciales-y-tecnologicas/"
+        },
+        {
+          "nombre": "Diario Las Américas: Trump habla de «éxito tremendo»",
+          "url": "https://www.diariolasamericas.com/florida/trump-califica-la-cumbre-del-g20-miami-como-un-tremendo-exito-eeuu-vuelve-ser-respetado-n5406850"
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,19 @@
 {
   "ediciones": [
     {
+      "fecha": "2026-12-16",
+      "numero": 32,
+      "resumen": "Condena por Kitchen, adiós a Maragall, ciberataque a Redsys y Hernández de Cos al frente del BCE",
+      "secciones": [
+        "espana",
+        "economia",
+        "internacional",
+        "sociedad",
+        "ciencia",
+        "deportes"
+      ]
+    },
+    {
       "fecha": "2026-12-15",
       "numero": 31,
       "resumen": "Arranca el traspaso de poderes, la inflación baja al 4%, Wall Street en corrección y la medusa inmortal",

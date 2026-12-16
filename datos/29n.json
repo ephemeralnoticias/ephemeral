@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15",
+  "actualizado": "2026-12-16",
   "votacion": "2026-11-29T09:00:00+01:00",
   "porque": {
     "titulo": "Por qué votamos ahora",
@@ -866,6 +866,26 @@
     }
   },
   "diario": [
+    {
+      "fecha": "2026-12-16",
+      "titulo": "PP y Vox siguen negociando a una semana de las Cortes, y Sánchez se despide de la UE",
+      "partidos": [
+        "pp",
+        "vox",
+        "psoe"
+      ],
+      "texto": "A una semana de la constitución de las Cortes, el 23 de diciembre, el PP y Vox siguen negociando un acuerdo programático de gobierno, según EFE. Sánchez acude hoy en Bruselas a su previsiblemente última cumbre europea como presidente. La condena del caso Kitchen a un exministro del PP marcó la jornada política del martes.",
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): la agenda del miércoles",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/15/miercoles-16-de-diciembre-de-2026/"
+        },
+        {
+          "nombre": "EFE (vía Infobae): la última cumbre de Sánchez",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/16/sanchez-viaja-hoy-a-bruselas-a-la-cumbre-de-la-ue-su-ultima-cita-exterior-como-presidente/"
+        }
+      ]
+    },
     {
       "fecha": "2026-12-15",
       "titulo": "Sánchez y Feijóo abren el traspaso de poderes, con Vox en el grupo de trabajo",

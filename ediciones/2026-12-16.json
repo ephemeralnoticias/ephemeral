@@ -1,0 +1,447 @@
+{
+  "fecha": "2026-12-16",
+  "numero": 32,
+  "minutos": 6,
+  "titular": "La Audiencia Nacional condena a 12 años al exministro Fernández Díaz por la operación Kitchen. Un ciberataque a Redsys expone los datos de 500.000 tarjetas.",
+  "entradilla": "Hoy, la sentencia de la operación Kitchen y las reacciones, el adiós a Pasqual Maragall y el ciberataque que ha expuesto medio millón de tarjetas. Además, Hernández de Cos será presidente del BCE, el Dow Jones borra lo ganado en el año, el G20 acaba sin Brasil, la UE aprueba el sistema de conducción de Tesla, llegan la lluvia y la nieve, una ecografía de cinco minutos que avisa del riesgo cardíaco y las sorpresas de la Copa.",
+  "dato": {
+    "seccion": "economia",
+    "cifra": "500.000",
+    "frase": "Son las tarjetas bancarias cuyos datos quedaron expuestos por el ciberataque a Redsys, la plataforma que procesa los pagos con tarjeta en España.",
+    "detalle": "Equivalen al 0,34% de las tarjetas que gestiona Redsys, según Infobae. Redsys asegura que no ha detectado operaciones fraudulentas."
+  },
+  "audio": {
+    "url": "assets/audio/2026-12-16.mp3",
+    "duracion": "5:06"
+  },
+  "noticias": [
+    {
+      "seccion": "espana",
+      "titulo": "La Audiencia Nacional condena a 12 años de cárcel al exministro Fernández Díaz por la operación Kitchen",
+      "partidos": [
+        "pp",
+        "psoe"
+      ],
+      "resumen": "La Audiencia Nacional condenó ayer a 12 años y 3 meses de cárcel al exministro del Interior Jorge Fernández Díaz y a su número dos, Francisco Martínez, por la operación Kitchen: el espionaje al extesorero del PP Luis Bárcenas para quitarle información que podía perjudicar al partido. Los dos recurrirán.",
+      "porque": "Condena a la antigua cúpula de Interior por usar medios del Estado en beneficio de un partido, y llega en plena negociación para formar Gobierno.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Qué fue Kitchen. Una operación organizada desde Interior, durante el Gobierno de Mariano Rajoy, para obtener la información y las pruebas que guardaba Bárcenas sobre el caso Gürtel, según The Objective.",
+          "Las condenas. Fernández Díaz y Martínez, por dos delitos de descubrimiento y revelación de secretos, uno de encubrimiento y otro de malversación. Los comisarios Eugenio Pino, José Manuel Villarejo y Andrés Gómez Gordo, a 11 años y 11 meses cada uno. El chófer de Bárcenas, Sergio Ríos, a 9 años y 3 meses. Otros cuatro mandos policiales quedan absueltos.",
+          "Lo que descarta. El tribunal absuelve a todos de organización criminal, cohecho y otros delitos, según El Constitucional.",
+          "Las reacciones. Feijóo dijo que «las decisiones judiciales se acatan» y que las que no son firmes «se podrán recurrir», y que el PSOE «lo que podría hacer es callarse». El PSOE y el Gobierno calificaron la sentencia de «extraordinaria gravedad» y pidieron explicaciones a Feijóo, según El Español."
+        ],
+        "claves": [
+          "12 años y 3 meses",
+          "Espionaje a Bárcenas",
+          "Los condenados recurrirán"
+        ],
+        "ahora": "El recurso de los condenados ante el Tribunal Supremo."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Constitucional: las penas de cada acusado",
+          "url": "https://www.elconstitucional.es/es/nacional/tribunales/caso-kitchen-ya-tiene-sentencia-12-anos-3-meses-carcel-fernandez-diaz-francisco-martinez-cupula-interior-gobierno-rajoy_12357_102.html"
+        },
+        {
+          "nombre": "Público: el texto íntegro de la sentencia",
+          "url": "https://www.publico.es/politica/tribunales/consulta-texto-integro-sentencia-exministro-fernandez-diaz-kitchen.html"
+        },
+        {
+          "nombre": "The Objective: qué fue la operación Kitchen",
+          "url": "https://theobjective.com/espana/tribunales/2026-12-15/audiencia-nacional-ncarcel-fernandez-diaz-kitchen/"
+        },
+        {
+          "nombre": "COPE: la reacción de Feijóo",
+          "url": "https://www.cope.es/programas/la-linterna/noticias/feijoo-sobre-sentencia-fernandez-diaz-psoe-callarse-sentencias-acatan-condenados-recurrir-pp-no-duda-justicia-independiente-20261215_3494546.html"
+        },
+        {
+          "nombre": "El Español: el PP, el PSOE y el Gobierno",
+          "url": "https://elespanol.com/espana/politica/20261215/pp-condena-kitchen-ministro-rajoy-respetamos-justicia-no-partido-lawfare/1003744495779_0.html"
+        },
+        {
+          "nombre": "Vozpópuli: los condenados recurrirán",
+          "url": "https://www.vozpopuli.com/espana/politica/feijoo-acata-la-sentencia-del-caso-kitchen-y-da-por-hecho-que-no-hay-lawfare.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-16-mazo.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "Barcelona despide a Pasqual Maragall, el alcalde de los Juegos Olímpicos",
+      "partidos": [],
+      "resumen": "Pasqual Maragall, expresidente de la Generalitat y exalcalde de Barcelona, murió el domingo a los 85 años, tras casi dos décadas con alzhéimer. Hoy se abre al público su capilla ardiente en el Palau de la Generalitat, y el jueves será la despedida institucional.",
+      "porque": "Fue una de las figuras políticas más influyentes de Cataluña: transformó Barcelona con los Juegos de 1992 e impulsó el Estatut de 2006.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Quién era. Alcalde de Barcelona durante 15 años, de 1982 a 1997, y presidente de la Generalitat de 2003 a 2006, el primero socialista. Le diagnosticaron alzhéimer en 2007 y creó una fundación para investigar la enfermedad.",
+          "El homenaje. El Parlament le rindió ayer los primeros honores, en el primer funeral de país que se celebra con el nuevo protocolo para expresidentes, según Euronews.",
+          "Hoy. La capilla ardiente está abierta de 9:00 a 21:00 en el Palau de la Generalitat. Pedro Sánchez tiene previsto visitarla, según EFE.",
+          "El jueves. Acto de despedida a las 10:00, solo con invitados institucionales. El entierro será privado, por deseo de la familia."
+        ],
+        "claves": [
+          "Murió a los 85 años",
+          "Alcalde de 1982 a 1997",
+          "Capilla ardiente, hoy"
+        ],
+        "ahora": "La despedida institucional, el jueves."
+      },
+      "fuentes": [
+        {
+          "nombre": "Infobae: muere Pasqual Maragall",
+          "url": "https://www.infobae.com/espana/2026/12/13/muere-pasqual-maragall-a-los-85-anos-artifice-de-la-transformacion-olimpica-de-barcelona-y-expresidente-de-la-generalitat/"
+        },
+        {
+          "nombre": "elDiario.es: el alcalde que transformó Barcelona",
+          "url": "https://www.eldiario.es/catalunya/muere-pasqual-maragall-president-cambio-catalunya-alcalde-transformo-barcelona_1_13732241.html"
+        },
+        {
+          "nombre": "Euronews: el homenaje en el Parlament",
+          "url": "https://es.euronews.com/2026/12/15/parlament-cataluna-homenajea-pasquall-maragall-con-una-senyera-bordada-mano"
+        },
+        {
+          "nombre": "El Folio: la capilla ardiente",
+          "url": "https://elfolio.es/homenaje-a-pasqual-maragall/"
+        },
+        {
+          "nombre": "EFE (vía Infobae): Sánchez irá a la capilla ardiente",
+          "url": "https://infobae.com/espana/agencias/2026/12/15/hoy-sera-noticia-miercoles-16-de-diciembre"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-16-flores.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "Un ciberataque a Redsys expone los datos de 500.000 tarjetas usadas en el Black Friday",
+      "partidos": [],
+      "resumen": "Redsys, la empresa que procesa los pagos con tarjeta de los bancos españoles, sufrió un ciberataque el 30 de noviembre que expuso el número, la fecha de caducidad y el código de seguridad de unas 500.000 tarjetas usadas en compras por internet.",
+      "porque": "Con esos datos se pueden intentar compras por internet. Si compraste en línea entre el 27 y el 30 de noviembre, conviene revisar tus movimientos.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Qué se robó. El número de tarjeta, el código CVV y la fecha de caducidad, pero no el nombre del titular, según Infobae. Solo afecta a tarjetas introducidas a mano en tiendas en línea: no a pagos en tienda, Bizum, tarjetas guardadas ni pagos con el móvil.",
+          "La versión de Redsys. Dice que no ha detectado operaciones fraudulentas, que aplica controles extra a las tarjetas afectadas y que avisó a las autoridades. Retrasó el anuncio por seguridad y para evitar estafas.",
+          "Qué hacer. Activa las alertas de movimientos de tu tarjeta, contacta con tu banco por sus canales oficiales si ves algo raro y no des nunca claves ni códigos por teléfono, SMS o correo. Ojo: es probable que aparezcan estafas que se aprovechen de la noticia.",
+          "En bolsa. Los seis bancos del IBEX 35 cayeron de media un 2,42% ayer, según Demócrata."
+        ],
+        "claves": [
+          "500.000 tarjetas",
+          "Compras del 27 al 30 de noviembre",
+          "Sin fraude detectado, según Redsys"
+        ],
+        "ahora": "Si los bancos avisan a sus clientes afectados o cambian sus tarjetas."
+      },
+      "fuentes": [
+        {
+          "nombre": "Infobae: qué datos se expusieron",
+          "url": "https://www.infobae.com/espana/2026/12/15/un-ciberataque-a-redsys-expuso-los-datos-de-500000-tarjetas-bancarias-el-pasado-30-de-noviembre/"
+        },
+        {
+          "nombre": "elDiario.es: el ataque a Redsys",
+          "url": "https://www.eldiario.es/economia/ciberataque-plataforma-pagos-redsys-roba-datos-tres-millones-tarjetas-credito-espanolas_1_13736423.html"
+        },
+        {
+          "nombre": "Cultura Interpolicial: bloqueos preventivos",
+          "url": "https://culturainterpolicialyseguridad.es/ciberataque-redsys-tarjetas-bloqueos-preventivos/"
+        },
+        {
+          "nombre": "Demócrata: la banca cae en bolsa",
+          "url": "https://www.democrata.es/economia/la-banca-del-ibex-cae-un-2-42-en-bolsa-tras-el-ciberataque-a-redsys-que-expuso-500-000-tarjetas/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-16-tarjeta.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "Pablo Hernández de Cos será el primer español al frente del Banco Central Europeo",
+      "partidos": [],
+      "resumen": "Los líderes de la UE tienen previsto nombrar hoy en Bruselas a Pablo Hernández de Cos, exgobernador del Banco de España, presidente del Banco Central Europeo. Sustituirá a Christine Lagarde el 8 de febrero de 2027. Ayer recibió el respaldo del Parlamento Europeo.",
+      "porque": "El BCE fija los tipos de interés de la zona euro, que deciden cuánto cuestan las hipotecas y los préstamos.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El apoyo. El Parlamento Europeo lo respaldó con 477 votos a favor, 89 en contra y 37 abstenciones, el segundo mayor apoyo a un presidente del BCE, según El Español. El propio BCE no puso objeciones.",
+          "Quién es. Fue gobernador del Banco de España de 2018 a 2024 y ahora dirige el Banco de Pagos Internacionales, el banco de los bancos centrales.",
+          "Qué propone. Ha prometido seguir la línea de Lagarde, con subidas graduales de tipos para controlar la inflación, según El Español.",
+          "Sánchez. Asiste hoy en Bruselas a la que será previsiblemente su última cumbre europea como presidente. El debate sobre el próximo presupuesto de la UE se ha aplazado a enero."
+        ],
+        "claves": [
+          "Desde el 8 de febrero de 2027",
+          "477 votos a favor",
+          "Primer español en el cargo"
+        ],
+        "ahora": "El nombramiento formal en el Consejo Europeo de hoy y la decisión del BCE sobre los tipos, mañana."
+      },
+      "fuentes": [
+        {
+          "nombre": "Parlamento Europeo: el respaldo a Hernández de Cos",
+          "url": "https://www.europarl.europa.eu/news/es/press-room/20261210IPR49332/el-pe-respalda-el-nombramiento-de-hernandez-de-cos-como-presidente-del-bce"
+        },
+        {
+          "nombre": "BCE: el dictamen sobre su futuro presidente",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.es.html"
+        },
+        {
+          "nombre": "El Español: el segundo mayor respaldo de la historia",
+          "url": "https://www.elespanol.com/invertia/economia/bancos-centrales/20261215/hernandez-cos-logra-segundo-mayor-respaldo-eurocamara-presidente-bce-toda-historia/1003744494914_0.html"
+        },
+        {
+          "nombre": "EFE (vía Infobae): la última cumbre de Sánchez",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/16/sanchez-viaja-hoy-a-bruselas-a-la-cumbre-de-la-ue-su-ultima-cita-exterior-como-presidente/"
+        },
+        {
+          "nombre": "Deia: una cumbre más corta",
+          "url": "https://www.deia.eus/union-europea/2026/12/16/sanchez-participa-ultima-cumbre-ue-11861435.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-16-euro.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "El Dow Jones borra todo lo ganado en 2026 y el IBEX 35 pierde los 19.000 puntos",
+      "partidos": [],
+      "resumen": "Wall Street volvió a caer con fuerza ayer: el Dow Jones se dejó un 1,62% y ya está en negativo en el año. En España, el IBEX 35 cayó un 0,74% y cerró en 18.878 puntos, arrastrado por los bancos tras el ciberataque a Redsys.",
+      "porque": "Las bolsas acumulan varias semanas de caídas por el miedo a más subidas de tipos y las dudas sobre la inteligencia artificial.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Wall Street. El S&P 500 cayó un 1,30% y el Nasdaq, un 0,87%. Pesó un dato de precios mayoristas más alto de lo esperado, que hace pensar en más subidas de tipos, y una nueva caída de Nvidia, que tocó mínimos del año, según El Tiempo Latino.",
+          "La excepción. Oracle subió en torno a un 10% tras sus resultados y tras anunciar contratos de inteligencia artificial por 42.000 millones de dólares, según Infobae.",
+          "El IBEX 35. Unicaja (−4,73%, en parte por el pago de su dividendo), Bankinter (−2,50%), CaixaBank y BBVA lideraron las caídas. Subieron Acerinox (+3,63%) e Indra.",
+          "En el año. Pese a las caídas, el IBEX 35 sube un 9,07% en 2026, según EFE."
+        ],
+        "claves": [
+          "Dow Jones: −1,62%",
+          "IBEX 35: 18.878 puntos",
+          "Oracle: +10%"
+        ],
+        "ahora": "El BCE decide mañana."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Tiempo Latino: el Dow borra lo ganado en 2026",
+          "url": "https://eltiempolatino.com/2026/12/15/mercados/la-inflacion-mayorista-y-nvidia-tumban-a-wall-street-dow-jones-se-desploma-786-puntos-y-borra-lo-ganado-en-2026-s-p-500-cede-1-3-y-nasdaq-0-9/"
+        },
+        {
+          "nombre": "TradingKey: Oracle se dispara",
+          "url": "https://www.tradingkey.com/es/analysis/stocks/us-stocks/262350154-dow-falls-800-points-nvidia-hits-year-low-oracle-jumps-10-percent-tradingkey"
+        },
+        {
+          "nombre": "Infobae: el S&P 500 y el mes",
+          "url": "https://www.infobae.com/estados-unidos/2026/12/15/el-sp-500-acumula-una-caida-superior-al-9-y-se-encamina-su-cuarta-baja-mensual-consecutiva/"
+        },
+        {
+          "nombre": "EFE (vía Infobae): la bolsa pierde los 19.000",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/15/la-bolsa-espanola-pierde-los-19000-puntos-al-caer-un-074-lastrada-por-la-banca/"
+        },
+        {
+          "nombre": "El Boletín: los valores del día",
+          "url": "https://www.elboletin.com/el-ibex-35-pierde-los-18-900-puntos-arrastrado-por-la-banca-tras-el-ciberataque-a-redsys/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-16-velas.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "El G20 termina con una declaración que no firma Brasil y que no menciona Ucrania",
+      "partidos": [],
+      "resumen": "La cumbre del G20 en Doral (Florida) terminó ayer con la Declaración de Doral, centrada en la energía, la inteligencia artificial y la reducción de regulaciones. Brasil no la firmó por no incluir compromisos sobre el cambio climático. Trump y Xi Jinping cerraron la cumbre con una cena privada.",
+      "porque": "Muestra las divisiones entre las grandes economías sobre el clima, la guerra de Ucrania y el comercio.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "La declaración. Defiende que cada país elija sus fuentes de energía, condena usar los alimentos como arma de presión y destina más de 2.500 millones de dólares a combatir el ébola en la República Democrática del Congo, según Amexi. No menciona directamente Ucrania, Gaza ni Irán.",
+          "Quién la apoya. Según Amexi, 19 miembros del G20 y 17 países invitados, entre ellos España. Brasil no la firmó, y Sudáfrica, excluida de la cumbre, no aparece entre los firmantes.",
+          "Trump. Habló de un «éxito tremendo» y dijo que Estados Unidos «vuelve a ser respetado». También aseguró que no apoyará organismos internacionales para regular la inteligencia artificial.",
+          "Trump y Xi. Cenaron dos horas y media, según Amexi. China no confirmó que vaya a ampliar la tregua de aranceles con Estados Unidos, que vence el 10 de enero."
+        ],
+        "claves": [
+          "Declaración de Doral",
+          "Brasil no firma",
+          "Reino Unido preside en 2027"
+        ],
+        "ahora": "Si Estados Unidos y China prorrogan su tregua comercial antes del 10 de enero."
+      },
+      "fuentes": [
+        {
+          "nombre": "Amexi: la Declaración de Doral, sin Brasil",
+          "url": "https://amexi.com.mx/internacionales/g20-brasil-rechaza-declaracion-doral/"
+        },
+        {
+          "nombre": "Diario Las Américas: Trump habla de «éxito tremendo»",
+          "url": "https://www.diariolasamericas.com/florida/trump-califica-la-cumbre-del-g20-miami-como-un-tremendo-exito-eeuu-vuelve-ser-respetado-n5406850"
+        },
+        {
+          "nombre": "El Nuevo Diario: la cena Trump-Xi",
+          "url": "https://elnuevodiario.com.do/trump-y-xi-jinping-cierran-cumbre-del-g20-con-cena-privada-en-medio-de-diferencias-comerciales-y-tecnologicas/"
+        },
+        {
+          "nombre": "The Hill (en inglés): el anuncio de la declaración",
+          "url": "https://thehill.com/homenews/administration/6280536-live-updates-trump-g20-house-senate/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-16-cena.svg"
+    },
+    {
+      "seccion": "sociedad",
+      "titulo": "La UE aprueba el sistema de conducción asistida de Tesla, que podrá llegar a España en 2027",
+      "partidos": [],
+      "resumen": "Los países de la UE votaron ayer a favor de autorizar en toda la Unión el sistema de conducción asistida de Tesla, que hasta ahora solo funcionaba en 12 países. La Comisión Europea tiene que publicar la decisión, previsiblemente en enero, y después llegará a los coches con una actualización.",
+      "porque": "Será el primer sistema de este tipo autorizado en toda la UE, también en España, donde ahora no está permitido.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El resultado. Votaron a favor, entre otros, Francia e Italia, además de los 11 países que ya lo permitían, según Europa Press.",
+          "Cuándo. Tesla dice que el despliegue empezará cuando la Comisión publique la aprobación, que llegará en enero, según TeslAnt.",
+          "Qué es. Un sistema de nivel 2: el coche gira, frena y cambia de carril solo, pero el conductor debe vigilar la carretera y es responsable de lo que pase.",
+          "Las dudas. Organizaciones de seguridad vial habían criticado el margen de velocidad que permite el sistema. En una carta de noviembre, la Comisión reconocía que había que modificar el sistema para resolver algunos problemas de seguridad."
+        ],
+        "claves": [
+          "Aprobado por la UE",
+          "Llegará con una actualización",
+          "El conductor sigue al mando"
+        ],
+        "ahora": "La publicación de la decisión de la Comisión, en enero."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Español: la UE aprueba el sistema de Tesla",
+          "url": "https://www.elespanol.com/omicrono/tecnologia/20261215/oficial-union-europea-aprueba-llegada-conduccion-sin-conductor-tesla-continente/1003744495147_0.html"
+        },
+        {
+          "nombre": "Europa Press (vía Press Digital): el resultado de la votación",
+          "url": "https://www.pressdigital.es/articulo/economia/2026-12-15/6132724-union-europea-aprueba-sistema-conduccion-autonoma-tesla"
+        },
+        {
+          "nombre": "TeslAnt: la decisión de la Comisión, en enero",
+          "url": "https://teslant.com/es/news/eu-member-states-approve-tesla-assisted-driving-tcmv-2026-12"
+        },
+        {
+          "nombre": "Pasquale Pillitteri: la carta de la Comisión",
+          "url": "https://pasqualepillitteri.it/es/news/42503/tesla-fsd-europa-votacion-15-diciembre"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-16-volante.svg"
+    },
+    {
+      "seccion": "sociedad",
+      "titulo": "Vuelven la lluvia y la nieve: avisos en nueve comunidades por la llegada de frentes atlánticos",
+      "partidos": [],
+      "resumen": "Tras varios días de heladas y nieblas, un frente atlántico trae hoy lluvias fuertes al oeste de la Península, sobre todo a Galicia y Andalucía occidental, y nieve en la cordillera Cantábrica. La Aemet tiene activados avisos en nueve comunidades.",
+      "porque": "Las lluvias se extenderán mañana a buena parte de España y pueden afectar a los desplazamientos.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Hoy. Avisos amarillos por lluvia en Huelva, Badajoz, A Coruña y Pontevedra, con posibles tormentas, según Infobae.",
+          "Nieve y frío. La cota de nieve puede bajar a 900 metros en la cordillera Cantábrica, según Ecoticias. Teruel, Zamora y Guadalajara están en aviso por temperaturas de hasta 6 grados bajo cero.",
+          "Mañana. Las lluvias se extenderán a buena parte del país, según la Aemet. Hoy avanzan de oeste a este sin llegar al tercio oriental.",
+          "Qué hacer. Si viajas, consulta el estado de las carreteras y los avisos de la Aemet antes de salir."
+        ],
+        "claves": [
+          "Avisos en nueve comunidades",
+          "Nieve a 900 metros",
+          "Hasta −6 grados"
+        ],
+        "ahora": "La predicción de la Aemet para la Navidad."
+      },
+      "fuentes": [
+        {
+          "nombre": "Infobae: avisos amarillos de la Aemet",
+          "url": "https://www.infobae.com/espana/2026/12/16/la-llegada-de-un-frente-atlantico-traera-lluvia-y-nieve-a-espana-la-aemet-activa-avisos-amarillos-y-avisa-de-acumulados-significativos/"
+        },
+        {
+          "nombre": "Ecoticias: nieve a 900 metros",
+          "url": "https://www.ecoticias.com/medio-ambiente/tiempo-16-diciembre-lluvias-tormentas-heladas-nieve-aemet"
+        },
+        {
+          "nombre": "EFE (vía Infobae): nueve comunidades en aviso",
+          "url": "https://www.infobae.com/america/agencias/2026/12/16/la-lluvia-el-viento-el-frio-las-nieblas-y-las-olas-ponen-en-aviso-a-nueve-ccaa/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-16-nubes.svg"
+    },
+    {
+      "seccion": "ciencia",
+      "titulo": "Una ecografía de cinco minutos en el cuello y las piernas puede avisar de enfermedad en el corazón",
+      "partidos": [],
+      "resumen": "Un estudio del Centro Nacional de Investigaciones Cardiovasculares (CNIC) muestra que las placas de colesterol en las arterias del cuello y de las piernas, que se ven con una ecografía rápida, permiten detectar enfermedad en las arterias del corazón antes de que dé síntomas.",
+      "porque": "Las enfermedades del corazón son una de las principales causas de muerte, y detectarlas pronto permite prevenir infartos.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El estudio. Forma parte del proyecto PESA, que dirige Valentín Fuster, y se publicó en la revista JACC: Cardiovascular Imaging. Analizó a adultos de mediana edad sin síntomas.",
+          "Qué encontró. Alrededor del 12% tenía placas en las arterias del corazón que no se ven con las pruebas de calcio habituales. Más del 90% de ellos tenía placas en el cuello o las piernas visibles con ecografía, según ScienceDaily.",
+          "Por qué importa. La ecografía tarda unos cinco minutos y no usa radiación. El director científico del CNIC, Borja Ibáñez, la describe como una herramienta accesible, rápida y segura.",
+          "Las cautelas. La ecografía no ve directamente las arterias del corazón: aporta información complementaria a otras pruebas."
+        ],
+        "claves": [
+          "Cinco minutos",
+          "Sin radiación",
+          "Más del 90% de los casos"
+        ],
+        "ahora": "Si se incorpora a las revisiones de prevención cardiovascular."
+      },
+      "fuentes": [
+        {
+          "nombre": "ScienceDaily (en inglés): una ecografía de cinco minutos",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261213004656.htm"
+        },
+        {
+          "nombre": "Infobae: el estudio PESA",
+          "url": "https://www.infobae.com/america/agencias/2026/11/23/las-placas-de-colesterol-en-cuello-y-piernas-pueden-revelar-aterosclerosis-en-las-arterias-del-corazon-segun-un-estudio/"
+        },
+        {
+          "nombre": "Europa Press (vía Siglo XXI): más del 90% tenía placas",
+          "url": "https://www.diariosigloxxi.com/texto-ep/mostrar/20261123172533/placas-colesterol-cuello-piernas-pueden-revelar-aterosclerosis-arterias-corazon-segun-estudio"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-16-arteria.svg"
+    },
+    {
+      "seccion": "deportes",
+      "titulo": "El Europa elimina al Málaga y el Antequera al Villarreal en la Copa; hoy juega el Madrid",
+      "partidos": [],
+      "resumen": "Dos equipos de Primera RFEF, la tercera categoría, eliminaron ayer a dos de Primera en los dieciseisavos de la Copa del Rey: el Europa ganó 1-0 al Málaga y el Antequera eliminó al Villarreal en los penaltis. El Barça ganó 0-3 al Zaragoza.",
+      "porque": "La Copa enfrenta a equipos de categorías muy distintas a partido único, y las sorpresas son parte de su atractivo.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Las sorpresas. El Europa, de Barcelona, ganó con un gol de Khalid en el minuto 81, según la RFEF. El Antequera empató 1-1 con el Villarreal y ganó 4-2 en los penaltis.",
+          "Los favoritos. El Barça ganó 0-3 en Zaragoza, con goles de Gabriel Jesus y Adeyemi en la primera parte. El Betis ganó 0-3 al Zamora, y el Sevilla pasó en los penaltis ante el Cartagena.",
+          "Hoy. El Real Madrid visita al Real Ávila a las 21:00. También juegan el Rayo Majadahonda contra el Osasuna y el Castellón contra el Albacete.",
+          "El formato. Juega en casa el equipo de menor categoría, a partido único."
+        ],
+        "claves": [
+          "Europa 1-0 Málaga",
+          "Antequera elimina al Villarreal",
+          "Real Ávila-Madrid, hoy"
+        ],
+        "ahora": "Si el Real Ávila da otra sorpresa, esta noche."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): resultados de la Copa",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/15/resultados-de-los-dieciseisavos-de-final/"
+        },
+        {
+          "nombre": "RFEF: el Europa y el Antequera",
+          "url": "https://rfef.es/es/noticias/ce-europa-y-antequera-cf-incendian-los-dieciseisavos-de-final-de-la-copa-del-rey"
+        },
+        {
+          "nombre": "Real Madrid: horarios de la Copa",
+          "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/horarios-de-los-dieciseisavos-de-final-de-la-copa-del-rey-15-12-2026"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-16-copa.svg"
+    }
+  ],
+  "bulo": {
+    "titulo": "Australia, Francia y Alemania cancelan sus fiestas de Año Nuevo y sus fuegos artificiales por la inmigración",
+    "texto": "Falso. Sídney mantiene sus fuegos artificiales de las 21:00 y de medianoche, París ha anunciado espectáculos en los Campos Elíseos y Berlín prepara una fiesta gratuita en la Puerta de Brandeburgo, según Maldita.es.",
+    "verificador": "Maldita.es",
+    "url": "https://maldita.es/desinfo/20261215/australia-francia-y-alemania-cancelan-eventos-de-navidad-y-fuegos-artificiales-de-nochevieja-por-los-inmigrantes-que-no-comparten-los-valores-navidenos/",
+    "nota": "El mismo vídeo ya circuló en diciembre de 2025, y también era falso. Ante un «todos sabemos por qué», busca la fuente oficial antes de compartir."
+  }
+}
