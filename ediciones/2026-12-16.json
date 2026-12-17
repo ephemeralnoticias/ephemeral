@@ -12,7 +12,7 @@
   },
   "audio": {
     "url": "assets/audio/2026-12-16.mp3",
-    "duracion": "5:06"
+    "duracion": "5:05"
   },
   "noticias": [
     {
@@ -401,7 +401,7 @@
     },
     {
       "seccion": "deportes",
-      "titulo": "El Europa elimina al Málaga y el Antequera al Villarreal en la Copa; hoy juega el Madrid",
+      "titulo": "El Europa elimina al Málaga y el Antequera al Villarreal en la Copa; el Madrid juega el jueves",
       "partidos": [],
       "resumen": "Dos equipos de Primera RFEF, la tercera categoría, eliminaron ayer a dos de Primera en los dieciseisavos de la Copa del Rey: el Europa ganó 1-0 al Málaga y el Antequera eliminó al Villarreal en los penaltis. El Barça ganó 0-3 al Zaragoza.",
       "porque": "La Copa enfrenta a equipos de categorías muy distintas a partido único, y las sorpresas son parte de su atractivo.",
@@ -410,15 +410,15 @@
         "parrafos": [
           "Las sorpresas. El Europa, de Barcelona, ganó con un gol de Khalid en el minuto 81, según la RFEF. El Antequera empató 1-1 con el Villarreal y ganó 4-2 en los penaltis.",
           "Los favoritos. El Barça ganó 0-3 en Zaragoza, con goles de Gabriel Jesus y Adeyemi en la primera parte. El Betis ganó 0-3 al Zamora, y el Sevilla pasó en los penaltis ante el Cartagena.",
-          "Hoy. El Real Madrid visita al Real Ávila a las 21:00. También juegan el Rayo Majadahonda contra el Osasuna y el Castellón contra el Albacete.",
+          "Lo que queda. Hoy juegan el Rayo Majadahonda contra el Osasuna y el Castellón contra el Albacete. El Real Madrid visita al Real Ávila el jueves a las 21:00.",
           "El formato. Juega en casa el equipo de menor categoría, a partido único."
         ],
         "claves": [
           "Europa 1-0 Málaga",
           "Antequera elimina al Villarreal",
-          "Real Ávila-Madrid, hoy"
+          "Real Ávila-Madrid, el jueves"
         ],
-        "ahora": "Si el Real Ávila da otra sorpresa, esta noche."
+        "ahora": "Si el Real Ávila da otra sorpresa, el jueves."
       },
       "fuentes": [
         {

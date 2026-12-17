@@ -1,0 +1,466 @@
+{
+  "fecha": "2026-12-17",
+  "numero": 33,
+  "minutos": 6,
+  "titular": "El BCE decide hoy sobre los tipos y se espera una subida. Vuelve el AVE entre Madrid y Andalucía, 50 días después del accidente de Urda.",
+  "entradilla": "Hoy, la decisión del BCE y lo que puede suponer para tu hipoteca, la vuelta del AVE a Andalucía y la primera reunión presencial del traspaso de poderes. Además, quinto día de caídas en el IBEX 35, la cumbre europea con Zelenski, los presos liberados en Venezuela, los periodistas encarcelados en el mundo, la operación contra la red de Sito Miñanco, el año más cálido en España y la noche de la Copa en Ávila.",
+  "dato": {
+    "seccion": "ciencia",
+    "cifra": "15,7 ºC",
+    "frase": "Es la temperatura media que tendrá España en 2026, según la Aemet. Será el año más cálido desde que hay registros.",
+    "detalle": "Supera los 15,4 grados de 2022, el anterior récord. El otoño ha sido el más cálido desde al menos 1869."
+  },
+  "audio": {
+    "url": "/assets/audio/2026-12-17.mp3",
+    "duracion": "5:07"
+  },
+  "noticias": [
+    {
+      "seccion": "economia",
+      "titulo": "El BCE decide hoy sobre los tipos de interés, y se espera una subida",
+      "partidos": [],
+      "resumen": "El Banco Central Europeo anuncia hoy a las 14:15 su decisión sobre los tipos de interés. Los analistas esperan que los suba 0,25 puntos, la tercera subida del año, para frenar una inflación de la zona euro que está en el 3,7%.",
+      "porque": "Los tipos del BCE deciden cuánto cuestan las hipotecas, los préstamos y cuánto pagan los depósitos.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Qué se espera. Que el tipo de depósito suba del 2,50% al 2,75%, según Moncloa.com. Sería la tercera subida del año, después de las que empezaron en junio. La última reunión de Christine Lagarde al frente del BCE será el 4 de febrero.",
+          "Por qué. La inflación de la zona euro está en el 3,7%, lejos del objetivo del 2%.",
+          "Para tu bolsillo. Si el BCE sube, el euríbor suele subir también, y con él la cuota de muchas hipotecas variables. A cambio, los depósitos y las cuentas de ahorro pueden pagar algo más.",
+          "El relevo. Los líderes de la UE nombraron ayer a Pablo Hernández de Cos sucesor de Lagarde a partir del 8 de febrero de 2027. Será el primer español al frente del BCE. El Banco de Inglaterra también decide hoy, y se espera que suba sus tipos al 4,25%."
+        ],
+        "claves": [
+          "Decisión: 14:15",
+          "Se espera +0,25 puntos",
+          "Inflación de la zona euro: 3,7%"
+        ],
+        "ahora": "La decisión, a las 14:15, y las explicaciones de Lagarde."
+      },
+      "fuentes": [
+        {
+          "nombre": "Rankia: qué se espera del BCE",
+          "url": "https://www.rankia.com/blog/bolsa-desde-cero/6281719-proxima-reunion-bce"
+        },
+        {
+          "nombre": "Morningstar: la decisión del BCE",
+          "url": "https://global.morningstar.com/es/economia/decisin-del-bce-sobre-tipos-de-inters-qu-esperar-el-17-de-diciembre"
+        },
+        {
+          "nombre": "Moncloa.com: subida al 2,75%",
+          "url": "https://www.moncloa.com/2026/12/13/bce-tipos-interes-subida-diciembre-3486253/"
+        },
+        {
+          "nombre": "elEconomista: la UE ratifica a Hernández de Cos",
+          "url": "https://www.eleconomista.es/economia/noticias/14037265/12/26/la-ue-ratifica-el-nombramiento-de-hernandez-de-cos-y-sera-el-primer-espanol-en-presidir-el-bce.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-17-porcentaje.svg"
+    },
+    {
+      "seccion": "sociedad",
+      "titulo": "Vuelve el AVE entre Madrid y Andalucía, 50 días después del accidente de Urda",
+      "partidos": [],
+      "resumen": "La alta velocidad entre Madrid y Andalucía ha reabierto esta mañana, a las 6:05, con un tren que salió de Sevilla hacia Madrid. Estaba cerrada desde el 28 de octubre, cuando un choque de trenes en Urda (Toledo) causó 69 muertos.",
+      "porque": "Es una de las líneas ferroviarias más usadas de España, y su cierre ha obligado a miles de personas a buscar alternativas durante casi dos meses.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Cómo vuelve. Con el 60% de los trenes habituales. Adif, el gestor de las vías, irá aumentando los servicios hasta recuperar el 100% en dos meses. También reabre la línea entre Madrid y Málaga, e Iryo ofrecerá hasta diez servicios, según EFE.",
+          "La versión de Adif. Asegura que se han completado todas las pruebas técnicas y que la línea reabre con «todas las garantías de seguridad».",
+          "Las dudas. Las víctimas del accidente de Urda creen que todavía faltan garantías, y el alcalde de Sevilla ha calificado la reapertura de «temeridad», según COPE.",
+          "Si viajas. Consulta los horarios disponibles antes de ir a la estación, porque de momento hay menos trenes que antes del accidente."
+        ],
+        "claves": [
+          "Reabre al 60%",
+          "100% en dos meses",
+          "69 muertos en Urda"
+        ],
+        "ahora": "Cómo se recupera la frecuencia de los trenes en las próximas semanas."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): reabre con el 60% de los servicios",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/15/la-alta-velocidad-entre-madrid-y-andalucia-reabre-el-jueves-con-el-60-de-los-servicios/"
+        },
+        {
+          "nombre": "COPE: sale el primer AVE",
+          "url": "https://cope.es/actualidad/espana/noticias/sale-primer-tren-ave-andalucia-madrid-nervios-confianza-viajeros-recuerdo-tragedia-urda-20261217_3495395.html"
+        },
+        {
+          "nombre": "The Objective: mes y medio de cierre",
+          "url": "https://theobjective.com/economia/transporte/2026-12-17/ave-madrid-andalucia-urda"
+        },
+        {
+          "nombre": "COPE: las dudas sobre la reapertura",
+          "url": "https://www.cope.es/programas/la-linterna/audios/principal-problema-reapertura-ave-madrid-andalucia-no-tranquilos-lograr-recuperar-confianza-costar-costar-dinero-20261217_3495368.html"
+        },
+        {
+          "nombre": "El Progreso: el 100% en dos meses",
+          "url": "https://www.elprogreso.es/espana/alta-velocidad-entre-madrid-andalucia-reabre-jueves-accidente-urda/202612151436002020913.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-17-tren.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "Primera reunión presencial del traspaso de poderes, con Vox en la mesa",
+      "partidos": [
+        "pp",
+        "vox",
+        "psoe"
+      ],
+      "resumen": "Los equipos del Gobierno en funciones y del PP se reúnen hoy en la Moncloa por primera vez en persona para preparar el traspaso de poderes. Vox también participa. Mientras, el PP y Vox siguen negociando su acuerdo de gobierno, con la inmigración como uno de los puntos de fricción.",
+      "porque": "Es el paso práctico para que el nuevo Gobierno pueda empezar a trabajar en los asuntos de Estado desde el primer día.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Quién se reúne. Por el Gobierno, Félix Bolaños y Diego Rubio; por el PP, Alma Ezcurra y Marta Varela, y por Vox, Montserrat Lluís, según El Boletín. El objetivo es ordenar la entrega de documentación.",
+          "La negociación PP-Vox. Siguen las conversaciones para un acuerdo programático para los próximos cuatro años, según el PP. Las Cortes se constituyen el próximo miércoles, 23 de diciembre.",
+          "La inmigración. El presidente de la patronal CEOE, Antonio Garamendi, defendió que «la inmigración es buena» porque a España le falta gente, y pidió a Vox que deje el populismo. Carlos H. Quero, de Vox, respondió que es buena «para que los salarios no suban jamás». Vox sitúa la llamada «remigración» entre sus tres ejes mínimos de negociación, según infoLibre.",
+          "El contexto. En este punto, la CEOE y los sindicatos coinciden en rechazar la «remigración», según The Objective."
+        ],
+        "claves": [
+          "Reunión en la Moncloa",
+          "Vox, presente",
+          "Cortes: 23 de diciembre"
+        ],
+        "ahora": "Si el PP y Vox cierran su acuerdo antes del 23."
+      },
+      "fuentes": [
+        {
+          "nombre": "Europa Press (vía Teleprensa): la primera reunión presencial",
+          "url": "https://www.teleprensa.com/nacional-3/equipos-negociadores-acordados-sanchez-feijoo-reuniran-jueves-avanzar-traspaso-poderes/202612170642252583351.html"
+        },
+        {
+          "nombre": "El Boletín: Vox estará en la reunión",
+          "url": "https://www.elboletin.com/los-equipos-del-gobierno-y-pp-se-ven-este-jueves-para-el-traspaso-de-poderes-con-la-presencia-de-vox/"
+        },
+        {
+          "nombre": "El Constitucional: los equipos del traspaso",
+          "url": "https://www.elconstitucional.es/es/nacional/equipos-negociadores-pp-gobierno-en-funciones-celebran-este-jueves-en-moncloa-primera-reunion-presencial-cara-traspaso-poderes_12419_102.html"
+        },
+        {
+          "nombre": "EFE (vía Infobae): la agenda del jueves",
+          "url": "https://www.infobae.com/america/agencias/2026/12/17/jueves-17-de-diciembre-de-2026-0200-gmt/"
+        },
+        {
+          "nombre": "infoLibre: el choque entre Quero y Garamendi",
+          "url": "https://www.infolibre.es/economia-y-sociedad/choque-quero-garamendi-cuenta-migracion-anticipa-grandes-fricciones-pp-vox_1_2241923.html"
+        },
+        {
+          "nombre": "The Objective: el choque de Vox con la CEOE",
+          "url": "https://theobjective.com/espana/politica/2026-12-05/asalto-barrios-obreros-choque-ceoe-vox-discurso-obrerista/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-17-carpetas.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "El IBEX 35 encadena cinco días de caídas y el euro baja de 1,07 dólares",
+      "partidos": [],
+      "resumen": "El IBEX 35 cayó ayer un 1,24% y cerró en 18.643,80 puntos, su quinta caída seguida. El euro bajó hasta 1,0677 dólares y el petróleo Brent subió un 3%. Wall Street, en cambio, rebotó con fuerza gracias a las tecnológicas.",
+      "porque": "Las bolsas europeas llevan una semana muy negativa, con la mirada puesta en el BCE y en el precio del petróleo.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El IBEX 35. Solo subieron tres valores: Cellnex (+1,34%), Repsol (+0,62%) y Mapfre. Las mayores caídas fueron Merlin Properties (−3,09%), Indra (−2,96%), Acciona (−2,28%) y Unicaja (−1,99%), según On Economia. En el año, el índice aún gana un 7,72%.",
+          "El euro y el petróleo. El euro cayó un 0,79%, hasta 1,0677 dólares. El Brent subió un 3,02%, hasta 85,68 dólares, por la guerra en Oriente Próximo, según On Economia.",
+          "Wall Street. El Nasdaq subió un 1,48% y el S&P 500, un 1,17%, su mejor día desde Acción de Gracias, impulsados por Micron y Nvidia. Micron cerró un acuerdo de 8.000 millones con Apple y presenta hoy sus resultados.",
+          "Los datos. Las ventas minoristas de Estados Unidos no variaron en noviembre, como se esperaba."
+        ],
+        "claves": [
+          "IBEX 35: −1,24%",
+          "Euro: 1,0677",
+          "Nasdaq: +1,48%"
+        ],
+        "ahora": "La reacción de las bolsas a la decisión del BCE."
+      },
+      "fuentes": [
+        {
+          "nombre": "On Economia: el IBEX 35 cae por quinto día",
+          "url": "https://www.elnacional.cat/oneconomia/es/mercados/ibex-35-cae-124-quinto-dia-consecutivo-pierde-19000-puntos_1741461_102.html"
+        },
+        {
+          "nombre": "Europa Press (vía Press Digital): el cierre del IBEX 35",
+          "url": "https://www.pressdigital.es/articulo/economia/2026-12-16/6134956-ibex-35-pierde-124-aleja-19000-puntos-quinto-desplome-consecutivo"
+        },
+        {
+          "nombre": "Herqles: Europa cae y Wall Street rebota",
+          "url": "https://herqles.com/2026/12/16/analisis-mercados-16-de-diciembre-de-2026/"
+        },
+        {
+          "nombre": "El Tiempo Latino: el mejor día del S&P 500 en semanas",
+          "url": "https://eltiempolatino.com/2026/12/16/mercados/nasdaq-se-dispara-1-5-con-micron-y-nvidia-s-p-500-gana-1-2-en-su-mejor-dia-desde-accion-de-gracias-y-dow-jones-sube-203-puntos/"
+        },
+        {
+          "nombre": "Infobae: las tecnológicas tiran de Wall Street",
+          "url": "https://www.infobae.com/estados-unidos/2026/12/16/las-acciones-tecnologicas-impulsan-a-wall-street-a-su-mejor-jornada-en-casi-un-mes/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-17-flechas.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "La UE arropa a Zelenski y aplaza a enero el préstamo de 45.000 millones a Ucrania",
+      "partidos": [],
+      "resumen": "Los líderes de la UE recibieron ayer en Bruselas al presidente ucraniano, Volodímir Zelenski, y pidieron a Rusia un alto el fuego total. Aplazaron al 21 de enero la decisión sobre un préstamo de 45.000 millones de euros para Ucrania.",
+      "porque": "La UE intenta tener voz en unas negociaciones de paz que, de momento, protagonizan Estados Unidos y Rusia.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Lo que dicen. Los Veintisiete aseguran que no habrá negociaciones que afecten a la seguridad europea «sin Europa», y piden a Moscú, como primer paso, un alto el fuego en los ataques contra infraestructuras energéticas. Se dicen dispuestos a dar a Ucrania garantías de seguridad «sólidas y creíbles», según EFE.",
+          "El dinero. Hungría, Chequia y Eslovaquia dijeron que no participarán en el préstamo a Ucrania.",
+          "Las sanciones. Los líderes celebraron el acuerdo sobre un 22º paquete de sanciones contra Rusia. La presidenta de la Comisión, Ursula von der Leyen, dijo que la tregua puede ser el comienzo de una paz duradera.",
+          "El BCE. En la cumbre también se formalizó el nombramiento de Pablo Hernández de Cos como presidente del BCE. Fue una cumbre corta, de alrededor de una hora, con una cena posterior con el primer ministro indio, Narendra Modi."
+        ],
+        "claves": [
+          "Préstamo aplazado al 21 de enero",
+          "22º paquete de sanciones",
+          "Hernández de Cos, nombrado"
+        ],
+        "ahora": "La próxima cumbre, el 21 de enero."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Yahoo): la UE arropa a Zelenski",
+          "url": "https://es-us.noticias.yahoo.com/ue-arropa-zelenski-pone-contrapunto-003936573.html"
+        },
+        {
+          "nombre": "Euronews: el nombramiento de Hernández de Cos",
+          "url": "https://es.euronews.com/2026/12/17/lideres-ue-confirman-nombramiento-hernandez-de-cos-presidente-bce"
+        },
+        {
+          "nombre": "EFE (vía Swissinfo): los temas de la cumbre",
+          "url": "https://www.swissinfo.ch/spa/l%C3%ADderes-de-la-ue-abordar%C3%A1n-el-apoyo-a-ucrania-y-presi%C3%B3n-a-rusia-en-su-cumbre-del-mi%C3%A9rcoles/92541890"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-17-cumbre.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "Venezuela libera a 229 presos políticos tras el indulto de Delcy Rodríguez",
+      "partidos": [],
+      "resumen": "La ONG Foro Penal ha confirmado la liberación de 229 presos políticos en Venezuela desde el lunes, cuando la presidenta encargada, Delcy Rodríguez, anunció un indulto a más de 1.000 personas. Entre los liberados hay dos hispanovenezolanos.",
+      "porque": "Según Foro Penal, deja por debajo de 100 el número de presos políticos en el país, aunque el Gobierno no ha publicado la lista de beneficiados.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El indulto. Rodríguez lo llamó «el más grande de la historia» de Venezuela. Afecta a más de 1.000 personas: unas 300 estaban en prisión, y el resto, bajo medidas como el arresto domiciliario, según Euronews. No se ha publicado una lista oficial.",
+          "Quiénes salen. Entre otros, Perkins Rocha, abogado de la líder opositora María Corina Machado, y dos hispanovenezolanos, Jorge Alayeto Bigott y Fernando Noya Contramaestre, según Infobae.",
+          "Cuántos quedan. Menos de 100 presos políticos siguen en las cárceles, según Foro Penal, citado por Euronews. El Gobierno venezolano sostiene que están presos por cometer delitos, no por motivos políticos.",
+          "Las reacciones. El secretario de Estado de EE. UU., Marco Rubio, habló de un «paso importante»."
+        ],
+        "claves": [
+          "229 liberados",
+          "Indulto a más de 1.000",
+          "Menos de 100 siguen presos"
+        ],
+        "ahora": "Si se publica la lista oficial y salen los que quedan."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Universo: 229 presos liberados",
+          "url": "https://www.eluniverso.com/internacional/latinoamerica/venezuela-libera-a-229-presos-politicos-segun-balance-de-la-ong-foro-penal-nota/"
+        },
+        {
+          "nombre": "Infobae: los españoles liberados",
+          "url": "https://www.infobae.com/venezuela/2026/12/16/venezuela-registro-una-nueva-noche-de-excarcelaciones-de-presos-politicos-tras-el-indulto-anunciado-por-delcy-rodriguez/"
+        },
+        {
+          "nombre": "Euronews: menos de 100 presos políticos",
+          "url": "https://es.euronews.com/2026/12/16/venezuela-reduce-a-menos-de-100-sus-presos-politicos-y-cuba-confirma-nuevas-excarcelacione"
+        },
+        {
+          "nombre": "EFE (vía Infobae): el mayor indulto",
+          "url": "https://www.infobae.com/america/agencias/2026/12/15/el-mayor-indulto-en-venezuela-pone-en-libertad-a-mas-de-un-centenar-de-presos-politicos/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-17-celda.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "341 periodistas están encarcelados en el mundo, la mayoría en China, Israel y Rusia",
+      "partidos": [],
+      "resumen": "Al menos 341 periodistas estaban en prisión en todo el mundo el 1 de diciembre por hacer su trabajo, según el informe anual del Comité para la Protección de los Periodistas (CPJ). Son tres más que el año pasado.",
+      "porque": "Encarcelar a periodistas impide que la población sepa lo que pasa en su país.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Dónde. China encabeza la lista, con 45 periodistas presos. Le siguen Israel, con 37, todos palestinos, y Rusia, con 31, entre ellos al menos 12 ucranianos, según el CPJ.",
+          "Por qué. El 56% está acusado de delitos contra el Estado, según el CPJ. Además, el 30% tiene problemas de salud.",
+          "En América. Hay ocho periodistas presos, seis de ellos en Cuba.",
+          "La tendencia. Es el sexto año seguido con más de 300 periodistas presos. El récord fue en 2024, con 385."
+        ],
+        "claves": [
+          "341 periodistas presos",
+          "China: 45",
+          "56%, acusados de delitos contra el Estado"
+        ],
+        "ahora": "La presión internacional para liberar a los periodistas presos."
+      },
+      "fuentes": [
+        {
+          "nombre": "CPJ (en inglés): el censo de periodistas presos",
+          "url": "https://cpj.org/special-reports/journalist-jailings-rise-to-341-in-2026/"
+        },
+        {
+          "nombre": "24 Horas: el informe del CPJ",
+          "url": "https://24-horas.mx/mundo/un-total-de-341-periodistas-estaban-presos-en-el-mundo-en-2026-cpj/"
+        },
+        {
+          "nombre": "Revista Mercado: 341 frente a 338",
+          "url": "https://revistamercado.do/internacional/periodistas-encarcelados-2026-341-china-israel-rusia-cpj/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-17-prensa.svg"
+    },
+    {
+      "seccion": "sociedad",
+      "titulo": "Quince nuevos detenidos en la operación contra la red de Sito Miñanco",
+      "partidos": [
+        "pp"
+      ],
+      "resumen": "La segunda fase de la operación Nemiña, en la que cayó el narcotraficante Sito Miñanco el 6 de diciembre, ha terminado con 15 detenidos en Galicia. Diez de ellos declaran hoy ante la jueza de Cambados (Pontevedra).",
+      "porque": "Sito Miñanco es una de las figuras históricas del narcotráfico en Galicia, y la operación apunta a toda la red que le daba apoyo.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Qué investiga. Esta fase se centra en la logística y la distribución de la droga. Los agentes hicieron 13 registros, según Atlántico.",
+          "Quiénes. Entre los detenidos están David Pérez Lago, hijastro del histórico narcotraficante Laureano Oubiña, y Eladio Muñiz, edil del PP en Ribeira según Diario de Santiago (Atlántico lo describe como exconcejal).",
+          "El origen. Sito Miñanco fue detenido el 6 de diciembre en la primera fase de la operación. Todos los detenidos tienen derecho a la presunción de inocencia.",
+          "Lo que toca. La jueza decidirá qué medidas toma con los diez detenidos que declaran hoy."
+        ],
+        "claves": [
+          "15 detenidos",
+          "Diez, ante la jueza",
+          "Operación Nemiña"
+        ],
+        "ahora": "La decisión de la jueza sobre los detenidos."
+      },
+      "fuentes": [
+        {
+          "nombre": "Atlántico: la operación suma 15 detenidos",
+          "url": "https://www.atlantico.net/o-salnes/operacion-minanco-suma-15-detenidos_1_20261217-4534655.html"
+        },
+        {
+          "nombre": "EFE (vía Infobae): diez detenidos, ante la jueza",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/16/diez-de-los-15-detenidos-en-operacion-contra-la-droga-en-galicia-pasan-manana-al-juzgado/"
+        },
+        {
+          "nombre": "Diario de Santiago: quiénes son los detenidos",
+          "url": "https://www.diariodesantiago.es/galicia/diez-de-los-quince-detenidos-en-la-operacion-nemina-pasaran-manana-a-disposicion-judicial/"
+        },
+        {
+          "nombre": "Diario de Pontevedra: los detenidos, ante la jueza",
+          "url": "https://diariodepontevedra.es/narcotrafico/diez-quince-supuestos-socios-sito-minanco-jueza-cambados/202612161945341481761.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-17-lancha.svg"
+    },
+    {
+      "seccion": "ciencia",
+      "titulo": "2026 será el año más cálido en España desde que hay registros",
+      "partidos": [],
+      "resumen": "La Aemet calcula que 2026 cerrará con una temperatura media de 15,7 grados en España, la más alta desde que hay datos. El otoño ha sido el más cálido desde al menos 1869, y el invierno apunta a ser también más cálido y más lluvioso de lo normal.",
+      "porque": "Las temperaturas récord tienen efectos en la salud, la agricultura y el agua, y confirman la tendencia del calentamiento.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El año. Con 15,7 grados de media, supera a 2022 (15,4) y a 2023 (15,2), según el portavoz de la Aemet, José Ángel Núñez.",
+          "El otoño. La temperatura media fue de 16,6 grados, 2,2 por encima de lo normal, la más alta desde al menos 1869. Además, fue seco, con un 85% de la lluvia habitual, aunque con episodios torrenciales.",
+          "El invierno. La Aemet da un 70% de probabilidad de que sea más cálido de lo normal, según El Folio, y probablemente más lluvioso de lo normal.",
+          "La Navidad. Según la Aemet, no será especialmente fría."
+        ],
+        "claves": [
+          "15,7 ºC de media",
+          "Otoño récord desde 1869",
+          "Invierno cálido y lluvioso"
+        ],
+        "ahora": "El balance definitivo del año, en enero."
+      },
+      "fuentes": [
+        {
+          "nombre": "Aemet: el otoño más cálido desde 1869",
+          "url": "https://www.aemet.es/es/noticias/2026/12/resumen_otono2026"
+        },
+        {
+          "nombre": "Deia: 15,7 grados de media",
+          "url": "https://www.deia.eus/actualidad/sociedad/2026/12/16/calido-ano-registros-2026-11862414.html"
+        },
+        {
+          "nombre": "elDiario.es: un invierno cálido y lluvioso",
+          "url": "https://www.eldiario.es/sociedad/aemet-calcula-2026-cerrara-ano-caluroso-registrado-espana_1_13740355.html"
+        },
+        {
+          "nombre": "Público: el año más cálido «con diferencia»",
+          "url": "https://www.publico.es/sociedad/m-ambiente/ano-2026-terminara-calido-diferencia-hay-registros.html"
+        },
+        {
+          "nombre": "El Folio: 70% de probabilidad de un invierno cálido",
+          "url": "https://elfolio.es/2026-sera-el-ano-mas-calido-en-espana/"
+        },
+        {
+          "nombre": "El Debate: una Navidad no muy fría",
+          "url": "https://www.eldebate.com/sociedad/sociedad-medio-ambiente/20261216/otono-2026-sido-calido-espana-desde-menos-1869-media-166-c_492297.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-17-termometro.svg"
+    },
+    {
+      "seccion": "deportes",
+      "titulo": "El Rayo Majadahonda elimina al Osasuna; esta noche, el Madrid en Ávila",
+      "partidos": [],
+      "resumen": "El Rayo Majadahonda, de tercera categoría, eliminó ayer al Osasuna (2-1) y jugará por primera vez los octavos de la Copa del Rey. Ya son diez los equipos de Primera eliminados en esta ronda. Esta noche, a las 21:00, el Real Madrid visita al Real Ávila.",
+      "porque": "La Copa está dejando una de sus ediciones con más sorpresas, y el Madrid juega ante un rival de Segunda Federación.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "La sorpresa. El Rayo Majadahonda se puso 2-0 en la segunda parte, con un gol en propia puerta de Herrando (52') y otro de Quintanilla (58'), y aguantó tras el gol de Raúl García (67') para el Osasuna, según EFE.",
+          "Los demás. Castellón 3-1 Albacete, Girona 0-3 Alavés, Reus 1-2 Real Sociedad, Mirandés 1-2 Deportivo y Arosa 0-5 Atlético, según COPE.",
+          "Esta noche. El Real Ávila, de Segunda Federación, recibe al Madrid de Mourinho en el estadio Adolfo Suárez. Es la primera vez que se enfrentan. También juegan Granada-Athletic, Andorra-Tenerife y Cádiz-Sporting.",
+          "La corrección. Ayer dijimos que el Real Ávila-Real Madrid era el miércoles: se juega hoy, jueves."
+        ],
+        "claves": [
+          "Majadahonda 2-1 Osasuna",
+          "Diez de Primera, fuera",
+          "Real Ávila-Madrid, 21:00"
+        ],
+        "ahora": "El resultado en Ávila, esta noche."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): el Rayo Majadahonda hace historia",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/16/2-1-el-rayo-majadahonda-resiste-ante-el-osasuna-y-consigue-una-clasificacion-historica/"
+        },
+        {
+          "nombre": "El Debate: diez equipos de Primera eliminados",
+          "url": "https://www.eldebate.com/deportes/futbol/20261216/rayo-majadahonda-echa-osasuna-copa-son-diez-equipos-primera-eliminados_492606.html"
+        },
+        {
+          "nombre": "COPE: Real Sociedad, Valencia y Deportivo remontan",
+          "url": "https://www.cope.es/programas/tiempo-de-juego/cronica/minuto-minuto-dieciseisavos-final-copa-rey-16-20261216_3495260.html"
+        },
+        {
+          "nombre": "Real Madrid: el partido de Ávila",
+          "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/sorteo-16avos-de-final-copa-del-rey-04-12-2026"
+        },
+        {
+          "nombre": "El Debate: horario y dónde ver el partido",
+          "url": "https://www.eldebate.com/deportes/futbol/20261215/real-avila-real-madrid-horario-donde-ver-tv-dieciseisavos-final-copa-rey_492062.html"
+        },
+        {
+          "nombre": "EFE (vía Infobae): la agenda deportiva",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/16/jueves-17-de-diciembre-de-2026/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-17-estadio.svg"
+    }
+  ],
+  "bulo": {
+    "titulo": "Vox ha sido condenado a indemnizar con 54.000 euros a la periodista Silvia Intxaurrondo",
+    "texto": "No hay rastro de esa condena. Maldita.es no ha encontrado ninguna resolución judicial que la recoja.",
+    "verificador": "Maldita.es",
+    "url": "https://maldita.es/desinfo/20261216/bulos-desinformaciones-altavoz-necesario-verificado/",
+    "nota": "Lo difundió la cuenta «Altavoz Necesario», de la que Maldita.es ha verificado varios bulos."
+  }
+}

@@ -1,0 +1,310 @@
+{
+  "fecha": "2026-12-17",
+  "numero": 25,
+  "minutos": 10,
+  "titular": "El euro baja a 1,0677 dólares, el IBEX 35 suma cinco días de caídas y Wall Street rebota. El BCE decide hoy sobre los tipos.",
+  "entradilla": "Las noticias económicas del día, explicadas desde cero. Pulsa «Abrir» en cada una para la versión larga, con un glosario y lo que significa para tu bolsillo.",
+  "dato": {
+    "cifra": "2,75%",
+    "frase": "Es el nivel al que los analistas esperan que el BCE suba hoy su tipo de depósito, desde el 2,50%.",
+    "detalle": "Sería la tercera subida del año, con la inflación de la zona euro en el 3,7%. La decisión se conoce a las 14:15."
+  },
+  "noticias": [
+    {
+      "tema": "Divisas",
+      "titulo": "Euro-dólar: el euro cae un 0,79%, hasta 1,0677",
+      "cifra": {
+        "valor": "1,0677",
+        "texto": "Dólares por euro al cierre del miércoles"
+      },
+      "resumen": "El euro cayó ayer un 0,79%, hasta 1,0677 dólares, según On Economia. Marca así un nuevo mínimo, a la espera de la decisión del BCE de hoy.",
+      "porque": "El euro-dólar decide cuánto pagamos por lo que se compra en dólares, como el petróleo, la tecnología o los viajes.",
+      "teAfecta": "Un euro más débil encarece los viajes a Estados Unidos, las compras en dólares y, de forma indirecta, la gasolina, porque el petróleo se paga en dólares.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Qué significa. Hacen falta menos dólares para comprar un euro: el dólar gana fuerza frente a nuestra moneda.",
+          "El petróleo. El Brent subió ayer un 3,02%, hasta 85,68 dólares el barril, por la tensión en Oriente Próximo, según On Economia. Como el petróleo se paga en dólares, un euro débil lo encarece aún más para Europa.",
+          "El BCE. Los mercados esperan una subida de tipos hoy. Lo que diga Christine Lagarde sobre las próximas reuniones puede mover el euro.",
+          "Ayer, además, Wall Street subió y las bolsas europeas cayeron."
+        ],
+        "claves": [
+          "1,0677 dólares",
+          "−0,79% en un día",
+          "Brent: +3,02%"
+        ],
+        "glosario": [
+          {
+            "termino": "Divisa refugio",
+            "definicion": "Una moneda a la que acuden los inversores en momentos de incertidumbre, como el dólar, el franco suizo o el yen."
+          },
+          {
+            "termino": "Brent",
+            "definicion": "El petróleo de referencia en Europa. Su precio se fija en dólares por barril."
+          }
+        ],
+        "ahora": "La reacción del euro a la decisión del BCE."
+      },
+      "fuentes": [
+        {
+          "nombre": "On Economia: el IBEX 35 cae por quinto día",
+          "url": "https://www.elnacional.cat/oneconomia/es/mercados/ibex-35-cae-124-quinto-dia-consecutivo-pierde-19000-puntos_1741461_102.html"
+        },
+        {
+          "nombre": "Herqles: Europa cae y Wall Street rebota",
+          "url": "https://herqles.com/2026/12/16/analisis-mercados-16-de-diciembre-de-2026/"
+        }
+      ]
+    },
+    {
+      "tema": "Bolsa española",
+      "titulo": "El IBEX 35 cae un 1,24% y suma cinco sesiones seguidas en rojo",
+      "cifra": {
+        "valor": "18.643,8",
+        "texto": "Puntos al cierre del miércoles"
+      },
+      "resumen": "El IBEX 35 cerró ayer en 18.643,80 puntos, tras caer un 1,24%. Es su quinta caída seguida. Solo tres valores terminaron en positivo: Cellnex, Repsol y Mapfre.",
+      "porque": "El IBEX 35 resume cómo les va en bolsa a las 35 mayores empresas españolas.",
+      "teAfecta": "Si tienes un fondo indexado al IBEX 35 o un plan de pensiones con acciones españolas, esta semana ha perdido valor.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Los que bajan. Merlin Properties (−3,09%), Indra (−2,96%), Acciona (−2,28%) y Unicaja (−1,99%), según On Economia.",
+          "Los que suben. Cellnex (+1,34%), Repsol (+0,62%), en un día de subida del petróleo, y Mapfre.",
+          "El contexto. Es el quinto día seguido de caídas, y el índice se aleja de los 19.000 puntos, según Europa Press.",
+          "En el año. El IBEX 35 aún gana un 7,72% en 2026."
+        ],
+        "claves": [
+          "18.643,80 puntos",
+          "Quinta caída seguida",
+          "+7,72% en el año"
+        ],
+        "glosario": [
+          {
+            "termino": "Sesión",
+            "definicion": "Cada día de negociación en bolsa, desde la apertura hasta el cierre."
+          },
+          {
+            "termino": "SOCIMI",
+            "definicion": "Una sociedad que invierte en inmuebles para alquilarlos, como Merlin Properties. Suele ser sensible a los tipos de interés."
+          }
+        ],
+        "ahora": "La apertura de hoy y la decisión del BCE."
+      },
+      "fuentes": [
+        {
+          "nombre": "On Economia: el IBEX 35 cae por quinto día",
+          "url": "https://www.elnacional.cat/oneconomia/es/mercados/ibex-35-cae-124-quinto-dia-consecutivo-pierde-19000-puntos_1741461_102.html"
+        },
+        {
+          "nombre": "Europa Press (vía Press Digital): el cierre del IBEX 35",
+          "url": "https://www.pressdigital.es/articulo/economia/2026-12-16/6134956-ibex-35-pierde-124-aleja-19000-puntos-quinto-desplome-consecutivo"
+        }
+      ]
+    },
+    {
+      "tema": "Wall Street",
+      "titulo": "Wall Street rebota con fuerza gracias a los chips de inteligencia artificial",
+      "cifra": {
+        "valor": "+1,48%",
+        "texto": "Subida del Nasdaq el miércoles"
+      },
+      "resumen": "Wall Street tuvo ayer su mejor día desde Acción de Gracias: el Nasdaq subió un 1,48%, el S&P 500 un 1,17% y el Dow Jones un 0,43%. Tiraron de los índices Micron y Nvidia, que había llegado a valer la mitad que en su récord de octubre.",
+      "porque": "El rebote de las tecnológicas suele animar también a las bolsas europeas y asiáticas.",
+      "teAfecta": "Si tu fondo invierte en Estados Unidos, recuperó ayer parte de lo perdido en los días anteriores.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "El cierre. Nasdaq, 23.448 puntos; S&P 500, 6.974, y Dow Jones, 47.916, según El Tiempo Latino.",
+          "Micron. Cerró un acuerdo de 8.000 millones de dólares con Apple para fabricar memorias, y presenta hoy sus resultados.",
+          "El consumo. Las ventas minoristas de noviembre en EE. UU. no variaron respecto a octubre.",
+          "Nvidia. Subió un 3,4%, según Infobae."
+        ],
+        "claves": [
+          "Nasdaq: +1,48%",
+          "S&P 500: +1,17%",
+          "Micron-Apple: 8.000 millones"
+        ],
+        "glosario": [
+          {
+            "termino": "Ventas minoristas",
+            "definicion": "Lo que gastan los consumidores en tiendas y comercios en un mes. Es un termómetro del consumo."
+          },
+          {
+            "termino": "Chip de memoria",
+            "definicion": "Un componente que guarda los datos con los que trabaja un ordenador. La inteligencia artificial necesita muchísima memoria."
+          }
+        ],
+        "ahora": "Los resultados de Micron, hoy tras el cierre."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Tiempo Latino: el mejor día del S&P 500 en semanas",
+          "url": "https://eltiempolatino.com/2026/12/16/mercados/nasdaq-se-dispara-1-5-con-micron-y-nvidia-s-p-500-gana-1-2-en-su-mejor-dia-desde-accion-de-gracias-y-dow-jones-sube-203-puntos/"
+        },
+        {
+          "nombre": "Infobae: las tecnológicas tiran de Wall Street",
+          "url": "https://www.infobae.com/estados-unidos/2026/12/16/las-acciones-tecnologicas-impulsan-a-wall-street-a-su-mejor-jornada-en-casi-un-mes/"
+        },
+        {
+          "nombre": "El CEO: el cierre de Wall Street",
+          "url": "https://elceo.com/mercados/bmv-ipc-wall-street-hoy-16-de-diciembre-de-2026-cierre/"
+        }
+      ]
+    },
+    {
+      "tema": "Bancos centrales",
+      "titulo": "El BCE decide hoy: qué puede pasar con tu hipoteca",
+      "cifra": {
+        "valor": "14:15",
+        "texto": "Hora de la decisión del BCE"
+      },
+      "resumen": "El Banco Central Europeo anuncia hoy si sube los tipos de interés. Los analistas esperan una subida de 0,25 puntos, hasta el 2,75% el tipo de depósito, la tercera del año, con la inflación de la zona euro en el 3,7%.",
+      "porque": "Los tipos del BCE se trasladan a las hipotecas, los préstamos y los depósitos de toda la zona euro.",
+      "teAfecta": "Si tienes una hipoteca variable, una subida del BCE suele empujar al alza el euríbor y encarecer tu cuota en la próxima revisión. Si tienes ahorros, los depósitos pueden pagar algo más.",
+      "minutosMas": 3,
+      "detalle": {
+        "parrafos": [
+          "La previsión. Subida de 0,25 puntos, según los analistas citados por Rankia y Moncloa.com. Sería la tercera del año: las subidas empezaron en junio.",
+          "Por qué subiría. La inflación de la zona euro está en el 3,7%, lejos del objetivo del 2%.",
+          "Lo que viene. La última reunión de Lagarde será el 4 de febrero. Desde el 8 de febrero de 2027 presidirá el BCE Pablo Hernández de Cos, nombrado ayer por los líderes de la UE. El Banco de Inglaterra también decide hoy, y se espera que suba al 4,25%.",
+          "Qué mirar. Lo que diga Lagarde sobre las próximas reuniones."
+        ],
+        "claves": [
+          "Se espera 2,75%",
+          "Tercera subida del año",
+          "Inglaterra: se espera 4,25%"
+        ],
+        "glosario": [
+          {
+            "termino": "Tipo de depósito",
+            "definicion": "Lo que el BCE paga a los bancos por el dinero que dejan en él. Es la referencia principal de los tipos en la zona euro."
+          },
+          {
+            "termino": "Euríbor",
+            "definicion": "El tipo de interés al que se prestan dinero los bancos europeos. Muchas hipotecas variables se calculan a partir de él."
+          },
+          {
+            "termino": "Revisión de la hipoteca",
+            "definicion": "El momento, normalmente cada seis o doce meses, en que el banco recalcula tu cuota según el euríbor del momento."
+          }
+        ],
+        "ahora": "La decisión, a las 14:15."
+      },
+      "fuentes": [
+        {
+          "nombre": "Rankia: qué se espera del BCE",
+          "url": "https://www.rankia.com/blog/bolsa-desde-cero/6281719-proxima-reunion-bce"
+        },
+        {
+          "nombre": "Morningstar: la decisión del BCE",
+          "url": "https://global.morningstar.com/es/economia/decisin-del-bce-sobre-tipos-de-inters-qu-esperar-el-17-de-diciembre"
+        },
+        {
+          "nombre": "Moncloa.com: subida al 2,75%",
+          "url": "https://www.moncloa.com/2026/12/13/bce-tipos-interes-subida-diciembre-3486253/"
+        },
+        {
+          "nombre": "elEconomista: la UE ratifica a Hernández de Cos",
+          "url": "https://www.eleconomista.es/economia/noticias/14037265/12/26/la-ue-ratifica-el-nombramiento-de-hernandez-de-cos-y-sera-el-primer-espanol-en-presidir-el-bce.html"
+        }
+      ]
+    },
+    {
+      "tema": "Empleo",
+      "titulo": "La CEOE y Vox chocan por la inmigración y la falta de trabajadores",
+      "cifra": {
+        "valor": "3",
+        "texto": "Ejes mínimos de Vox, entre ellos la «remigración»"
+      },
+      "resumen": "El presidente de la patronal CEOE, Antonio Garamendi, defiende que a España le falta gente para trabajar y que la inmigración es buena para la economía. Vox, que negocia con el PP el futuro Gobierno, responde que solo sirve para frenar los salarios.",
+      "porque": "Es uno de los puntos de fricción entre el PP y Vox, y afecta a sectores que dependen de trabajadores extranjeros.",
+      "teAfecta": "Cómo se regule la inmigración influye en si hay trabajadores para cubrir puestos en la construcción, la hostelería o el cuidado de personas, y en el debate sobre los salarios.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "La CEOE. Garamendi dijo que «la inmigración es buena» y que, «nos guste o no, nos falta gente». También pidió a Vox que deje de ser populista, según infoLibre.",
+          "Vox. Carlos H. Quero respondió que es buena «para que los salarios no suban jamás». Vox sitúa la «remigración», el regreso de inmigrantes a sus países, entre sus tres ejes mínimos para negociar con el PP.",
+          "Los sindicatos. En este punto coinciden con la CEOE y rechazan la «remigración», según The Objective.",
+          "El contexto. El PP y Vox negocian un acuerdo programático para los próximos cuatro años. Las Cortes se constituyen el 23 de diciembre."
+        ],
+        "claves": [
+          "CEOE: «Nos falta gente»",
+          "Vox: los salarios",
+          "Sindicatos, con la CEOE"
+        ],
+        "glosario": [
+          {
+            "termino": "Patronal",
+            "definicion": "La organización que representa a las empresas. En España, la principal es la CEOE."
+          },
+          {
+            "termino": "Escasez de mano de obra",
+            "definicion": "Cuando las empresas no encuentran trabajadores suficientes para cubrir los puestos que ofrecen."
+          }
+        ],
+        "ahora": "Cómo queda la inmigración en el acuerdo entre el PP y Vox."
+      },
+      "fuentes": [
+        {
+          "nombre": "infoLibre: el choque entre Quero y Garamendi",
+          "url": "https://www.infolibre.es/economia-y-sociedad/choque-quero-garamendi-cuenta-migracion-anticipa-grandes-fricciones-pp-vox_1_2241923.html"
+        },
+        {
+          "nombre": "The Objective: el choque de Vox con la CEOE",
+          "url": "https://theobjective.com/espana/politica/2026-12-05/asalto-barrios-obreros-choque-ceoe-vox-discurso-obrerista/"
+        }
+      ]
+    },
+    {
+      "tema": "Europa",
+      "titulo": "La UE aplaza a enero el préstamo de 45.000 millones a Ucrania",
+      "cifra": {
+        "valor": "45.000 M€",
+        "texto": "Préstamo propuesto para Ucrania"
+      },
+      "resumen": "Los líderes de la UE aplazaron ayer al 21 de enero la decisión sobre un préstamo de 45.000 millones de euros para Ucrania. Hungría, Chequia y Eslovaquia dijeron que no participarán. Sí celebraron el acuerdo sobre un 22º paquete de sanciones contra Rusia.",
+      "porque": "La financiación europea es clave para que Ucrania pueda pagar su Estado y su defensa.",
+      "teAfecta": "Los préstamos y garantías de la UE se apoyan en el presupuesto comunitario, al que contribuye España.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "El aplazamiento. La decisión pasa a la cumbre del 21 de enero, según EFE.",
+          "Las sanciones. Los líderes celebraron el acuerdo sobre el 22º paquete de sanciones contra Rusia.",
+          "Ucrania. Los Veintisiete se dicen dispuestos a dar garantías de seguridad «sólidas y creíbles» a Ucrania.",
+          "El nombramiento. En la misma cumbre se formalizó el de Pablo Hernández de Cos como presidente del BCE."
+        ],
+        "claves": [
+          "Decisión el 21 de enero",
+          "22º paquete de sanciones",
+          "Tres países no participan"
+        ],
+        "glosario": [
+          {
+            "termino": "Préstamo",
+            "definicion": "Dinero que se entrega con el compromiso de devolverlo más adelante, normalmente con intereses."
+          },
+          {
+            "termino": "Paquete de sanciones",
+            "definicion": "Un conjunto de medidas de castigo económico, como prohibir comprar ciertos productos o congelar bienes."
+          }
+        ],
+        "ahora": "La cumbre del 21 de enero."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Yahoo): la UE arropa a Zelenski",
+          "url": "https://es-us.noticias.yahoo.com/ue-arropa-zelenski-pone-contrapunto-003936573.html"
+        },
+        {
+          "nombre": "Euronews: el nombramiento de Hernández de Cos",
+          "url": "https://es.euronews.com/2026/12/17/lideres-ue-confirman-nombramiento-hernandez-de-cos-presidente-bce"
+        },
+        {
+          "nombre": "EFE (vía Swissinfo): los temas de la cumbre",
+          "url": "https://www.swissinfo.ch/spa/l%C3%ADderes-de-la-ue-abordar%C3%A1n-el-apoyo-a-ucrania-y-presi%C3%B3n-a-rusia-en-su-cumbre-del-mi%C3%A9rcoles/92541890"
+        }
+      ]
+    }
+  ]
+}

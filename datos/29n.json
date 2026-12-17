@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16",
+  "actualizado": "2026-12-17",
   "votacion": "2026-11-29T09:00:00+01:00",
   "porque": {
     "titulo": "Por qué votamos ahora",
@@ -866,6 +866,30 @@
     }
   },
   "diario": [
+    {
+      "fecha": "2026-12-17",
+      "titulo": "Primera reunión presencial del traspaso, con Vox, mientras PP y Vox negocian",
+      "partidos": [
+        "pp",
+        "vox",
+        "psoe"
+      ],
+      "texto": "Los equipos del Gobierno en funciones (Bolaños y Rubio), del PP (Ezcurra y Varela) y de Vox (Montserrat Lluís) se reúnen el jueves en la Moncloa para ordenar la entrega de documentación. El PP y Vox siguen negociando un acuerdo programático, con la inmigración como punto de fricción. Las Cortes se constituyen el 23 de diciembre.",
+      "fuentes": [
+        {
+          "nombre": "Europa Press (vía Teleprensa): la primera reunión presencial",
+          "url": "https://www.teleprensa.com/nacional-3/equipos-negociadores-acordados-sanchez-feijoo-reuniran-jueves-avanzar-traspaso-poderes/202612170642252583351.html"
+        },
+        {
+          "nombre": "El Boletín: Vox estará en la reunión",
+          "url": "https://www.elboletin.com/los-equipos-del-gobierno-y-pp-se-ven-este-jueves-para-el-traspaso-de-poderes-con-la-presencia-de-vox/"
+        },
+        {
+          "nombre": "EFE (vía Infobae): la agenda del jueves",
+          "url": "https://www.infobae.com/america/agencias/2026/12/17/jueves-17-de-diciembre-de-2026-0200-gmt/"
+        }
+      ]
+    },
     {
       "fecha": "2026-12-16",
       "titulo": "PP y Vox siguen negociando a una semana de las Cortes, y Sánchez se despide de la UE",
