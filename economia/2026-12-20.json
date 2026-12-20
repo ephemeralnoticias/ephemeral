@@ -1,0 +1,314 @@
+{
+  "fecha": "2026-12-20",
+  "numero": 26,
+  "minutos": 10,
+  "titular": "El BCE sube los tipos al 2,75%, las bolsas rebotan y la firma de hipotecas cae un 19,6% en octubre.",
+  "entradilla": "Las noticias económicas del día, explicadas desde cero. Pulsa «Abrir» en cada una para la versión larga, con un glosario y lo que significa para tu bolsillo.",
+  "dato": {
+    "cifra": "1,0666",
+    "frase": "Son los dólares que valía un euro al cierre del viernes: su cierre semanal más bajo desde febrero de 2025.",
+    "detalle": "El euro encadena ocho semanas de caídas frente al dólar, según InvestingLive."
+  },
+  "noticias": [
+    {
+      "tema": "Divisas",
+      "titulo": "Euro-dólar: el euro cierra la semana en 1,0666, su nivel semanal más bajo desde febrero de 2025",
+      "cifra": {
+        "valor": "1,0666",
+        "texto": "Dólares por euro al cierre semanal"
+      },
+      "resumen": "El euro terminó la semana en 1,0666 dólares, según InvestingLive. Es su cierre semanal más bajo desde febrero de 2025 y la octava semana seguida de caídas, pese a que el BCE subió los tipos el jueves.",
+      "porque": "El euro-dólar marca cuánto cuesta lo que se paga en dólares, como el petróleo o los viajes a Estados Unidos.",
+      "teAfecta": "Un euro débil encarece las compras en dólares y la energía, que se paga en esa moneda. Si viajas a Estados Unidos, tu dinero cunde menos.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Tras el BCE. El euro subió un 0,3%, hasta 1,0697 dólares, justo después de la subida de tipos del jueves, según Euronews, pero no aguantó esa subida.",
+          "Por qué no ayuda la subida. El mercado cree que el BCE podría haber terminado de subir los tipos, según InvestingLive.",
+          "Lo que dijo Lagarde. «No estamos obsesionados con ningún tipo de cambio en particular», aunque reconoció que un euro más débil encarece las importaciones y presiona la inflación, según Euronews.",
+          "El petróleo. El Brent rondó los 90 dólares por barril el viernes, según Artículo 14."
+        ],
+        "claves": [
+          "1,0666 dólares",
+          "Ocho semanas de caídas",
+          "Brent: ~90 dólares"
+        ],
+        "glosario": [
+          {
+            "termino": "Tipo de cambio",
+            "definicion": "El precio de una moneda en otra. Aquí, cuántos dólares hay que dar por un euro."
+          },
+          {
+            "termino": "Cierre semanal",
+            "definicion": "El precio al que termina una cotización el último día de negociación de la semana, normalmente el viernes."
+          }
+        ],
+        "ahora": "Si el euro frena su caída en las últimas semanas del año."
+      },
+      "fuentes": [
+        {
+          "nombre": "InvestingLive: el cierre semanal del euro",
+          "url": "https://investinglive.com/es/noticias/investinglive-panorama-de-noticias-del-mercado-de-las-americas-las-acciones-continuan-la-recuperacion-el-usd-sube/"
+        },
+        {
+          "nombre": "Euronews: Lagarde y la «nube de incertidumbre»",
+          "url": "https://es.euronews.com/2026/12/17/lagarde-defiende-la-subida-de-tipos-del-bce-pero-alerta-de-una-nube-de-incertidumbre"
+        },
+        {
+          "nombre": "Artículo 14: el IBEX 35 recupera los 19.000",
+          "url": "https://www.articulo14.es/economia/ibex-semana-19000-puntos-20261218.html"
+        }
+      ]
+    },
+    {
+      "tema": "Bolsa española",
+      "titulo": "El IBEX 35 recupera los 19.000 puntos tras dos días de subidas",
+      "cifra": {
+        "valor": "19.003,5",
+        "texto": "Puntos al cierre del viernes"
+      },
+      "resumen": "El IBEX 35 subió el viernes un 0,88% y cerró en 19.003,50 puntos. Tras cinco días de caídas, recuperó casi un 2% desde el miércoles. Solo tres valores terminaron el viernes en negativo.",
+      "porque": "El IBEX 35 resume cómo les va en bolsa a las 35 mayores empresas españolas.",
+      "teAfecta": "Si tienes un fondo indexado al IBEX 35 o un plan de pensiones con acciones españolas, ha recuperado parte de lo que perdió a principios de semana.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Los que suben. Grifols (+2,33%), Acerinox (+2,14%) y Acciona (+2,09%), según Estrategias de Inversión.",
+          "Los que bajan. ACS (−0,99%), Solaria (−0,18%) y Ferrovial (−0,14%).",
+          "Cambio en el índice. El viernes fue el último día de Acciona Energía en el IBEX 35, porque la absorberá su matriz, Acciona. Desde mañana la sustituye Técnicas Reunidas.",
+          "La deuda. La rentabilidad del bono español a diez años cerró en el 3,719% y la prima de riesgo, en 54 puntos, según Artículo 14."
+        ],
+        "claves": [
+          "19.003,50 puntos",
+          "+0,88% el viernes",
+          "Entra Técnicas Reunidas"
+        ],
+        "glosario": [
+          {
+            "termino": "Prima de riesgo",
+            "definicion": "La diferencia entre lo que paga España y lo que paga Alemania por endeudarse a diez años. Cuanto más baja, más confianza en la deuda española."
+          },
+          {
+            "termino": "Absorción",
+            "definicion": "Cuando una empresa integra a otra, que deja de existir como sociedad independiente y de cotizar por separado."
+          }
+        ],
+        "ahora": "El estreno de Técnicas Reunidas en el IBEX 35, el lunes."
+      },
+      "fuentes": [
+        {
+          "nombre": "Estrategias de Inversión: el cierre del IBEX 35",
+          "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-cierra-la-semana-a-las-puertas-de-los-n-980463"
+        },
+        {
+          "nombre": "Artículo 14: el IBEX 35 recupera los 19.000",
+          "url": "https://www.articulo14.es/economia/ibex-semana-19000-puntos-20261218.html"
+        },
+        {
+          "nombre": "Estrategias de Inversión: el último día de Acciona Energía",
+          "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-intenta-salvar-los-18800-antes-de-la-n-980203"
+        }
+      ]
+    },
+    {
+      "tema": "Wall Street",
+      "titulo": "Wall Street cierra la semana con fuertes subidas y el Nasdaq sale de la corrección",
+      "cifra": {
+        "valor": "+1,9%",
+        "texto": "Subida del Nasdaq el viernes"
+      },
+      "resumen": "El S&P 500 subió el viernes un 1,5%, hasta 7.301 puntos; el Dow Jones, un 1,2%, y el Nasdaq, un 1,9%. Fue la primera semana de subidas de diciembre para el Dow Jones y el S&P 500.",
+      "porque": "Wall Street marca el tono de los mercados de todo el mundo.",
+      "teAfecta": "Si tu fondo o tu plan de pensiones invierte en Estados Unidos, la semana ha terminado en positivo.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "El cierre. S&P 500, 7.301,33 puntos; Dow Jones, 49.574,63, y Nasdaq, 24.888,18, según AP.",
+          "La corrección. Con la subida del viernes, el Nasdaq salió de la zona de corrección, según Finviz.",
+          "Micron. Sus acciones cayeron tras dar unas previsiones prudentes, lo que enfrió la subida reciente de los fabricantes de chips.",
+          "El ánimo. La confianza del consumidor en Estados Unidos mejoró más de lo esperado, y el índice del miedo, el VIX, cerró en su nivel más bajo desde finales de octubre, según Finviz."
+        ],
+        "claves": [
+          "S&P 500: +1,5%",
+          "Dow Jones: +1,2%",
+          "Nasdaq: +1,9%"
+        ],
+        "glosario": [
+          {
+            "termino": "Corrección",
+            "definicion": "Cuando un índice cae al menos un 10% desde su último máximo."
+          },
+          {
+            "termino": "VIX",
+            "definicion": "Un índice que mide cuánta volatilidad esperan los inversores. Se le llama el «índice del miedo»."
+          }
+        ],
+        "ahora": "Una semana corta en Wall Street por la Navidad."
+      },
+      "fuentes": [
+        {
+          "nombre": "AP (vía La Nación): el cierre de Wall Street",
+          "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/"
+        },
+        {
+          "nombre": "Finviz (en inglés): la semana en Wall Street",
+          "url": "https://finviz.com/news/435352/dow-adds-600-points-as-stocks-secure-weekly-wins"
+        }
+      ]
+    },
+    {
+      "tema": "Bancos centrales",
+      "titulo": "El BCE sube los tipos al 2,75%: qué cambia para tu hipoteca",
+      "cifra": {
+        "valor": "2,75%",
+        "texto": "Nuevo tipo de depósito del BCE"
+      },
+      "resumen": "El BCE subió el jueves sus tres tipos de interés 0,25 puntos, la tercera subida del año. El tipo de depósito pasa al 2,75% a partir del 23 de diciembre. La subida responde al encarecimiento de la energía, que mantiene alta la inflación.",
+      "porque": "Las decisiones del BCE se trasladan al euríbor, a los préstamos y a los depósitos de toda la zona euro.",
+      "teAfecta": "Si tienes una hipoteca variable, el euríbor tiende a subir cuando sube el BCE, y tu cuota puede subir en la próxima revisión. Los depósitos pueden pagar algo más.",
+      "minutosMas": 3,
+      "detalle": {
+        "parrafos": [
+          "Los tres tipos. Depósito, 2,75%; operaciones principales, 2,90%, y facilidad marginal de crédito, 3,15%, según Morningstar.",
+          "Las previsiones. El BCE espera una inflación del 3,1% en 2026 y 2027, el 2,3% en 2028 y el 2% en 2029. Prevé que la economía crezca un 1,1% este año, según Euronews.",
+          "El crédito. El tipo medio de las hipotecas en la zona euro llegó al 3,7% en octubre, según Euronews.",
+          "Lo que viene. Unos analistas creen que es la última subida; otros esperan otra, al 3%, en marzo. Lagarde deja el cargo en febrero y le sustituye Pablo Hernández de Cos."
+        ],
+        "claves": [
+          "Depósito: 2,75%",
+          "Desde el 23 de diciembre",
+          "Tercera subida del año"
+        ],
+        "glosario": [
+          {
+            "termino": "Tipo de depósito",
+            "definicion": "Lo que el BCE paga a los bancos por el dinero que dejan en él. Es su principal referencia."
+          },
+          {
+            "termino": "Euríbor",
+            "definicion": "El tipo al que se prestan dinero los bancos europeos. De él dependen muchas hipotecas variables."
+          },
+          {
+            "termino": "Facilidad marginal de crédito",
+            "definicion": "El tipo, más alto, al que el BCE presta dinero a los bancos de un día para otro cuando lo necesitan con urgencia."
+          }
+        ],
+        "ahora": "La próxima reunión del BCE, en febrero."
+      },
+      "fuentes": [
+        {
+          "nombre": "BCE (vía Banco de España): nota de prensa",
+          "url": "https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/ComunicadosBCE/DecisionesPoliticaMonetaria/26/mp261217.pdf"
+        },
+        {
+          "nombre": "Morningstar: los nuevos tipos",
+          "url": "https://global.morningstar.com/es/economia/el-bce-sube-tipos-y-aumenta-de-las-previsiones-de-inflacin"
+        },
+        {
+          "nombre": "Euronews: Lagarde y la «nube de incertidumbre»",
+          "url": "https://es.euronews.com/2026/12/17/lagarde-defiende-la-subida-de-tipos-del-bce-pero-alerta-de-una-nube-de-incertidumbre"
+        },
+        {
+          "nombre": "CaixaBank Research: el BCE sube tipos",
+          "url": "https://www.caixabankresearch.com/es/publicaciones/notas-breves-actualidad-economica-y-financiera/observatorio-bancos-centrales/bce-87"
+        }
+      ]
+    },
+    {
+      "tema": "Bancos centrales",
+      "titulo": "Sorpresa en Londres: el Banco de Inglaterra no sube los tipos; Japón, sí",
+      "cifra": {
+        "valor": "5-4",
+        "texto": "Votación para mantener los tipos en el Reino Unido"
+      },
+      "resumen": "El Banco de Inglaterra mantuvo el jueves sus tipos en el 4%, por cinco votos contra cuatro, cuando el mercado esperaba una subida. El Banco de Japón, en cambio, los subió al 1,50%, su nivel más alto en tres décadas.",
+      "porque": "Muestra que no todos los bancos centrales ven la inflación igual, y eso mueve las divisas.",
+      "teAfecta": "Si viajas al Reino Unido o a Japón, o compras en libras o en yenes, estas decisiones influyen en el cambio.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Inglaterra. Cuatro miembros querían subir. El banco citó la moderación de los riesgos de inflación y la bajada de la energía, y dejó la puerta abierta a subir en febrero, según CaixaBank Research.",
+          "Japón. La subida se aprobó por siete votos contra dos. El banco citó el encarecimiento del petróleo y un yen más débil.",
+          "Suiza. El Banco Nacional Suizo mantuvo sus tipos en el 0%.",
+          "Antes. La Reserva Federal de EE. UU. subió sus tipos 0,25 puntos el 9 de diciembre, según Morningstar."
+        ],
+        "claves": [
+          "Inglaterra: 4%",
+          "Japón: 1,50%",
+          "Suiza: 0%"
+        ],
+        "glosario": [
+          {
+            "termino": "Banco central",
+            "definicion": "La institución que fija los tipos de interés de un país o zona y vigila la inflación."
+          },
+          {
+            "termino": "Yen",
+            "definicion": "La moneda de Japón."
+          }
+        ],
+        "ahora": "Las próximas reuniones, a principios de 2027."
+      },
+      "fuentes": [
+        {
+          "nombre": "CaixaBank Research: Inglaterra y Japón",
+          "url": "https://www.caixabankresearch.com/es/publicaciones/notas-breves-actualidad-economica-y-financiera/observatorio-bancos-centrales-123"
+        },
+        {
+          "nombre": "Morningstar: los nuevos tipos",
+          "url": "https://global.morningstar.com/es/economia/el-bce-sube-tipos-y-aumenta-de-las-previsiones-de-inflacin"
+        }
+      ]
+    },
+    {
+      "tema": "Vivienda",
+      "titulo": "La firma de hipotecas cae un 19,6% en octubre",
+      "cifra": {
+        "valor": "41.626",
+        "texto": "Hipotecas sobre viviendas en octubre"
+      },
+      "resumen": "En octubre se firmaron 41.626 hipotecas sobre viviendas, un 19,6% menos que un año antes, según el INE. A la vez, el importe medio subió un 4,7%, hasta 177.093 euros, y el tipo de interés medio se situó en el 3,03%.",
+      "porque": "Las hipotecas son un termómetro del mercado de la vivienda y del coste del crédito.",
+      "teAfecta": "Si buscas comprar casa, las hipotecas son más caras que hace un año y el importe que se pide es cada vez mayor.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "El cambio. La caída de octubre corta dos meses seguidos de subidas, según Demócrata.",
+          "El tipo de interés. Lleva cuatro meses seguidos por encima del 3%, según Euribor.com.es.",
+          "Fijo o variable. El 64,2% de las hipotecas se firmó a tipo fijo y el 35,8%, a tipo variable. El plazo medio fue de 25 años.",
+          "El dinero prestado. El capital concedido para viviendas bajó un 15,9%, según el INE."
+        ],
+        "claves": [
+          "41.626 hipotecas",
+          "−19,6%",
+          "Tipo medio: 3,03%"
+        ],
+        "glosario": [
+          {
+            "termino": "Hipoteca a tipo fijo",
+            "definicion": "Un préstamo para comprar vivienda en el que el interés no cambia durante toda su vida."
+          },
+          {
+            "termino": "Hipoteca a tipo variable",
+            "definicion": "Un préstamo cuyo interés se revisa cada cierto tiempo según el euríbor."
+          }
+        ],
+        "ahora": "Los datos de noviembre, en enero."
+      },
+      "fuentes": [
+        {
+          "nombre": "INE: estadística de hipotecas de octubre",
+          "url": "https://www.ine.es/dyngs/Prensa/H1026.pdf"
+        },
+        {
+          "nombre": "Demócrata: frenan dos meses de subidas",
+          "url": "https://www.democrata.es/economia/las-hipotecas-sobre-viviendas-caen-un-19-6-en-octubre-y-frenan-dos-meses-de-subidas/"
+        },
+        {
+          "nombre": "Euribor.com.es: el tipo medio, sobre el 3%",
+          "url": "https://www.euribor.com.es/2026/12/18/la-hipoteca-media-sube-un-47-a-177-093-euros-con-un-20/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17",
+  "actualizado": "2026-12-20",
   "votacion": "2026-11-29T09:00:00+01:00",
   "porque": {
     "titulo": "Por qué votamos ahora",
@@ -866,6 +866,30 @@
     }
   },
   "diario": [
+    {
+      "fecha": "2026-12-20",
+      "titulo": "La investigación a Buxadé no frena la negociación PP-Vox; último Consejo de Ministros el lunes",
+      "partidos": [
+        "pp",
+        "vox",
+        "psoe"
+      ],
+      "texto": "La Fiscalía Europea, con apoyo de la UDEF, acudió el jueves a la sede de Vox por los contratos de asistentes de Jorge Buxadé; Vox defiende su legalidad. El PP y Vox siguen negociando y fuentes del PP sitúan el acuerdo de las Mesas de las Cámaras en torno al 22. El lunes, Sánchez preside su previsible último Consejo de Ministros, con el posible indulto a García Ortiz en el aire. Las Cortes se constituyen el miércoles 23.",
+      "fuentes": [
+        {
+          "nombre": "Vozpópuli: la Fiscalía Europea, en la sede de Vox",
+          "url": "https://www.vozpopuli.com/tribunales/la-policia-se-persona-en-la-sede-de-vox-bajo-ordenes-de-la-fiscalia-europea-por-los-contratos-de-buxade-con-sus-asistentes-.html"
+        },
+        {
+          "nombre": "The Objective: el pacto PP-Vox para las Mesas",
+          "url": "https://theobjective.com/espana/politica/2026-12-19/vox-pp-congreso-senado/"
+        },
+        {
+          "nombre": "EFE (vía Infobae): Hoy será noticia",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/19/hoy-sera-noticia-domingo-20-de-diciembre/"
+        }
+      ]
+    },
     {
       "fecha": "2026-12-17",
       "titulo": "Primera reunión presencial del traspaso, con Vox, mientras PP y Vox negocian",

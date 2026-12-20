@@ -1,0 +1,458 @@
+{
+  "fecha": "2026-12-20",
+  "numero": 34,
+  "minutos": 6,
+  "titular": "La Fiscalía Europea investiga a Vox por los contratos de Buxadé. La borrasca Diane deja rachas de 156 km/h y el BCE sube los tipos al 2,75%.",
+  "entradilla": "Hoy, lo más importante del jueves, el viernes y el sábado: la investigación a Vox, la semana decisiva del traspaso de poderes y la borrasca Diane. Además, la subida de tipos del BCE, el rebote de las bolsas, los datos consultados en Hacienda, las protestas en Francia, la tregua de Navidad en Ucrania, el lanzamiento de Starship esta noche y el sorteo de la Copa.",
+  "dato": {
+    "seccion": "sociedad",
+    "cifra": "156 km/h",
+    "frase": "Es la racha de viento más fuerte que dejó el sábado la borrasca Diane en España, en Estaca de Bares (A Coruña).",
+    "detalle": "Según la Aemet, fue el valor más alto del día en todo el país. Hoy siguen los avisos por temporal en la costa norte."
+  },
+  "audio": {
+    "url": "/assets/audio/2026-12-20.mp3",
+    "duracion": "5:22"
+  },
+  "noticias": [
+    {
+      "seccion": "espana",
+      "titulo": "La Fiscalía Europea investiga a Vox por los contratos de su eurodiputado Buxadé",
+      "partidos": [
+        "vox",
+        "pp"
+      ],
+      "resumen": "Agentes de la UDEF acudieron el jueves a la sede de Vox en Madrid por orden de la Fiscalía Europea, que investiga un posible fraude al presupuesto de la UE. Un día antes había pedido al Parlamento Europeo que retire la inmunidad al jefe de Vox en Bruselas, Jorge Buxadé.",
+      "porque": "Llega en plena negociación entre el PP y Vox para formar el próximo Gobierno.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Qué se investiga. Según la Fiscalía Europea, los hechos podrían constituir fraude al presupuesto de la UE, malversación y falsedad documental, en relación con la contratación de asistentes parlamentarios. Recuerda que todos los implicados tienen derecho a la presunción de inocencia, según Vozpópuli.",
+          "La versión de Vox. Asegura que todos los contratos de su delegación son «perfectamente legales» y que los validaron el Parlamento Europeo y la Seguridad Social. Su secretario general, Ignacio Garriga, vincula la investigación al trabajo jurídico de Buxadé contra la llamada «ley de nietos», según Europa Press, y el partido habla de «persecución» del Gobierno saliente.",
+          "La negociación. El PP y Vox siguen hablando. Fuentes del PP dicen que el acuerdo para las Mesas del Congreso y el Senado está «a puntito» y podría conocerse el martes 22, y que las presidencias de ambas cámaras no serán para Vox, según The Objective.",
+          "El calendario. El acuerdo de Gobierno puede ir más allá del día 23. La investidura no se espera hasta la primera mitad de enero."
+        ],
+        "claves": [
+          "Registro el jueves",
+          "Inmunidad: petición del miércoles",
+          "Pacto de las Mesas, cerca"
+        ],
+        "ahora": "La decisión del Parlamento Europeo sobre la inmunidad de Buxadé."
+      },
+      "fuentes": [
+        {
+          "nombre": "Vozpópuli: la Fiscalía Europea, en la sede de Vox",
+          "url": "https://www.vozpopuli.com/tribunales/la-policia-se-persona-en-la-sede-de-vox-bajo-ordenes-de-la-fiscalia-europea-por-los-contratos-de-buxade-con-sus-asistentes-.html"
+        },
+        {
+          "nombre": "El Salto: qué se investiga",
+          "url": "https://www.elsaltodiario.com/vox/fiscalia-europea-udef-acuden-sede-vox-investigando-presuntos-delitos-buxade"
+        },
+        {
+          "nombre": "Europa Press (vía Demócrata): Vox respalda a Buxadé",
+          "url": "https://www.democrata.es/politica/vox-respalda-a-buxade-y-critica-a-la-udef-por-la-investigacion-de-presunto-fraude/"
+        },
+        {
+          "nombre": "The Objective: el pacto PP-Vox para las Mesas",
+          "url": "https://theobjective.com/espana/politica/2026-12-19/vox-pp-congreso-senado/"
+        },
+        {
+          "nombre": "Moncloa.com: la negociación sigue",
+          "url": "https://www.moncloa.com/2026/12/19/negociacion-pp-vox-buxade-3489866"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-20-sede.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "Semana decisiva: último Consejo de Ministros de Sánchez y Cortes nuevas el miércoles",
+      "partidos": [
+        "psoe",
+        "pp"
+      ],
+      "resumen": "Pedro Sánchez preside mañana, lunes, el que previsiblemente será su último Consejo de Ministros. Está en el aire el posible indulto al exfiscal general Álvaro García Ortiz. El miércoles se constituyen las Cortes salidas de las elecciones del 29 de noviembre.",
+      "porque": "Es el último paso del Gobierno saliente y el primero de la nueva legislatura.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El lunes. El Consejo de Ministros prevé aprobar la prórroga de la moratoria que protege a empresas de la quiebra y ampliar la rebaja fiscal a los carburantes, según EFE.",
+          "El indulto. La portavoz del Gobierno, Elma Saiz, dejó la puerta abierta y dijo que el Gobierno cree en la inocencia de García Ortiz, aunque acata la sentencia, según Artículo 14. El Supremo lo condenó a dos años de inhabilitación por revelar datos sobre la pareja de Isabel Díaz Ayuso, y emitió un informe desfavorable al indulto, que no es vinculante.",
+          "La postura del PP. Alberto Núñez Feijóo pidió a Sánchez, en su reunión del lunes pasado, que no conceda indultos, según Artículo 14.",
+          "El miércoles. La constitución de las Cortes pone en marcha el proceso de investidura del próximo presidente del Gobierno."
+        ],
+        "claves": [
+          "Lunes: último Consejo",
+          "Posible indulto, en el aire",
+          "Miércoles: nuevas Cortes"
+        ],
+        "ahora": "Si el Consejo de Ministros aprueba el indulto mañana."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): Hoy será noticia",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/19/hoy-sera-noticia-domingo-20-de-diciembre/"
+        },
+        {
+          "nombre": "EFE (vía Infobae): temas del día",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/19/temas-del-dia-de-efe-espana-del-domingo-20-de-diciembre-de-2026/"
+        },
+        {
+          "nombre": "Artículo 14: lo que dijo Elma Saiz",
+          "url": "https://www.articulo14.es/politica/elma-saiz-confia-en-el-indulto-expres-a-garcia-ortiz-no-cambiamos-de-opinion-creemos-en-su-inocencia-20261218.html"
+        },
+        {
+          "nombre": "El Independiente: el último Consejo de Ministros",
+          "url": "https://www.elindependiente.com/?p=4845512"
+        },
+        {
+          "nombre": "Vozpópuli: el informe del Supremo",
+          "url": "https://www.vozpopuli.com/tribunales/el-supremo-rechazo-con-dureza-el-indulto-a-garcia-ortiz-por-la-gravedad-de-la-condena-y-el-descredito-a-la-fiscalia.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-20-calendario.svg"
+    },
+    {
+      "seccion": "sociedad",
+      "titulo": "La borrasca Diane deja cientos de incidencias y rachas de 156 km/h",
+      "partidos": [],
+      "resumen": "La borrasca Diane provocó el sábado cientos de incidencias por caída de árboles y fuertes rachas de viento, con 156 km/h en Estaca de Bares (A Coruña). Hoy, domingo, sigue el viento muy fuerte y la alerta roja por temporal en la costa norte.",
+      "porque": "Afecta a buena parte del país justo cuando empiezan los viajes de Navidad.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Galicia. El 112 atendió al menos 331 incidencias el sábado, sobre todo por caída de árboles y ramas, según Diario de Santiago. Varias personas resultaron heridas en accidentes relacionados con el temporal.",
+          "Otras comunidades. Cataluña suma diez heridos y más de un centenar de incidencias, según El Liberal. En Andalucía hubo 49 incidencias el sábado, sin daños personales, según el 112.",
+          "Hoy. La Aemet prevé rachas huracanadas en zonas expuestas del Bajo Ebro y del litoral cantábrico, lluvias fuertes en el Pirineo y el Cantábrico, y bajada de temperaturas, según EFE.",
+          "Lo que viene. Según la Aemet, Diane empezará a debilitarse a partir del lunes, aunque seguirá lloviendo en el norte."
+        ],
+        "claves": [
+          "156 km/h en Estaca de Bares",
+          "331 incidencias en Galicia",
+          "Se debilita desde el lunes"
+        ],
+        "ahora": "Consulta los avisos de la Aemet antes de viajar."
+      },
+      "fuentes": [
+        {
+          "nombre": "Diario de Santiago: 331 incidencias en Galicia",
+          "url": "https://www.diariodesantiago.es/galicia/la-borrasca-diane-deja-331-incidencias-en-galicia-y-rachas-de-viento-de-hasta-156-km-h/"
+        },
+        {
+          "nombre": "Infobae: Diane, este domingo",
+          "url": "https://www.infobae.com/espana/2026/12/20/la-borrasca-diane-aun-trae-vientos-muy-fuertes-lluvia-y-frio-en-gran-parte-del-pais-este-domingo-ya-ha-causado-cientos-de-incidentes-atendidos-por-los-bomberos/"
+        },
+        {
+          "nombre": "El Liberal: diez heridos en Cataluña",
+          "url": "https://www.elliberal.cat/2026/12/20/catalunya-registra-diez-heridos-por-el-fuerte-temporal-de-viento/"
+        },
+        {
+          "nombre": "La Noción: 49 incidencias en Andalucía",
+          "url": "https://www.lanocion.es/andalucia/20261219/atendidas-medio-centenar-de-incidencias-en-andaluc-44388.html"
+        },
+        {
+          "nombre": "La Noción: cuándo empieza a debilitarse",
+          "url": "https://www.lanocion.es/espanya/20261219/la-borrasca-diane-mantiene-en-vilo-a-espanya-este-d-3az87.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-20-viento.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "El BCE sube los tipos al 2,75%, la tercera subida del año",
+      "partidos": [],
+      "resumen": "El Banco Central Europeo subió el jueves sus tipos de interés 0,25 puntos. El tipo de depósito pasa al 2,75% desde el 23 de diciembre. La subida responde al encarecimiento de la energía, y Christine Lagarde advirtió de que el BCE está «bajo una nube de incertidumbre».",
+      "porque": "Los tipos del BCE influyen en el euríbor, en las cuotas de las hipotecas variables y en lo que pagan los depósitos.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Los nuevos tipos. Depósito, 2,75%; operaciones principales de financiación, 2,90%, y facilidad de crédito, 3,15%, según Morningstar.",
+          "Las previsiones. El BCE espera una inflación del 3,1% en 2026 y 2027, y que vuelva al objetivo del 2% en 2029, según Euronews. En noviembre fue del 3,7%.",
+          "Lo que viene. Lagarde deja el cargo en febrero. Algunos analistas creen que es la última subida del ciclo y otros esperan una más, al 3%, en marzo, según Euronews.",
+          "Inglaterra y Japón. El Banco de Inglaterra mantuvo sus tipos en el 4%, contra lo que esperaba el mercado. El Banco de Japón los subió al 1,5%, su nivel más alto en tres décadas, según CaixaBank Research."
+        ],
+        "claves": [
+          "Depósito: 2,75%",
+          "Desde el 23 de diciembre",
+          "Inflación: 3,7%"
+        ],
+        "ahora": "La próxima reunión del BCE, el 4 de febrero."
+      },
+      "fuentes": [
+        {
+          "nombre": "BCE (vía Banco de España): nota de prensa",
+          "url": "https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/ComunicadosBCE/DecisionesPoliticaMonetaria/26/mp261217.pdf"
+        },
+        {
+          "nombre": "Euronews: Lagarde y la «nube de incertidumbre»",
+          "url": "https://es.euronews.com/2026/12/17/lagarde-defiende-la-subida-de-tipos-del-bce-pero-alerta-de-una-nube-de-incertidumbre"
+        },
+        {
+          "nombre": "Morningstar: los nuevos tipos",
+          "url": "https://global.morningstar.com/es/economia/el-bce-sube-tipos-y-aumenta-de-las-previsiones-de-inflacin"
+        },
+        {
+          "nombre": "CaixaBank Research: el BCE sube tipos",
+          "url": "https://www.caixabankresearch.com/es/publicaciones/notas-breves-actualidad-economica-y-financiera/observatorio-bancos-centrales/bce-87"
+        },
+        {
+          "nombre": "CaixaBank Research: Inglaterra y Japón",
+          "url": "https://www.caixabankresearch.com/es/publicaciones/notas-breves-actualidad-economica-y-financiera/observatorio-bancos-centrales-123"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-20-porcentaje.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "Las bolsas rebotan: el IBEX 35 recupera los 19.000 puntos y Wall Street sube con fuerza",
+      "partidos": [],
+      "resumen": "El IBEX 35 subió el viernes un 0,88% y cerró en 19.003,50 puntos, tras recuperar casi un 2% desde el miércoles. En Wall Street, el S&P 500 subió un 1,5% y el Nasdaq, un 1,9%. El euro cerró la semana en 1,0666 dólares.",
+      "porque": "Las bolsas cierran una semana muy movida, marcada por los bancos centrales y la tensión en el precio del petróleo.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El IBEX 35. Las mayores subidas del viernes fueron Grifols (+2,33%), Acerinox (+2,14%) y Acciona (+2,09%), según Estrategias de Inversión. El lunes, Técnicas Reunidas sustituirá a Acciona Energía en el índice.",
+          "Wall Street. El S&P 500 cerró en 7.301 puntos y el Dow Jones, en 49.574. Fue la primera semana de subidas de diciembre para ambos, aunque Micron cayó tras unas previsiones prudentes, según Finviz.",
+          "El euro. Cerró la semana en 1,0666 dólares, su cierre semanal más bajo desde febrero de 2025 y la octava semana seguida de caídas, según InvestingLive.",
+          "El petróleo. El Brent rondó los 90 dólares por barril el viernes, según Artículo 14."
+        ],
+        "claves": [
+          "IBEX 35: 19.003,50",
+          "S&P 500: +1,5%",
+          "Euro: 1,0666"
+        ],
+        "ahora": "La entrada de Técnicas Reunidas en el IBEX 35, el lunes."
+      },
+      "fuentes": [
+        {
+          "nombre": "Estrategias de Inversión: el cierre del IBEX 35",
+          "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-cierra-la-semana-a-las-puertas-de-los-n-980463"
+        },
+        {
+          "nombre": "Artículo 14: el IBEX 35 recupera los 19.000",
+          "url": "https://www.articulo14.es/economia/ibex-semana-19000-puntos-20261218.html"
+        },
+        {
+          "nombre": "AP (vía La Nación): el cierre de Wall Street",
+          "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/"
+        },
+        {
+          "nombre": "Finviz (en inglés): la semana en Wall Street",
+          "url": "https://finviz.com/news/435352/dow-adds-600-points-as-stocks-secure-weekly-wins"
+        },
+        {
+          "nombre": "InvestingLive: el cierre semanal del euro",
+          "url": "https://investinglive.com/es/noticias/investinglive-panorama-de-noticias-del-mercado-de-las-americas-las-acciones-continuan-la-recuperacion-el-usd-sube/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-20-rebote.svg"
+    },
+    {
+      "seccion": "sociedad",
+      "titulo": "Hacienda detecta consultas masivas de nombres de contribuyentes a partir del NIF",
+      "partidos": [],
+      "resumen": "La Agencia Tributaria ha informado de que, entre el 4 y el 9 de diciembre, alguien consultó de forma masiva y sin autorización los nombres y apellidos asociados a los NIF de contribuyentes. Asegura que no se accedió a declaraciones, cuentas bancarias ni contraseñas.",
+      "porque": "Con un nombre y un NIF, los estafadores pueden hacer más creíbles los correos o SMS falsos.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Cómo ocurrió. Se aprovechó un sistema de ayuda del formulario del modelo 289, que completaba automáticamente el nombre al introducir un NIF. Podía afectar también a personas que nunca habían presentado ese modelo, según la Agencia Tributaria.",
+          "Quién entró. Los accesos se hicieron con certificados electrónicos válidos de colaboradores sociales, que según la Agencia «podrían haber sido sustraídos», según Xataka.",
+          "Qué ha hecho Hacienda. Bloqueó los accesos y cerró el formulario. El NIF y el nombre, por sí solos, no permiten entrar en la sede electrónica ni hacer trámites en nombre de otra persona.",
+          "Qué hacer. No pulses enlaces de correos o SMS inesperados que digan venir de Hacienda, como falsas devoluciones, y entra siempre directamente en la sede electrónica. Los mensajes que dicen que se accedió a «todos los datos» de los contribuyentes exageran lo que ha explicado la Agencia, según Maldita.es."
+        ],
+        "claves": [
+          "Del 4 al 9 de diciembre",
+          "Solo nombre y NIF",
+          "Cuidado con las estafas"
+        ],
+        "ahora": "Posibles campañas de estafa que se hagan pasar por Hacienda."
+      },
+      "fuentes": [
+        {
+          "nombre": "RTVC: la alerta de la Agencia Tributaria",
+          "url": "https://rtvc.es/agencia-tributaria-alerta-acceso-datos-personales-contribuyentes-18-diciembre-2026/"
+        },
+        {
+          "nombre": "Xataka: cómo se hicieron las consultas",
+          "url": "https://xataka.com/seguridad/hacienda-ha-detectado-su-web-consultas-masivas-no-autorizadas-nombres-apellidos-usando-solo-nif"
+        },
+        {
+          "nombre": "Vozpópuli: qué datos se vieron",
+          "url": "https://www.vozpopuli.com/espana/la-agencia-tributaria-informa-de-un-ciberataque-masivo-que-expone-datos-personales-de-los-contribuyentes.html"
+        },
+        {
+          "nombre": "Maldita.es: qué sabemos del incidente",
+          "url": "https://maldita.es/desinfo/20261218/la-agencia-tributaria-ha-sufrido-un-ciberataque-que-ha-permitido-acceder-a-todos-los-datos-de-los-contribuyentes/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-20-candado.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "Francia despliega 70.000 policías ante las protestas por el coste de la vida",
+      "partidos": [],
+      "resumen": "Unas 73.000 personas se manifestaron el sábado en Francia contra el aumento del coste de la vida, según el Ministerio del Interior, que prohibió las marchas en los centros de varias ciudades. La policía detuvo a unas 370 personas.",
+      "porque": "Las protestas llevan meses en Francia, y el Gobierno teme que se repitan los saqueos de octubre.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "La prohibición. El Gobierno vetó las manifestaciones en los centros urbanos y cerca de centros comerciales, en el último fin de semana de compras antes de Navidad. El ministro del Interior habló de un tono «insurreccional» en las convocatorias, según Euronews.",
+          "Las críticas. El sindicato CGT condenó la prohibición, y abogados y asociaciones cuestionan si es compatible con el derecho de manifestación, según Euronews.",
+          "Los antecedentes. El 17 de octubre hubo saqueos y enfrentamientos en todo el país, con cerca de 2.500 comercios dañados, según las cámaras de comercio.",
+          "En París. Se manifestaron unas 5.500 personas, según el Ministerio del Interior, y la policía dispersó a pequeños grupos en el centro, según AP."
+        ],
+        "claves": [
+          "73.000 manifestantes",
+          "70.000 agentes",
+          "370 detenidos"
+        ],
+        "ahora": "Si los sindicatos convocan nuevas protestas tras las fiestas."
+      },
+      "fuentes": [
+        {
+          "nombre": "Euronews: Francia despliega 70.000 policías",
+          "url": "https://es.euronews.com/2026/12/20/francia-despliega-70000-policias-y-veta-manifestaciones-en-los-centros-urbanos"
+        },
+        {
+          "nombre": "EFE (vía Noticias SIN): 370 detenciones",
+          "url": "https://noticiassin.com/mundo/europa/2026/12/19/policia-francesa-disuelve-protestas-y-suma-370-detenciones-en-francia-2192497/"
+        },
+        {
+          "nombre": "AP (vía Proceso): grupos que desafían la prohibición",
+          "url": "https://www.proceso.com.mx/internacional/2026/12/19/pequenos-grupos-desafian-prohibicion-de-protestas-en-francia-despliegan-70-mil-policias-385749.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-20-vallas.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "Zelenski pide que las treguas de Navidad con Rusia se conviertan en permanentes",
+      "partidos": [],
+      "resumen": "El presidente ucraniano, Volodímir Zelenski, pidió el viernes que las treguas de Navidad y Año Nuevo acordadas con Rusia, con la mediación de EE. UU., no terminen. También se mostró dispuesto a una tregua sin interrupción del 25 de diciembre al 7 de enero, como propuso Emmanuel Macron.",
+      "porque": "Según Zelenski, las pausas pueden ser una oportunidad para avanzar hacia el final de la guerra.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Lo acordado. Tres treguas separadas: por la Navidad ucraniana, el Año Nuevo y la Navidad ortodoxa rusa, según EFE.",
+          "Lo que pide Zelenski. Le dijo a Donald Trump que lo correcto sería «que no volviéramos a la guerra». Quiere además que la tregua incluya el mar Negro.",
+          "Rusia. El portavoz del Kremlin, Dmitri Peskov, dijo que el mar Negro no se había mencionado en las negociaciones, según EFE.",
+          "Mientras tanto. Ucrania atacó el sábado la refinería de Ilski, en el sur de Rusia, una de las mayores de la zona, según El Financiero."
+        ],
+        "claves": [
+          "Tres treguas pactadas",
+          "Propuesta: 25 dic-7 ene",
+          "Mediación de EE. UU."
+        ],
+        "ahora": "Si Rusia acepta ampliar la tregua."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Plano Informativo): Zelenski y las treguas",
+          "url": "https://planoinformativo.com/1188766/zelenski-ofrece-de-nuevo-convertir-en-permanentes-las-treguas-de-navidad-y-ano-nuevo"
+        },
+        {
+          "nombre": "EFE (vía Infobae): Macron y la tregua navideña",
+          "url": "https://www.infobae.com/america/agencias/2026/12/14/macron-insta-a-moscu-a-pasar-de-las-palabras-a-los-hechos-en-tregua-navidena-en-ucrania/"
+        },
+        {
+          "nombre": "Radio Agricultura: Zelenski propone extender las treguas",
+          "url": "https://www.radioagricultura.cl/noticias/internacional/ucrania-busca-poner-fin-a-la-guerra-zelenski-propone-extender-las-treguas-navidenas-de-forma-permanente_20261218/"
+        },
+        {
+          "nombre": "El Financiero: el ataque a la refinería de Ilski",
+          "url": "https://www.elfinanciero.com.mx/mundo/2026/12/19/ucrania-lleva-la-guerra-al-sector-energetico-ruso-ataca-una-de-las-mayores-refinerias-del-kremlin/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-20-paloma.svg"
+    },
+    {
+      "seccion": "ciencia",
+      "titulo": "SpaceX lanza esta noche Starship e intentará recuperar el cohete entero por primera vez",
+      "partidos": [],
+      "resumen": "SpaceX lanza esta noche, a partir de las 22:00 (hora peninsular), el vuelo 16 de Starship desde Texas. Intentará atrapar con los brazos de la torre las dos partes del cohete: el propulsor, minutos después del despegue, y la nave, tras casi un día en órbita.",
+      "porque": "Reutilizar el cohete entero abarataría mucho los lanzamientos espaciales.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El plan. El propulsor Super Heavy debe volver a la torre unos 6,5 minutos después del despegue. La nave dará unas 14 vueltas a la Tierra y volverá unas 22,5 horas después, según Infobae.",
+          "El vuelo anterior. En noviembre, la torre atrapó por primera vez la nave, pero el propulsor no pudo volver por falta de combustible y acabó en el golfo de México.",
+          "Los cambios. El propulsor apagará sus motores un segundo antes para guardar combustible para la vuelta. La nave lleva 24 satélites Starlink.",
+          "Si se retrasa. SpaceX tiene otras oportunidades el 21 y el 22 de diciembre; si no, lo intentará a partir del 4 de enero."
+        ],
+        "claves": [
+          "Despegue: 22:00",
+          "Doble captura",
+          "Ventana de 75 minutos"
+        ],
+        "ahora": "Si la torre atrapa el propulsor esta noche."
+      },
+      "fuentes": [
+        {
+          "nombre": "SpaceX (en inglés): el vuelo 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        },
+        {
+          "nombre": "Infobae: cómo será la maniobra",
+          "url": "https://www.infobae.com/america/ciencia-america/2026/12/20/spacex-lanzara-hoy-starship-y-buscara-recuperar-todo-el-cohete-por-primera-vez-como-sera-la-maniobra/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-20-cohete.svg"
+    },
+    {
+      "seccion": "deportes",
+      "titulo": "El Madrid pasa en Ávila, el Majadahonda se medirá al Atlético y el Barça, campeón de invierno",
+      "partidos": [],
+      "resumen": "El Real Madrid ganó el jueves 1-3 al Real Ávila y está en los octavos de la Copa del Rey. El sorteo del viernes emparejó al Rayo Majadahonda con el Atlético. El sábado, el Barça goleó 3-0 a la Real Sociedad y cerrará el año líder de LaLiga.",
+      "porque": "Es el último fin de semana de fútbol antes del parón de Navidad.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "En Ávila. Marcaron Dumfries, Espí y Vinícius; el Real Ávila recortó de penalti en el descuento, según El Gol Digital.",
+          "Los octavos. Rayo Majadahonda-Atlético, CE Europa-Real Madrid, Antequera-Real Sociedad, Sporting-Barcelona, Tenerife-Sevilla, Castellón-Betis, Valencia-Alavés y Athletic-Deportivo. Se juegan a partido único el 5, el 6 y el 7 de enero.",
+          "LaLiga. El Barça encadena doce victorias seguidas y suma 51 puntos, según LaLiga. Raphinha marcó dos goles y Cancelo, otro, según AFP.",
+          "Hoy. El Real Madrid visita al Deportivo en Riazor a las 21:00."
+        ],
+        "claves": [
+          "Ávila 1-3 Real Madrid",
+          "Octavos: 5-7 de enero",
+          "Barça: 51 puntos"
+        ],
+        "ahora": "El Deportivo-Real Madrid, esta noche."
+      },
+      "fuentes": [
+        {
+          "nombre": "Real Madrid: la crónica de Ávila",
+          "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/cronicas/cronica-avila-real-madrid-dieciseisavos-de-final-copa-del-rey-17-12-2026"
+        },
+        {
+          "nombre": "El Gol Digital: los goles del partido",
+          "url": "https://www.elgoldigital.com/futbol/copa-del-rey/real-avila-real-madrid-copa-del-rey-cronica-dumfries-espi-vinicius/"
+        },
+        {
+          "nombre": "Comuniate: los cruces de octavos",
+          "url": "https://www.comuniate.com/noticias/39802/asi-quedan-los-octavos-de-final-de-la-copa-del-rey"
+        },
+        {
+          "nombre": "LaLiga: el Barça, campeón de invierno",
+          "url": "https://www.laliga.com/es-GB"
+        },
+        {
+          "nombre": "AFP (vía Unitel): resultados y clasificación",
+          "url": "https://unitel.bo/noticias/agencias/resultados-y-clasificacion-de-laliga-JD25624683"
+        },
+        {
+          "nombre": "Real Madrid: el partido de Riazor",
+          "url": "https://www.realmadrid.com/de-DE/news/fussball/erste-mannshaft/latest-news/el-deportivo-real-madrid-se-jugara-el-domingo-20-de-diciembre-a-las-21-00-h-30-11-2026"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-20-trofeo.svg"
+    }
+  ],
+  "bulo": {
+    "titulo": "OpenBank te llama para que autorices una transferencia de 4.000 euros",
+    "texto": "Es una estafa. OpenBank ha confirmado que ese número no es suyo y que se trata de un intento de estafa. Es un «vishing»: alguien se hace pasar por tu banco por teléfono para que le des tus datos o apruebes una operación.",
+    "verificador": "Maldita.es",
+    "url": "https://maldita.es/desinfo/20261218/llaman-desde-un-numero-de-movil-haciendose-pasar-por-openbank-para-autorizar-transacciones-bancarias/",
+    "nota": "Ningún banco te pedirá por teléfono tus claves, PIN o códigos. Si dudas, cuelga y llama tú al número oficial de tu banco."
+  }
+}

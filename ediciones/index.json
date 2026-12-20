@@ -1,6 +1,19 @@
 {
   "ediciones": [
     {
+      "fecha": "2026-12-20",
+      "numero": 34,
+      "resumen": "Investigación a Vox, semana del traspaso, borrasca Diane, subida del BCE y Starship",
+      "secciones": [
+        "espana",
+        "economia",
+        "internacional",
+        "sociedad",
+        "ciencia",
+        "deportes"
+      ]
+    },
+    {
       "fecha": "2026-12-17",
       "numero": 33,
       "resumen": "El BCE decide los tipos, vuelve el AVE a Andalucía, primera reunión del traspaso y el año más cálido",
