@@ -1,6 +1,19 @@
 {
   "ediciones": [
     {
+      "fecha": "2026-12-21",
+      "numero": 35,
+      "resumen": "Indulto a García Ortiz, Mesas de las Cortes, Lotería de Navidad, Ormuz y Starship",
+      "secciones": [
+        "espana",
+        "economia",
+        "internacional",
+        "sociedad",
+        "ciencia",
+        "deportes"
+      ]
+    },
+    {
       "fecha": "2026-12-20",
       "numero": 34,
       "resumen": "Investigación a Vox, semana del traspaso, borrasca Diane, subida del BCE y Starship",

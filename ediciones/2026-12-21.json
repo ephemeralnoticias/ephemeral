@@ -1,0 +1,439 @@
+{
+  "fecha": "2026-12-21",
+  "numero": 35,
+  "minutos": 6,
+  "titular": "El último Consejo de Ministros de Sánchez indulta hoy a García Ortiz. PP y Vox apuran el reparto de las Mesas de las Cortes.",
+  "entradilla": "Hoy, el indulto al exfiscal general, la negociación PP-Vox antes del miércoles y la Lotería de Navidad de mañana. Además, empieza el invierno, la bolsa estrena a Técnicas Reunidas, dos buques arden en Ormuz, la ONU busca un secretario general interino, Ucrania ataca el puente de Crimea, Starship lo vuelve a intentar y el Madrid gana en Riazor.",
+  "dato": {
+    "seccion": "sociedad",
+    "cifra": "2.870 millones",
+    "frase": "Son los euros en premios que reparte mañana la Lotería de Navidad, el 70% de lo emitido.",
+    "detalle": "Este año hay 205 series, siete más que en 2025, según Loterías y Apuestas del Estado."
+  },
+  "audio": {
+    "url": "/assets/audio/2026-12-21.mp3",
+    "duracion": "5:13"
+  },
+  "noticias": [
+    {
+      "seccion": "espana",
+      "titulo": "El último Consejo de Ministros de Sánchez aprueba hoy el indulto a García Ortiz",
+      "partidos": [
+        "psoe",
+        "pp"
+      ],
+      "resumen": "El Gobierno en funciones aprueba hoy, en el que previsiblemente es su último Consejo de Ministros, el indulto al exfiscal general del Estado Álvaro García Ortiz. El Supremo lo condenó por revelación de datos reservados. El PP lo califica de «decisión vergonzosa».",
+      "porque": "Es una de las últimas decisiones del Gobierno saliente y una de las más polémicas.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "La condena. El Supremo le impuso dos años de inhabilitación para ejercer como fiscal general y una multa de 7.200 euros por la filtración de un correo de la defensa de Alberto González Amador, pareja de Isabel Díaz Ayuso. Dos de los siete magistrados votaron en contra.",
+          "Qué cambia. El efecto es más simbólico que práctico: no puede volver a la Fiscalía General y sigue trabajando como fiscal en el Supremo, según El Constitucional. Tampoco le libra de pagar las costas.",
+          "La postura del Gobierno. Sostiene que cree en la inocencia de García Ortiz, aunque acata la sentencia. El Supremo emitió un informe desfavorable al indulto, que no es vinculante.",
+          "La postura del PP. Lo considera «vergonzoso» y asegura que no habrá indultos para corruptos con Alberto Núñez Feijóo, según The Objective. Su portavoz, Borja Sémper, comparece hoy."
+        ],
+        "claves": [
+          "Indulto, hoy",
+          "Condena: dos años de inhabilitación",
+          "PP: «vergonzoso»"
+        ],
+        "ahora": "La rueda de prensa tras el Consejo de Ministros."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): la agenda del lunes",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/21/lunes-21-de-diciembre-de-2026/"
+        },
+        {
+          "nombre": "El Constitucional: el indulto de hoy",
+          "url": "https://www.elconstitucional.es/es/nacional/exfiscal-garcia-ortiz-sera-indultado-este-lunes-por-gobierno-en-funciones_12638_102.html"
+        },
+        {
+          "nombre": "The Objective: la reacción del PP",
+          "url": "https://theobjective.com/espana/politica/2026-12-20/pp-considera-vergonzosa-decision-gobierno-indultar-garcia-ortiz/"
+        },
+        {
+          "nombre": "Europa Press (vía Lanza): el PP lo ve «vergonzoso»",
+          "url": "https://www.lanzadigital.com/nacional/el-pp-ve-vergonzosa-la-decision-de-indultar-a-garcia-ortiz/"
+        },
+        {
+          "nombre": "Torrijos Today: la condena del Supremo",
+          "url": "https://torrijostoday.com/espana/el-pp-ve-vergonzosa-la-decision-de-indultar-a-garcia-ortiz-la-condescendencia-de-sanchez-con-el-delito-es-enfermiza/"
+        },
+        {
+          "nombre": "Artículo 14: la postura del Gobierno",
+          "url": "https://www.articulo14.es/politica/elma-saiz-confia-en-el-indulto-expres-a-garcia-ortiz-no-cambiamos-de-opinion-creemos-en-su-inocencia-20261218.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-21-balanza.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "PP y Vox apuran el reparto de las Mesas a dos días de las nuevas Cortes",
+      "partidos": [
+        "pp",
+        "vox",
+        "psoe"
+      ],
+      "resumen": "El PP y Vox negocian cómo repartirse los puestos de las Mesas del Congreso y el Senado, que se votan el miércoles, cuando se constituyen las nuevas Cortes. Vox dice que aún no está cerrado y que quedan «los puntos donde hay más fricción» del acuerdo de Gobierno.",
+      "porque": "La Mesa decide qué leyes se tramitan y cómo funciona cada cámara durante toda la legislatura.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Lo que dice Vox. Su negociadora, Ainhoa García Flórez, aseguró en COPE que en las Mesas quieren lo que les corresponde como tercera fuerza, «ni más ni menos», y que el reparto «se está abordando, pero no está cerrado», según Europa Press.",
+          "Lo que dice el PP. Fuentes del PP aseguran que no cederán a Vox las presidencias del Congreso ni del Senado, según The Objective.",
+          "El Gobierno. Los dos partidos ven difícil cerrar el acuerdo programático antes de Nochebuena, según El Diario de Madrid. Si Vox entra en el Gobierno dependerá de «la profundidad del acuerdo», según García Flórez.",
+          "El PSOE. Su gestora, presidida por Francina Armengol, elige hoy a los portavoces de sus grupos en el Congreso y el Senado, según EFE."
+        ],
+        "claves": [
+          "Mesas: miércoles 23",
+          "Presidencias, para el PP",
+          "Acuerdo de Gobierno, sin cerrar"
+        ],
+        "ahora": "La votación de las Mesas, el miércoles."
+      },
+      "fuentes": [
+        {
+          "nombre": "Europa Press (vía Teleprensa): lo que dice Vox",
+          "url": "https://www.teleprensa.com/nacional-3/vox-marcha-negociacion-pp-quedan-abordar-puntos-donde-mas-friccion/202612210902212585664.html"
+        },
+        {
+          "nombre": "El Diario de Madrid: el reparto de las Mesas",
+          "url": "https://www.eldiariodemadrid.es/politica/pp-vox-pacto-cortes-retraso-acuerdo-programatico-gobierno/20261220123815149991.html"
+        },
+        {
+          "nombre": "Qué!: qué es la Mesa del Congreso",
+          "url": "https://www.que.es/2026/12/21/votacion-mesa-congreso-senado/"
+        },
+        {
+          "nombre": "The Objective: sin ceder las presidencias",
+          "url": "https://theobjective.com/espana/politica/2026-12-19/vox-pp-congreso-senado/"
+        },
+        {
+          "nombre": "EFE (vía Infobae): la agenda del lunes",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/21/lunes-21-de-diciembre-de-2026/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-21-hemiciclo.svg"
+    },
+    {
+      "seccion": "sociedad",
+      "titulo": "Mañana, Lotería de Navidad: 2.870 millones en premios y 400.000 euros por décimo del Gordo",
+      "partidos": [],
+      "resumen": "El sorteo extraordinario de Navidad se celebra mañana, martes, en el Teatro Real de Madrid. Reparte 2.870 millones de euros en premios. El Gordo da 400.000 euros por décimo, de los que Hacienda se queda una parte.",
+      "porque": "Es el sorteo más seguido del año y marca el inicio de la Navidad en España.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Las cifras. Este año hay 205 series, siete más que en 2025, y se han emitido 4.100 millones de euros en décimos, según Loterías y Apuestas del Estado.",
+          "Los premios. El Gordo da 400.000 euros por décimo; el segundo, 125.000, y el tercero, 50.000. Los primeros 40.000 euros de cada décimo están exentos de impuestos y del resto Hacienda se queda un 20%, así que el Gordo deja 328.000 euros limpios, según elEconomista.",
+          "La probabilidad. Cada número tiene la misma: una entre 100.000. Jugar siempre el mismo no aumenta las opciones, según Maldita.es.",
+          "Cuidado con los timos. Compra solo en puntos de venta autorizados, desconfía de décimos por menos de 20 euros y de quien te ofrezca un décimo «premiado», según la Policía Nacional y Maldita.es."
+        ],
+        "claves": [
+          "Mañana, hacia las 9:00",
+          "Gordo: 400.000 € por décimo",
+          "205 series"
+        ],
+        "ahora": "El sorteo, mañana por la mañana."
+      },
+      "fuentes": [
+        {
+          "nombre": "Loterías y Apuestas del Estado: dossier del sorteo",
+          "url": "https://www.loteriasyapuestas.es/f/loterias/documentos/Loter%C3%ADa%20Nacional/Dossier%20de%20prensa/DOSSIER-NAVIDAD-2026.pdf"
+        },
+        {
+          "nombre": "Vozpópuli: horario del sorteo",
+          "url": "https://www.vozpopuli.com/loterias/loteria-navidad/cuando-es-el-sorteo-de-la-loteria-de-navidad-2026-fecha-dia-y-hora-en-la-que-se-reparte-el-gordo-y-otros-premios.html"
+        },
+        {
+          "nombre": "elEconomista: cuánto se queda Hacienda",
+          "url": "https://www.eleconomista.es/seleccion-ee/noticias/14033593/12/26/cuanto-toca-por-decimo-premiado-con-el-gordo-en-la-loteria-de-navidad-2026-2.html"
+        },
+        {
+          "nombre": "Maldita.es: cómo evitar timos con la lotería",
+          "url": "https://maldita.es/malditateexplica/20261218/loteria-navidad-fraude/"
+        },
+        {
+          "nombre": "Maldita.es: herramientas y datos del sorteo",
+          "url": "https://maldita.es/malditateexplica/20261219/herramientas-fuentes-sorteo-loteria-navidad/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-21-loteria.svg"
+    },
+    {
+      "seccion": "ciencia",
+      "titulo": "Hoy empieza el invierno, a las 21:50, mientras la borrasca Diane se aleja",
+      "partidos": [],
+      "resumen": "El invierno astronómico empieza hoy a las 21:50, hora peninsular, según el Observatorio Astronómico Nacional. La borrasca Diane se debilita, aunque todavía deja rachas fuertes en el Bajo Ebro y lluvia en el norte. La Aemet prevé un invierno más cálido de lo normal.",
+      "porque": "Marca el día más corto del año y llega tras un temporal que ha afectado a buena parte del país.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El solsticio. Hoy es el día con menos horas de luz del año. A partir de mañana, los días empiezan a alargarse.",
+          "Diane, hoy. La Aemet prevé rachas de más de 120 km/h en zonas expuestas del Bajo Ebro, entre el sur de Tarragona y el norte de Castellón, y tiempo más tranquilo en el sur, según Ecoticias.",
+          "La Navidad. La Aemet espera para la semana del 21 al 28 de diciembre temperaturas normales o algo más altas, sin frío extraordinario, según el Diari de Tarragona.",
+          "El invierno. Hay un 70% de probabilidad de que diciembre, enero y febrero sean más cálidos de lo normal, según la Aemet. Además, mañana llega el máximo de la lluvia de estrellas de las Úrsidas."
+        ],
+        "claves": [
+          "Invierno: 21:50",
+          "Diane se debilita",
+          "70%: invierno cálido"
+        ],
+        "ahora": "Las Úrsidas, mañana por la noche."
+      },
+      "fuentes": [
+        {
+          "nombre": "Observatorio Astronómico Nacional: el invierno",
+          "url": "https://astronomia.ign.es/es/inicio-estaciones/invierno"
+        },
+        {
+          "nombre": "Aemet (vía Miteco): predicción para el invierno",
+          "url": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/diciembre/otono-de-2026--el-mas-calido-desde-que-hay-registros.html"
+        },
+        {
+          "nombre": "Ecoticias: Diane se aleja",
+          "url": "https://www.ecoticias.com/medio-ambiente/tiempo-lunes-21-diciembre-2026-borrasca-diane-aemet"
+        },
+        {
+          "nombre": "Diari de Tarragona: la semana de Navidad",
+          "url": "https://www.diaridetarragona.com/el-tiempo/278476/aemet-avanza-hara-nochebuena-navidad_amp.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-21-invierno.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "El IBEX 35 abre la semana de Navidad al alza y estrena a Técnicas Reunidas",
+      "partidos": [],
+      "resumen": "El IBEX 35 subía esta mañana un 0,30%, hasta 19.061 puntos, tras recuperar los 19.000 el viernes. Técnicas Reunidas vuelve hoy al índice siete años después, en lugar de Acciona Energía. Enagás caía más de un 6%.",
+      "porque": "Empieza una semana corta en bolsa por las fiestas, con pocas sesiones completas.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Los valores. Subían ArcelorMittal (+2,13%), Indra (+1,98%) y Acciona (+1,44%). Caían Enagás (−6,64%), Logista (−3,72%) y Puig (−1,19%), según Estrategias de Inversión.",
+          "Técnicas Reunidas. Salió del IBEX 35 en junio de 2019. Es el primer cambio en el índice en más de dos años, desde que Puig sustituyó a Meliá en julio de 2024.",
+          "El euro y el petróleo. El euro cotizaba en 1,0683 dólares, cerca de su mínimo del último año. El Brent bajaba, hasta unos 87,9 dólares por barril.",
+          "Asia. El Nikkei japonés subió un 1,5% y el Kospi surcoreano, un 2,7%."
+        ],
+        "claves": [
+          "IBEX 35: 19.061",
+          "Técnicas Reunidas, dentro",
+          "Enagás: −6,6%"
+        ],
+        "ahora": "El cierre de hoy y las sesiones cortas de Nochebuena y Nochevieja."
+      },
+      "fuentes": [
+        {
+          "nombre": "Estrategias de Inversión: la apertura del lunes",
+          "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/ibex-35-apertura-de-la-bolsa-hoy-21-diciembre-n-980599"
+        },
+        {
+          "nombre": "Europa Press (vía The Objective): la apertura",
+          "url": "https://theobjective.com/economia/2026-12-21/ibex-apertura-19-036-puntos/"
+        },
+        {
+          "nombre": "Bolsamanía: Técnicas Reunidas vuelve al IBEX 35",
+          "url": "https://www.bolsamania.com/noticias/cronica-ibex/el-ibex-y-europa-apuntan-a-leves-subidas-en-el-arranque-de-la-semana-de-navidad--24486588.html"
+        },
+        {
+          "nombre": "Estrategias de Inversión: primera entrada en dos años",
+          "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-cae-por-debajo-de-los-19000-puntos-n-977899?.tsrc=rss"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-21-bolsa.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "Dos buques arden en el estrecho de Ormuz tras ser alcanzados por proyectiles",
+      "partidos": [],
+      "resumen": "Un petrolero y un granelero se incendiaron el domingo en el estrecho de Ormuz tras ser alcanzados por proyectiles, según la agencia británica de seguridad marítima UKMTO. No hubo víctimas. Irán asegura que chocaron con minas al entrar en una zona restringida.",
+      "porque": "Por Ormuz pasaba antes de la guerra alrededor del 20% del petróleo y el gas del mundo, y cualquier ataque afecta a los precios de la energía.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Lo que se sabe. El petrolero fue alcanzado en la proa y el fuego se apagó. El granelero recibió el impacto en la popa. UKMTO no atribuye el ataque a nadie, según AFP.",
+          "La versión de Irán. Su Armada asegura que dos buques cisterna chocaron con minas al navegar por una zona restringida con el radar apagado e ignorando sus advertencias, según Europa Press.",
+          "El contexto. Desde que empezó la guerra en Oriente Próximo, a finales de febrero, Irán exige a los barcos que usen solo las rutas que autoriza. Estados Unidos mantiene un bloqueo naval de los puertos iraníes.",
+          "Las negociaciones. Tras más de nueve meses de conflicto, están en punto muerto, según AFP."
+        ],
+        "claves": [
+          "Dos buques incendiados",
+          "Sin víctimas",
+          "Irán habla de minas"
+        ],
+        "ahora": "La reacción del precio del petróleo."
+      },
+      "fuentes": [
+        {
+          "nombre": "AFP (vía Diario Libre): dos buques alcanzados",
+          "url": "https://www.diariolibre.com/mundo/estados-unidos/2026/12/20/dos-buques-alcanzados-por-proyectiles-en-estrecho-de-ormuz/3754970"
+        },
+        {
+          "nombre": "Europa Press (vía Demócrata): la versión de Irán",
+          "url": "https://www.democrata.es/internacional/dos-buques-se-incendian-en-el-estrecho-de-ormuz-tras-recibir-impactos-de-proyectiles/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-21-petrolero.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "La ONU busca hoy un secretario general interino por el bloqueo para suceder a Guterres",
+      "partidos": [],
+      "resumen": "El Consejo de Seguridad de la ONU se reúne hoy para proponer un secretario general interino, con un mandato inicial de unos dos meses. Tras once votaciones, no hay acuerdo para elegir al sucesor de António Guterres, que se va el 31 de diciembre.",
+      "porque": "Sería la primera vez desde 1961 que la ONU tiene un secretario general interino.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El bloqueo. Para ser elegido, un candidato necesita nueve votos de los 15 miembros del Consejo y que no lo vete ninguno de los cinco permanentes: Estados Unidos, China, Rusia, Reino Unido y Francia.",
+          "Los candidatos. En la última votación, la costarricense Rebeca Grynspan logró diez apoyos, pero dos miembros permanentes se opusieron. El argentino Rafael Grossi tuvo la oposición de tres, según EFE.",
+          "El interino. No hay nombre oficial. Medios especializados apuntan a la guyanesa Catherine Pollard, alta responsable de la ONU, según EFE.",
+          "El proceso. El Consejo propondrá un nombre, y la Asamblea General tendrá que aprobarlo."
+        ],
+        "claves": [
+          "Once votaciones fallidas",
+          "Interino: unos dos meses",
+          "Primera vez desde 1961"
+        ],
+        "ahora": "El nombre que proponga hoy el Consejo de Seguridad."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía La Prensa): el interino de la ONU",
+          "url": "https://prensa.com/efe/el-consejo-de-seguridad-buscara-elegir-el-lunes-a-un-secretario-general-interino-de-la-onu"
+        },
+        {
+          "nombre": "The Guardian (vía elDiario.es): primera vez desde 1961",
+          "url": "https://www.eldiario.es/internacional/theguardian/bloqueo-onu-probable-nombre-primer-secretario-general-interino-65-anos_1_13743676.html"
+        },
+        {
+          "nombre": "El Boletín: cómo se elige al secretario general",
+          "url": "https://elboletin.com/el-consejo-de-seguridad-debatira-un-relevo-interino-de-guterres"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-21-silla.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "Ucrania ataca otra vez el puente de Crimea y obliga a parar los trenes",
+      "partidos": [],
+      "resumen": "Ucrania atacó de nuevo el fin de semana el puente que une Crimea con Rusia, el segundo ataque en tres días, y obligó a suspender el tráfico ferroviario. Rusia lo restableció esta mañana.",
+      "porque": "El puente es clave para abastecer a las tropas rusas en la península, y los ataques llegan mientras se habla de treguas para Navidad.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El ataque. El líder de Crimea designado por Moscú, Serguéi Axiónov, asegura que Ucrania lanzó más de 200 drones y misiles contra el puente, según El Tiempo.",
+          "La versión de Kiev. El Estado Mayor ucraniano habla de más de 20 impactos en el tramo ferroviario, con daños en un arco de la estructura, según La Razón de México.",
+          "Los trenes. Rusia restableció esta mañana los trenes de cercanías entre Kerch y Tamán, según EFE. El ministerio ruso de Transportes anunció una inspección del puente.",
+          "El contexto. Ucrania y Rusia tienen pactadas treguas para Navidad y Año Nuevo con la mediación de Estados Unidos, y Zelenski pide que sean permanentes."
+        ],
+        "claves": [
+          "Segundo ataque en tres días",
+          "Más de 200 drones y misiles",
+          "Trenes, restablecidos"
+        ],
+        "ahora": "Si se mantienen las treguas de Navidad."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Tiempo: el ataque al puente de Crimea",
+          "url": "https://eltiempo.com/mundo/europa/ucrania-ataco-el-puente-de-crimea-y-rusia-derribo-488-drones-reportan-dos-civiles-muertos-y-danos-en-instalaciones-estrategicas-3610725"
+        },
+        {
+          "nombre": "La Razón de México: la versión de Kiev",
+          "url": "https://www.razon.com.mx/mundo/2026/12/21/ucrania-golpea-puente-de-crimea-y-paraliza-trenes/"
+        },
+        {
+          "nombre": "EFE (vía Unitel): vuelven los trenes",
+          "url": "https://unitel.bo/noticias/agencias/rusia-restablece-el-transito-ferroviario-por-el-puente-de-crimea-tras-ataque-ucraniano-GF25640600"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-21-puente.svg"
+    },
+    {
+      "seccion": "ciencia",
+      "titulo": "Starship lo vuelve a intentar esta noche tras una fuga de combustible",
+      "partidos": [],
+      "resumen": "SpaceX suspendió el domingo el lanzamiento del vuelo 16 de Starship por una fuga en el sistema de carga de combustible de la plataforma. Lo intentará de nuevo esta noche, a partir de las 22:00, hora peninsular.",
+      "porque": "Intentará atrapar con la torre las dos partes del cohete en el mismo vuelo, un paso clave para reutilizarlo entero.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Qué pasó. La cuenta atrás se detuvo con el cohete a mitad de carga, por una fuga importante en el sistema de tierra, no en los tanques del cohete, según Ecosistema Startup.",
+          "Otras causas. Elon Musk citó también el mal tiempo, barcos demasiado cerca de la zona de vuelo y problemas técnicos en la plataforma.",
+          "El plan. El propulsor debe volver a la torre unos 6,5 minutos después del despegue, y la nave, tras unas 22,5 horas en órbita.",
+          "Si no sale hoy. Hay otra oportunidad mañana a la misma hora. Si tampoco, SpaceX lo aplazará al 4 de enero."
+        ],
+        "claves": [
+          "Hoy, desde las 22:00",
+          "Doble captura",
+          "Otra opción: mañana"
+        ],
+        "ahora": "Si el propulsor vuelve a la torre esta noche."
+      },
+      "fuentes": [
+        {
+          "nombre": "Ecosistema Startup: qué pasó el domingo",
+          "url": "https://ecosistemastartup.com/starship-spacex-reintenta-hoy-el-vuelo-16-tras-la-fuga/"
+        },
+        {
+          "nombre": "Neoteo: la causa del aplazamiento",
+          "url": "https://www.neoteo.com/es/spacex-aborto-el-intento-de-starship-flight-16"
+        },
+        {
+          "nombre": "EFE (vía Infobae): agenda internacional",
+          "url": "https://www.infobae.com/america/agencias/2026/12/21/lunes-21-de-diciembre-de-2026-0800-gmt/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-21-cohete.svg"
+    },
+    {
+      "seccion": "deportes",
+      "titulo": "El Madrid gana 0-3 en Riazor y cierra el año a ocho puntos del Barça",
+      "partidos": [],
+      "resumen": "El Real Madrid ganó 0-3 al Deportivo en Riazor con dos goles de Kylian Mbappé, el día que cumplía 28 años, y otro de Jude Bellingham. Cierra 2026 a ocho puntos del líder, el Barça.",
+      "porque": "Fue el último partido de LaLiga antes del parón de Navidad.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Los goles. Mbappé marcó de penalti en el minuto 20 y otra vez en el 65. Bellingham cerró el marcador en el 78, con asistencia de Mbappé, según Eurosport.",
+          "La portería. Thibaut Courtois hizo siete paradas, según COPE.",
+          "El dato. Es el mismo resultado que en la última visita liguera del Madrid a Riazor, en agosto de 2017, según El Gol Digital.",
+          "La clasificación. El Barça lidera con 51 puntos y el Madrid le sigue a ocho. LaLiga vuelve tras las fiestas."
+        ],
+        "claves": [
+          "Deportivo 0-3 Real Madrid",
+          "Doblete de Mbappé",
+          "A ocho del Barça"
+        ],
+        "ahora": "La Copa: octavos, del 5 al 7 de enero."
+      },
+      "fuentes": [
+        {
+          "nombre": "COPE: el Madrid no falla en Riazor",
+          "url": "https://www.cope.es/programas/tiempo-de-juego/cronica/directo-17-jornada-primera-division-deportivo-real-madrid-20-20261220_3497449.html"
+        },
+        {
+          "nombre": "El Gol Digital: Mbappé celebra sus 28 años",
+          "url": "https://www.elgoldigital.com/futbol/real-madrid-cf/deportivo-real-madrid-resultado-cronica-mbappe-bellingham-jornada-17"
+        },
+        {
+          "nombre": "Eurosport: los goles del partido",
+          "url": "https://www.eurosport.es/futbol/la-liga/2026-2027/deportivo-real-madrid_mtc21891494/live-commentary.shtml"
+        },
+        {
+          "nombre": "EFE (vía Andalucía Información): la crónica",
+          "url": "https://andaluciainformacion.es/deportes/real-madrid-cierra-ano-goleada-riazor/202612210015213571397.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-21-porteria.svg"
+    }
+  ],
+  "bulo": {
+    "titulo": "La inteligencia artificial puede predecir qué número será el Gordo",
+    "texto": "Es falso. Ni ChatGPT, ni la inteligencia artificial ni el análisis de datos pueden predecir qué número saldrá. Cada número tiene siempre la misma probabilidad: una entre 100.000.",
+    "verificador": "Maldita.es",
+    "url": "https://maldita.es/malditateexplica/20261219/herramientas-fuentes-sorteo-loteria-navidad/",
+    "nota": "Los datos históricos dicen qué terminaciones han salido más, pero eso no cambia la probabilidad del sorteo de mañana."
+  }
+}

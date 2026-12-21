@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20",
+  "actualizado": "2026-12-21",
   "votacion": "2026-11-29T09:00:00+01:00",
   "porque": {
     "titulo": "Por qué votamos ahora",
@@ -866,6 +866,30 @@
     }
   },
   "diario": [
+    {
+      "fecha": "2026-12-21",
+      "titulo": "Último Consejo de Ministros con el indulto a García Ortiz; PP y Vox apuran las Mesas",
+      "partidos": [
+        "psoe",
+        "pp",
+        "vox"
+      ],
+      "texto": "El Gobierno en funciones aprueba en su previsible último Consejo de Ministros el indulto al exfiscal general Álvaro García Ortiz; el PP lo califica de «vergonzoso». PP y Vox siguen negociando el reparto de las Mesas del Congreso y el Senado, que se votan el miércoles 23; Vox dice que no está cerrado. El PSOE elige a sus portavoces parlamentarios.",
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): la agenda del lunes",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/21/lunes-21-de-diciembre-de-2026/"
+        },
+        {
+          "nombre": "The Objective: la reacción del PP",
+          "url": "https://theobjective.com/espana/politica/2026-12-20/pp-considera-vergonzosa-decision-gobierno-indultar-garcia-ortiz/"
+        },
+        {
+          "nombre": "Europa Press (vía Teleprensa): lo que dice Vox",
+          "url": "https://www.teleprensa.com/nacional-3/vox-marcha-negociacion-pp-quedan-abordar-puntos-donde-mas-friccion/202612210902212585664.html"
+        }
+      ]
+    },
     {
       "fecha": "2026-12-20",
       "titulo": "La investigación a Buxadé no frena la negociación PP-Vox; último Consejo de Ministros el lunes",

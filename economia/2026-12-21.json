@@ -1,0 +1,326 @@
+{
+  "fecha": "2026-12-21",
+  "numero": 27,
+  "minutos": 10,
+  "titular": "El IBEX 35 arranca la semana de Navidad al alza, Técnicas Reunidas vuelve al índice y la Lotería reparte mañana 2.870 millones.",
+  "entradilla": "Las noticias económicas del día, explicadas desde cero. Pulsa «Abrir» en cada una para la versión larga, con un glosario y lo que significa para tu bolsillo.",
+  "dato": {
+    "cifra": "328.000 €",
+    "frase": "Es lo que se lleva limpio quien gane un décimo del Gordo de la Lotería de Navidad, de los 400.000 euros del premio.",
+    "detalle": "Los primeros 40.000 euros están exentos y Hacienda se queda el 20% del resto, según elEconomista."
+  },
+  "noticias": [
+    {
+      "tema": "Divisas",
+      "titulo": "Euro-dólar: el euro empieza la semana en 1,0683, cerca de su mínimo del año",
+      "cifra": {
+        "valor": "1,0683",
+        "texto": "Dólares por euro esta mañana"
+      },
+      "resumen": "El euro cotizaba esta mañana en 1,0683 dólares, cerca de su nivel más bajo del último año, según Estrategias de Inversión. El dólar lleva ocho semanas seguidas ganando terreno.",
+      "porque": "El euro-dólar decide cuánto pagamos por lo que se compra en dólares, como el petróleo o la tecnología.",
+      "teAfecta": "Si vas a comprar algo en dólares o a viajar a Estados Unidos estas fiestas, te costará más que hace unos meses.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "La semana pasada. El euro cerró el viernes en 1,0666 dólares, su cierre semanal más bajo desde febrero de 2025, según InvestingLive.",
+          "Por qué. El dólar se ha fortalecido durante ocho semanas, y la subida de tipos del BCE del jueves no ha bastado para frenar la caída del euro.",
+          "El petróleo. El Brent bajaba esta mañana, hasta unos 87,9 dólares por barril, según Estrategias de Inversión.",
+          "Lo que viene. Semana corta en los mercados por las fiestas, con pocos datos económicos."
+        ],
+        "claves": [
+          "1,0683 dólares",
+          "Ocho semanas de subidas del dólar",
+          "Brent: ~87,9 $"
+        ],
+        "glosario": [
+          {
+            "termino": "Mínimo de 52 semanas",
+            "definicion": "El precio más bajo que ha marcado una cotización en el último año."
+          },
+          {
+            "termino": "Fortaleza del dólar",
+            "definicion": "Cuando el dólar sube frente a otras monedas: con un dólar se compran más euros, yenes o libras."
+          }
+        ],
+        "ahora": "Si el euro frena su caída antes de fin de año."
+      },
+      "fuentes": [
+        {
+          "nombre": "Estrategias de Inversión: la apertura del lunes",
+          "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/ibex-35-apertura-de-la-bolsa-hoy-21-diciembre-n-980599"
+        },
+        {
+          "nombre": "InvestingLive: el cierre semanal del euro",
+          "url": "https://investinglive.com/es/noticias/investinglive-panorama-de-noticias-del-mercado-de-las-americas-las-acciones-continuan-la-recuperacion-el-usd-sube/"
+        }
+      ]
+    },
+    {
+      "tema": "Bolsa española",
+      "titulo": "El IBEX 35 abre al alza; Enagás y Logista caen con fuerza",
+      "cifra": {
+        "valor": "19.061",
+        "texto": "Puntos del IBEX 35 en la apertura"
+      },
+      "resumen": "El IBEX 35 subía un 0,30% en la apertura, hasta 19.061 puntos, después de recuperar los 19.000 el viernes. En el año gana alrededor de un 9%, según Estrategias de Inversión.",
+      "porque": "El IBEX 35 resume cómo les va en bolsa a las 35 mayores empresas españolas.",
+      "teAfecta": "Si tienes un fondo indexado al IBEX 35 o un plan de pensiones con acciones españolas, el año va en positivo.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Los que suben. ArcelorMittal (+2,13%), Indra (+1,98%) y Acciona (+1,44%).",
+          "Los que bajan. Enagás (−6,64%), Logista (−3,72%) y Puig (−1,19%), según Estrategias de Inversión.",
+          "Europa. El DAX alemán subía un 0,4% y el Euro Stoxx 50, un 0,3%.",
+          "La semana. Por las fiestas, solo habrá tres sesiones completas, según Estrategias de Inversión."
+        ],
+        "claves": [
+          "+0,30% en la apertura",
+          "Enagás: −6,64%",
+          "+9% en el año"
+        ],
+        "glosario": [
+          {
+            "termino": "Apertura",
+            "definicion": "El inicio de la sesión en bolsa, a las 9:00 en Madrid."
+          },
+          {
+            "termino": "Sesión reducida",
+            "definicion": "Un día en que la bolsa cierra antes de lo habitual, como en Nochebuena o Nochevieja."
+          }
+        ],
+        "ahora": "El cierre de hoy."
+      },
+      "fuentes": [
+        {
+          "nombre": "Estrategias de Inversión: la apertura del lunes",
+          "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/ibex-35-apertura-de-la-bolsa-hoy-21-diciembre-n-980599"
+        },
+        {
+          "nombre": "Europa Press (vía The Objective): la apertura",
+          "url": "https://theobjective.com/economia/2026-12-21/ibex-apertura-19-036-puntos/"
+        },
+        {
+          "nombre": "El Español: la bolsa en directo",
+          "url": "https://www.elespanol.com/invertia/mercados/20261221/ibex-bolsa-directo-hoy-cotizaciones-noticias-tiempo-real/1003744501718_10.html"
+        }
+      ]
+    },
+    {
+      "tema": "Empresas",
+      "titulo": "Técnicas Reunidas vuelve al IBEX 35 siete años después",
+      "cifra": {
+        "valor": "7 años",
+        "texto": "Fuera del índice, desde junio de 2019"
+      },
+      "resumen": "Técnicas Reunidas, la ingeniería especializada en proyectos de petróleo y gas, entra hoy en el IBEX 35 en lugar de Acciona Energía, que será absorbida por su matriz, Acciona. Es el primer cambio en el índice en más de dos años.",
+      "porque": "Entrar en el IBEX 35 obliga a muchos fondos que replican el índice a comprar sus acciones.",
+      "teAfecta": "Si tienes un fondo indexado al IBEX 35, desde hoy incluye Técnicas Reunidas.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "El regreso. Técnicas Reunidas salió del índice en junio de 2019. Su cartera de proyectos supera los 14.100 millones de euros, según Estrategias de Inversión.",
+          "El último cambio. Fue en julio de 2024, cuando Puig sustituyó a Meliá.",
+          "Hoy. Sus acciones subían más de un 1% en los primeros minutos.",
+          "Por qué entra. Según los analistas, cumplía los requisitos de liquidez y tiene mucho capital flotante, es decir, muchas acciones que se compran y venden libremente."
+        ],
+        "claves": [
+          "Entra Técnicas Reunidas",
+          "Sale Acciona Energía",
+          "Primer cambio desde 2024"
+        ],
+        "glosario": [
+          {
+            "termino": "Fondo indexado",
+            "definicion": "Un fondo que copia la composición de un índice, como el IBEX 35, en lugar de elegir valores."
+          },
+          {
+            "termino": "Cartera de pedidos",
+            "definicion": "El valor de los proyectos que una empresa tiene contratados y aún no ha terminado."
+          }
+        ],
+        "ahora": "Cómo se comporta en sus primeras sesiones en el índice."
+      },
+      "fuentes": [
+        {
+          "nombre": "Estrategias de Inversión: la apertura del lunes",
+          "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/ibex-35-apertura-de-la-bolsa-hoy-21-diciembre-n-980599"
+        },
+        {
+          "nombre": "Estrategias de Inversión: primera entrada en dos años",
+          "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-cae-por-debajo-de-los-19000-puntos-n-977899?.tsrc=rss"
+        },
+        {
+          "nombre": "Bolsamanía: Técnicas Reunidas vuelve al IBEX 35",
+          "url": "https://www.bolsamania.com/noticias/cronica-ibex/el-ibex-y-europa-apuntan-a-leves-subidas-en-el-arranque-de-la-semana-de-navidad--24486588.html"
+        },
+        {
+          "nombre": "Estrategias de Inversión: la absorción de Acciona Energía",
+          "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-intenta-salvar-los-18800-antes-de-la-n-980203"
+        },
+        {
+          "nombre": "Finect: por qué era la favorita",
+          "url": "https://www.finect.com/usuario/eduardogarcia/articulos/revision-del-ibex-35-tecnicas-reunidas-se-postula-como-favorita-para-entrar-tras-dos-anos-sin-cambios"
+        },
+        {
+          "nombre": "Forbes: el capital flotante",
+          "url": "https://forbes.es/?p=952970"
+        }
+      ]
+    },
+    {
+      "tema": "Wall Street",
+      "titulo": "Wall Street, tras su primera semana de subidas en diciembre, apunta a más alzas",
+      "cifra": {
+        "valor": "7.301",
+        "texto": "Puntos del S&P 500 al cierre del viernes"
+      },
+      "resumen": "Los futuros de Wall Street apuntaban esta mañana a subidas de entre el 0,15% y el 0,65%, tras un viernes en el que el Dow Jones subió un 1,2% y el S&P 500, un 1,4%, según Estrategias de Inversión.",
+      "porque": "Wall Street marca el tono de los mercados de todo el mundo.",
+      "teAfecta": "Si tu fondo invierte en Estados Unidos, la semana pasada terminó en positivo.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "El viernes. Dow Jones, 49.574 puntos; S&P 500, 7.301, y Nasdaq, 24.888, según AP.",
+          "Asia. El Nikkei japonés subió un 1,5% y el Kospi surcoreano, un 2,7%. Shanghái apenas se movió.",
+          "China. Su banco central mantuvo el tipo de referencia en el 3% por vigésimo mes seguido, según EFE.",
+          "La semana. Wall Street cierra el viernes 25 por Navidad."
+        ],
+        "claves": [
+          "Futuros, al alza",
+          "S&P 500: 7.301",
+          "China mantiene el 3%"
+        ],
+        "glosario": [
+          {
+            "termino": "Futuros",
+            "definicion": "Contratos que permiten apostar por dónde estará un índice más adelante. Antes de la apertura, indican hacia dónde puede ir la bolsa."
+          },
+          {
+            "termino": "Kospi",
+            "definicion": "El principal índice de la bolsa de Corea del Sur."
+          }
+        ],
+        "ahora": "La apertura de Wall Street, a las 15:30, hora peninsular."
+      },
+      "fuentes": [
+        {
+          "nombre": "Estrategias de Inversión: la apertura del lunes",
+          "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/ibex-35-apertura-de-la-bolsa-hoy-21-diciembre-n-980599"
+        },
+        {
+          "nombre": "AP (vía La Nación): el cierre de Wall Street",
+          "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/"
+        },
+        {
+          "nombre": "EFE (vía Infobae): agenda internacional",
+          "url": "https://www.infobae.com/america/agencias/2026/12/21/lunes-21-de-diciembre-de-2026-0800-gmt/"
+        }
+      ]
+    },
+    {
+      "tema": "Lotería",
+      "titulo": "La Lotería de Navidad reparte mañana 2.870 millones: lo que se queda Hacienda",
+      "cifra": {
+        "valor": "4.100 M€",
+        "texto": "Emitidos en décimos este año"
+      },
+      "resumen": "El sorteo de mañana pone en juego 4.100 millones de euros en décimos y reparte 2.870 millones en premios, el 70%, según Loterías y Apuestas del Estado. Hacienda se queda el 20% de cada premio a partir de 40.000 euros.",
+      "porque": "Es el sorteo con más dinero del año en España.",
+      "teAfecta": "Si te toca el Gordo, de los 400.000 euros por décimo cobrarás 328.000. Los premios de hasta 40.000 euros por décimo no pagan impuestos.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Las cifras. 205 series, siete más que en 2025. Cada décimo cuesta 20 euros y cada serie reparte 14 millones de euros.",
+          "Los premios. El Gordo da 4 millones por serie, 400.000 euros por décimo. El segundo, 125.000 por décimo, y el tercero, 50.000.",
+          "Los impuestos. Los primeros 40.000 euros de cada décimo están exentos; del resto, Hacienda retiene el 20%, según elEconomista.",
+          "Para cobrar. Hay tres meses desde el día siguiente al sorteo. Si compartes décimo, deja el acuerdo por escrito antes del sorteo."
+        ],
+        "claves": [
+          "2.870 M€ en premios",
+          "Gordo: 328.000 € netos",
+          "Exentos: 40.000 €"
+        ],
+        "glosario": [
+          {
+            "termino": "Serie",
+            "definicion": "Cada una de las tiradas completas de números. Un mismo número se imprime una vez en cada serie."
+          },
+          {
+            "termino": "Retención",
+            "definicion": "La parte de un premio o de un sueldo que Hacienda se queda directamente antes de que lo cobres."
+          }
+        ],
+        "ahora": "El sorteo, mañana por la mañana."
+      },
+      "fuentes": [
+        {
+          "nombre": "Loterías y Apuestas del Estado: dossier del sorteo",
+          "url": "https://www.loteriasyapuestas.es/f/loterias/documentos/Loter%C3%ADa%20Nacional/Dossier%20de%20prensa/DOSSIER-NAVIDAD-2026.pdf"
+        },
+        {
+          "nombre": "elEconomista: cuánto se queda Hacienda",
+          "url": "https://www.eleconomista.es/seleccion-ee/noticias/14033593/12/26/cuanto-toca-por-decimo-premiado-con-el-gordo-en-la-loteria-de-navidad-2026-2.html"
+        },
+        {
+          "nombre": "Qué!: cómo comprobar y cobrar el décimo",
+          "url": "https://www.que.es/loteria-de-navidad/"
+        },
+        {
+          "nombre": "elEconomista: cómo evitar timos",
+          "url": "https://www.eleconomista.es/actualidad/noticias/14038303/12/26/loteria-de-navidad-2026-como-evitar-los-timos-y-que-hacer-si-caes.html"
+        }
+      ]
+    },
+    {
+      "tema": "Tecnología",
+      "titulo": "Estados Unidos aprieta el control de los chips de IA hacia China",
+      "cifra": {
+        "valor": "Unanimidad",
+        "texto": "Votación en el Senado de EE. UU."
+      },
+      "resumen": "El Senado de Estados Unidos aprobó por unanimidad el domingo nuevos controles a la exportación de chips de inteligencia artificial, tras la polémica por el presunto desvío de procesadores de Nvidia a China, según MercoPress. Ahora pasa a la Cámara de Representantes.",
+      "porque": "Los chips de IA son la pieza clave de la carrera tecnológica entre Estados Unidos y China.",
+      "teAfecta": "Las tensiones por los chips pueden mover las bolsas tecnológicas, presentes en muchos fondos de inversión.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "Qué se aprueba. El paquete incluye varias leyes, entre ellas una que crea un sistema para verificar dónde acaban los chips exportados y otra que da al Congreso más control sobre las ventas, según La Nación.",
+          "El origen. El escándalo estalló por la relación del entonces director ejecutivo de Nvidia con una presunta espía china, que derivó en sospechas de desvío de chips, según La Nación.",
+          "La respuesta de China. A principios de diciembre, Pekín advirtió de que tomaría «medidas de respuesta» si Estados Unidos seguía adelante, según EFE.",
+          "Lo que falta. La ley debe pasar por la Cámara de Representantes antes de llegar a Donald Trump."
+        ],
+        "claves": [
+          "Senado: unanimidad",
+          "Pasa a la Cámara",
+          "China advierte de respuesta"
+        ],
+        "glosario": [
+          {
+            "termino": "Control de exportaciones",
+            "definicion": "Normas que limitan qué productos se pueden vender a otros países, normalmente por motivos de seguridad."
+          },
+          {
+            "termino": "Semiconductor",
+            "definicion": "El material con el que se fabrican los chips. Por extensión, se llama así a los propios chips."
+          }
+        ],
+        "ahora": "La votación en la Cámara de Representantes."
+      },
+      "fuentes": [
+        {
+          "nombre": "MercoPress: el Senado aprueba los controles",
+          "url": "https://es.mercopress.com/2026/12/21"
+        },
+        {
+          "nombre": "La Nación (Costa Rica): las tres leyes",
+          "url": "https://www.nacion.com/economia/nvidia-hace-endurecer-el-tono-del-congreso-de/PE5BSDFMFZA2TO4EGIUP7JCO4M/story/"
+        },
+        {
+          "nombre": "EFE (vía Tu Nota): China advierte de represalias",
+          "url": "https://www.tunota.com/mundo/china-advierte-represalias-ee-uu-impone-nuevas-restricciones-chips-modelos-ia-2026-12-10"
+        }
+      ]
+    }
+  ]
+}
