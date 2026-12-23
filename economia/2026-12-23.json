@@ -1,0 +1,337 @@
+{
+  "fecha": "2026-12-23",
+  "numero": 28,
+  "minutos": 10,
+  "titular": "El IBEX 35 sube mientras Wall Street cae por los chips; la economía creció un 0,7% en verano",
+  "entradilla": "Las noticias económicas del día, explicadas desde cero. Pulsa «Abrir» en cada una para la versión larga, con un glosario y lo que significa para tu bolsillo.",
+  "dato": {
+    "cifra": "808 millones",
+    "frase": "Euros del Gordo que se quedan en Aranda de Duero (Burgos).",
+    "detalle": "Allí se vendieron 202 de las 205 series del 11.076, según elDiario.es."
+  },
+  "noticias": [
+    {
+      "tema": "Divisas",
+      "titulo": "El euro sigue débil frente al dólar, cerca de mínimos de 21 meses",
+      "cifra": {
+        "valor": "1,0672",
+        "texto": "Dólares por euro esta mañana"
+      },
+      "resumen": "El euro cotizaba esta mañana a unos 1,067 dólares, un 0,26% menos que en la sesión anterior, según Trading Economics. Lleva semanas cayendo y está cerca de sus niveles más bajos en 21 meses.",
+      "porque": "Un euro débil encarece lo que compramos en dólares, como el petróleo o los viajes a EE. UU.",
+      "teAfecta": "Si vas a viajar a EE. UU. o compras en webs que cobran en dólares, te sale algo más caro que hace un mes.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "La tendencia. El euro ha caído nueve semanas seguidas desde que estaba por encima de 1,125 dólares el 10 de noviembre, según FinScans.",
+          "En un año. El euro vale un 9,42% menos frente al dólar que hace doce meses, según Trading Economics.",
+          "Hoy. Los inversores esperan datos de crecimiento e inflación de EE. UU., que pueden mover el dólar."
+        ],
+        "claves": [
+          "1,0672 dólares",
+          "−0,26% en el día",
+          "Mínimos de 21 meses"
+        ],
+        "glosario": [
+          {
+            "termino": "Tipo de cambio",
+            "definicion": "Cuántas unidades de una moneda hay que dar por una de otra. Aquí, cuántos dólares vale un euro."
+          },
+          {
+            "termino": "Moneda refugio",
+            "definicion": "La que los inversores compran cuando hay incertidumbre, como el dólar."
+          }
+        ],
+        "ahora": "Los datos de inflación de EE. UU."
+      },
+      "fuentes": [
+        {
+          "nombre": "Trading Economics (en inglés): EUR/USD",
+          "url": "https://tradingeconomics.com/euro-area/currency"
+        },
+        {
+          "nombre": "FinScans: el euro, en mínimos de 21 meses",
+          "url": "https://finscans.com/es/news/2026/12/23/el-eurusd-cotiza-cerca-de-10700-mientras-el-dolar-mantiene"
+        },
+        {
+          "nombre": "Kosovarja: el cambio de referencia del BCE",
+          "url": "https://www.kosovarja-ks.com/es/tipo-cambio-23-diciembre-2026/"
+        },
+        {
+          "nombre": "FXEmpire: el dólar, antes del PCE",
+          "url": "https://www.fxempire.es/forecasts/article/prevision-del-dolar-estadounidense-el-dxy-mantiene-los-10609-antes-del-pce-mientras-caen-el-eur-usd-y-el-gbp-usd-306549"
+        }
+      ]
+    },
+    {
+      "tema": "Bolsa",
+      "titulo": "El IBEX 35 sube un 0,84% y recupera los 19.300 puntos",
+      "cifra": {
+        "valor": "19.300,1",
+        "texto": "Puntos al cierre del martes"
+      },
+      "resumen": "El IBEX 35 subió ayer un 0,84%, hasta los 19.300,1 puntos, y encadenó cuatro sesiones al alza. Fue la mejor de las grandes bolsas europeas, por delante de Alemania e Italia.",
+      "porque": "El IBEX 35 resume cómo van las 35 mayores empresas de la bolsa española.",
+      "teAfecta": "Si tienes un fondo o un plan de pensiones con acciones españolas, ha ganado valor esta semana.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "La sesión. Abrió en 19.287,1 puntos, llegó a un máximo de 19.376,5 y a un mínimo de 19.178,1, según El Periódico de Ceuta.",
+          "Los que más subieron. Rovi (+3,17%), Logista (+2,66%) y Telefónica (+2,41%).",
+          "El año. El índice gana un 11,51% en 2026, según Investing.com, aunque sigue lejos de su máximo histórico.",
+          "Hoy. Es la última sesión completa de la semana: mañana, día 24, la bolsa cierra antes."
+        ],
+        "claves": [
+          "+0,84%",
+          "Cuatro subidas seguidas",
+          "Rovi, la que más sube"
+        ],
+        "glosario": [
+          {
+            "termino": "Índice bursátil",
+            "definicion": "Una cifra que resume cómo evolucionan los precios de un grupo de acciones."
+          },
+          {
+            "termino": "Sesión",
+            "definicion": "Cada día de negociación en la bolsa, de la apertura al cierre."
+          }
+        ],
+        "ahora": "La sesión corta de mañana."
+      },
+      "fuentes": [
+        {
+          "nombre": "Cantabria Económica: el IBEX 35 firma los 19.300",
+          "url": "https://www.cantabriaeconomica.com/la-economia-hoy/el-ibex-35-sube-un-084-al-cierre-y-firma-los-19-300-puntos/"
+        },
+        {
+          "nombre": "El Periódico de Ceuta: apertura, máximo y mínimo",
+          "url": "https://www.elperiodicodeceuta.es/cierre-ibex-35-22-de-diciembre-de-2026/"
+        },
+        {
+          "nombre": "Herqles: el IBEX 35 se desmarca",
+          "url": "https://herqles.com/2026/12/22/analisis-mercados-22-de-diciembre-de-2026/"
+        },
+        {
+          "nombre": "Investing.com: el IBEX 35 en 2026",
+          "url": "https://es.investing.com/news/stock-market-news/la-bolsa-hoy-ibex-35-euro-dolar-pce-ia-y-liquidez-navidena-3973325"
+        }
+      ]
+    },
+    {
+      "tema": "Wall Street",
+      "titulo": "Wall Street corta su racha alcista por la ley de chips",
+      "cifra": {
+        "valor": "−1,08%",
+        "texto": "Caída del Nasdaq"
+      },
+      "resumen": "Las bolsas de EE. UU. cayeron ayer tras cuatro días de subidas. El Nasdaq perdió un 1,08%; el S&P 500, un 0,42%, y el Dow Jones quedó casi plano. Nvidia cayó un 4,6%.",
+      "porque": "Lo que pasa en Wall Street suele marcar el tono de las bolsas del resto del mundo.",
+      "teAfecta": "Si inviertes en fondos indexados globales o tecnológicos, ayer perdieron algo de valor.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Los cierres. El Dow Jones terminó en 49.781,23 puntos; el S&P 500, en 7.318,07, y el Nasdaq, en 24.745,98, según El Boletín.",
+          "Por qué. El Congreso aprobó vetar la venta a China de los chips más avanzados, y la agencia S&P rebajó la nota de Nvidia, según CNBC.",
+          "Otras tecnológicas. Lam Research perdió un 5,78% y Micron, un 3,26%, según El Imparcial."
+        ],
+        "claves": [
+          "Nasdaq: −1,08%",
+          "S&P 500: −0,42%",
+          "Nvidia: −4,6%"
+        ],
+        "glosario": [
+          {
+            "termino": "Nasdaq",
+            "definicion": "Índice de la bolsa de EE. UU. con mucho peso de empresas tecnológicas."
+          },
+          {
+            "termino": "Calificación crediticia",
+            "definicion": "La nota que da una agencia a una empresa según su capacidad de devolver sus deudas."
+          }
+        ],
+        "ahora": "Si Trump firma la ley de chips."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Boletín: el cierre de Wall Street",
+          "url": "https://www.elboletin.com/wall-street-rompe-su-racha-alcista-con-el-desplome-de-los-chips-y-el-petroleo-roza-los-94-dolares/"
+        },
+        {
+          "nombre": "CNBC (en inglés): el cierre de Wall Street",
+          "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+        },
+        {
+          "nombre": "El Imparcial: los chips, a la baja",
+          "url": "https://elimparcial.com/mundo/2026/12/22/wall-street-cierra-con-perdidas-por-la-incertidumbre-sobre-las-exportaciones-de-chips-de-ia"
+        },
+        {
+          "nombre": "Capital: qué incluye la ley de chips",
+          "url": "https://capital.es/actualidad/el-congreso-de-eeuu-aprueba-controles-a-los-chips-avanzados-destinados-a-china/243997"
+        }
+      ]
+    },
+    {
+      "tema": "Crecimiento",
+      "titulo": "El PIB creció un 0,7% en el tercer trimestre, una décima más de lo calculado",
+      "cifra": {
+        "valor": "0,7%",
+        "texto": "Crecimiento del PIB de julio a septiembre"
+      },
+      "resumen": "El INE revisó al alza el crecimiento de la economía española en el verano: un 0,7% en el trimestre y un 2,7% en un año. En octubre había calculado un 0,6%.",
+      "porque": "El PIB es la medida de todo lo que produce un país: si crece, suele haber más empleo e ingresos.",
+      "teAfecta": "Una economía que crece facilita encontrar trabajo, aunque la inversión empieza a frenarse.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Qué empujó. La aceleración del gasto público, según Europa Press. La demanda interna aportó seis décimas, y el sector exterior, una.",
+          "La señal de alerta. La inversión creció un 0,7%, menos que antes, según El Español.",
+          "Con inflación. Sin descontar la subida de precios, el PIB creció un 6,1% en un año."
+        ],
+        "claves": [
+          "+0,7% trimestral",
+          "+2,7% anual",
+          "Revisión al alza"
+        ],
+        "glosario": [
+          {
+            "termino": "PIB",
+            "definicion": "Producto interior bruto: el valor de todo lo que produce un país en un periodo."
+          },
+          {
+            "termino": "Demanda interna",
+            "definicion": "Lo que gastan en el propio país los hogares, las empresas y el Estado."
+          },
+          {
+            "termino": "Términos nominales",
+            "definicion": "Cifras sin descontar la inflación."
+          }
+        ],
+        "ahora": "El dato del cuarto trimestre, a finales de enero."
+      },
+      "fuentes": [
+        {
+          "nombre": "Europa Press (vía Infobae): el PIB creció un 0,7%",
+          "url": "https://www.infobae.com/america/agencias/2026/12/23/el-pib-crecio-un-07-en-verano-una-decima-mas-de-lo-esperado-tras-acelerarse-el-gasto-publico/"
+        },
+        {
+          "nombre": "Vozpópuli: el INE eleva el dato",
+          "url": "https://www.vozpopuli.com/economia/macroeconomia/el-ine-eleva-una-decima-el-crecimiento-del-pib-del-tercer-trimestre-hasta-el-07.html"
+        },
+        {
+          "nombre": "El Español: primeros síntomas de desaceleración",
+          "url": "https://www.elespanol.com/invertia/economia/macroeconomia/20261223/ine-confirma-pib-crecio-tercer-trimestre-pese-primeros-sintomas-desaceleracion/1003744504935_0.html"
+        },
+        {
+          "nombre": "INE: el avance de octubre",
+          "url": "https://www.ine.es/dyngs/Prensa/avCNTR3T26.htm"
+        }
+      ]
+    },
+    {
+      "tema": "Pensiones",
+      "titulo": "Las pensiones subirán un 3,5% desde enero",
+      "cifra": {
+        "valor": "3,5%",
+        "texto": "Subida general de las pensiones en 2027"
+      },
+      "resumen": "El Gobierno en funciones aprobó por real decreto-ley que las pensiones contributivas suban un 3,5% en 2027. Las mínimas subirán entre un 8,8% y un 14,2%, y el Ingreso Mínimo Vital, un 14,1%.",
+      "porque": "Es la subida que mantiene el poder de compra de casi 13 millones de pensiones y prestaciones.",
+      "teAfecta": "Si alguien de tu familia cobra una pensión, la verá más alta en la nómina de enero: unos 35 euros más al mes por cada 1.000.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "De dónde sale el 3,5%. Es la inflación media entre diciembre de 2025 y noviembre de 2026.",
+          "Cuánto es. De media, unos 774 euros más al año por pensión de jubilación, según Vozpópuli.",
+          "Cuándo. Se aplicará desde el 1 de enero, según el Ministerio de Inclusión."
+        ],
+        "claves": [
+          "Contributivas: +3,5%",
+          "Mínimas: hasta +14,2%",
+          "Desde el 1 de enero"
+        ],
+        "glosario": [
+          {
+            "termino": "Revalorización",
+            "definicion": "Subida anual de las pensiones para que no pierdan poder de compra."
+          },
+          {
+            "termino": "Pensión contributiva",
+            "definicion": "La que se cobra por haber cotizado a la Seguridad Social mientras se trabajaba."
+          },
+          {
+            "termino": "Real decreto-ley",
+            "definicion": "Norma con rango de ley que aprueba el Gobierno por urgencia y que el Parlamento debe convalidar."
+          }
+        ],
+        "ahora": "La primera nómina con la subida, en enero."
+      },
+      "fuentes": [
+        {
+          "nombre": "Ministerio de Inclusión: 13 millones de pensiones",
+          "url": "https://www.inclusion.gob.es/w/aprobada-la-revalorizacion-de-casi-13-millones-de-pensiones-y-prestaciones-en-2027%C2%A0"
+        },
+        {
+          "nombre": "Público: la subida de las pensiones",
+          "url": "https://www.publico.es/economia/gobierno-aprueba-subida-3-5-pensiones-2027.html"
+        },
+        {
+          "nombre": "Vozpópuli: 774 euros más al año",
+          "url": "https://www.vozpopuli.com/economia/empleo/el-consejo-de-ministros-aprueba-la-subida-de-las-pensiones-creceran-un-35-en-2027.html"
+        }
+      ]
+    },
+    {
+      "tema": "Lotería",
+      "titulo": "La Lotería de Navidad reparte 2.870 millones, y Hacienda se lleva su parte",
+      "cifra": {
+        "valor": "72.000 €",
+        "texto": "Impuesto por cada décimo del Gordo"
+      },
+      "resumen": "El sorteo de Navidad repartió 2.870 millones de euros en premios, 98 millones más que el año pasado. El Gordo, el 11.076, paga 400.000 euros por décimo, pero Hacienda se queda una parte.",
+      "porque": "Muchos premios pagan impuestos, y conviene saber cuánto llega de verdad al bolsillo.",
+      "teAfecta": "Si te ha tocado más de 40.000 euros en un décimo, Hacienda te retendrá un 20% de lo que pase de esa cifra.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "La cuenta del Gordo. 400.000 euros menos 40.000 exentos: quedan 360.000, de los que el 20% (72.000 euros) va a Hacienda. Se cobran limpios 328.000 euros.",
+          "Dónde. En Aranda de Duero se vendieron 202 de las 205 series, según elDiario.es: 808 millones para una sola localidad.",
+          "Premios pequeños. Los premios de hasta 40.000 euros por décimo no pagan impuestos."
+        ],
+        "claves": [
+          "2.870 millones repartidos",
+          "Exentos: hasta 40.000 €",
+          "Retención: 20%"
+        ],
+        "glosario": [
+          {
+            "termino": "Décimo",
+            "definicion": "Cada una de las diez partes en que se divide un billete de lotería."
+          },
+          {
+            "termino": "Serie",
+            "definicion": "Cada una de las copias completas de un mismo número que se ponen a la venta."
+          },
+          {
+            "termino": "Retención",
+            "definicion": "Parte de un pago que se queda Hacienda directamente, por adelantado."
+          }
+        ],
+        "ahora": "El Sorteo del Niño, el 6 de enero."
+      },
+      "fuentes": [
+        {
+          "nombre": "elDiario.es: el Gordo, en Aranda de Duero",
+          "url": "https://www.eldiario.es/loteria-de-navidad/gordo-loteria-navidad-2026-11-076_1_13740698.html"
+        },
+        {
+          "nombre": "Euronews: dónde se vendió el Gordo",
+          "url": "https://es.euronews.com/2026/12/22/la-loteria-de-navidad-2026-en-espana-segundo-premio-el-41078"
+        },
+        {
+          "nombre": "Gestión: 400.000 euros por décimo",
+          "url": "https://gestion.pe/mix/respuestas/el-gordo-de-la-loteria-de-navidad-2026-en-directo-como-comprobar-numeros-premiados-del-sorteo-y-donde-ha-caido-video-nnda-nnrt-noticia/"
+        }
+      ]
+    }
+  ]
+}

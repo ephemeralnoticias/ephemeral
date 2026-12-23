@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-23",
   "votacion": "2026-11-29T09:00:00+01:00",
   "porque": {
     "titulo": "Por qué votamos ahora",
@@ -866,6 +866,31 @@
     }
   },
   "diario": [
+    {
+      "fecha": "2026-12-23",
+      "titulo": "Se constituyen las Cortes con el primer pacto PP-Vox para las Mesas",
+      "partidos": [
+        "pp",
+        "vox",
+        "psoe",
+        "erc"
+      ],
+      "texto": "El Congreso y el Senado se constituyen el 23 de diciembre. Por el pacto PP-Vox, el PP propone a Cayetana Álvarez de Toledo para presidir el Congreso y a Pedro Rollán para el Senado, y Vox entra en las Mesas. El PSOE y sus socios concentran sus votos para asegurarse puestos. El PP quiere la investidura de Feijóo después de Reyes.",
+      "fuentes": [
+        {
+          "nombre": "El Diario de Madrid: cómo se constituyen las Cortes",
+          "url": "https://www.eldiariodemadrid.es/politica/constitucion-cortes-23-diciembre-2026-pp-vox-alvarez-toledo-rollan/20261223083043150128.html"
+        },
+        {
+          "nombre": "El Constitucional: el pacto PP-Vox y la alianza de la izquierda",
+          "url": "https://www.elconstitucional.es/es/nacional/congreso-iniciara-manana-nueva-legislatura-con-pacto-entre-pp-vox-alianza-izquierdas-como-protagonistas_12779_102.html"
+        },
+        {
+          "nombre": "Moncloa.com: el reparto de las Mesas",
+          "url": "https://www.moncloa.com/2026/12/21/acuerdo-pp-vox-cortes-3491416/"
+        }
+      ]
+    },
     {
       "fecha": "2026-12-21",
       "titulo": "Último Consejo de Ministros con el indulto a García Ortiz; PP y Vox apuran las Mesas",

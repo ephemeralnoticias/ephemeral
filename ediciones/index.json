@@ -1,6 +1,19 @@
 {
   "ediciones": [
     {
+      "fecha": "2026-12-23",
+      "numero": 36,
+      "resumen": "Nuevas Cortes, el Gordo en Aranda, Starship, PIB, ley de chips y tregua en Ucrania",
+      "secciones": [
+        "espana",
+        "economia",
+        "internacional",
+        "sociedad",
+        "ciencia",
+        "deportes"
+      ]
+    },
+    {
       "fecha": "2026-12-21",
       "numero": 35,
       "resumen": "Indulto a García Ortiz, Mesas de las Cortes, Lotería de Navidad, Ormuz y Starship",

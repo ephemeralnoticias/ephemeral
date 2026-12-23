@@ -1,0 +1,437 @@
+{
+  "fecha": "2026-12-23",
+  "numero": 36,
+  "minutos": 6,
+  "titular": "Arrancan las nuevas Cortes con el primer pacto PP-Vox. El Gordo, el 11.076, deja 808 millones en Aranda de Duero.",
+  "entradilla": "Hoy, las nuevas Cortes y lo más importante de ayer: el Gordo de Navidad y la doble captura de Starship. Además, la economía creció más de lo previsto, la ley de chips de EE. UU. hunde a Nvidia, empieza la tregua de Navidad en Ucrania, la ONU tendrá una secretaria general interina, arranca la operación salida, Kenia vence al ébola y Cristiano juega una final.",
+  "dato": {
+    "seccion": "sociedad",
+    "cifra": "808 millones",
+    "frase": "Son los euros del Gordo que se han quedado en Aranda de Duero (Burgos), donde se vendieron 202 de las 205 series del 11.076.",
+    "detalle": "El resto de series se vendieron en Cádiz, Málaga y Plasencia (Cáceres), según elDiario.es."
+  },
+  "audio": {
+    "url": "/assets/audio/2026-12-23.mp3",
+    "duracion": "5:17"
+  },
+  "noticias": [
+    {
+      "seccion": "espana",
+      "titulo": "Arrancan las nuevas Cortes con el primer pacto PP-Vox y Álvarez de Toledo para presidir el Congreso",
+      "partidos": [
+        "pp",
+        "vox",
+        "psoe",
+        "erc"
+      ],
+      "resumen": "El Congreso y el Senado salidos de las elecciones del 29 de noviembre se constituyen hoy. El PP y Vox han pactado que el PP presida las dos cámaras: Cayetana Álvarez de Toledo, el Congreso, y Pedro Rollán, el Senado. Vox entra en las Mesas.",
+      "porque": "Es el primer acuerdo institucional entre el PP y Vox y el paso previo a la investidura del próximo presidente del Gobierno.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El Congreso. Para salir elegida en primera votación, Álvarez de Toledo necesita 176 votos. El PP, Vox y UPN suman 186, según El Constitucional. Vox tendría una vicepresidencia y una secretaría de la Mesa, según Moncloa.com.",
+          "El Senado. El PP propone a Pedro Rollán para presidirlo. La Mesa de Edad, que dirige la sesión hasta elegir presidente, la encabeza Alberto Asarta (Vox) en el Congreso.",
+          "La izquierda. El PSOE y sus socios se han coordinado para concentrar sus votos y asegurarse puestos en las Mesas, con candidatos del PSOE y de ERC en el Congreso, según El Diario de Madrid.",
+          "Lo que viene. El PP quiere que la investidura de Alberto Núñez Feijóo sea después de Reyes. Vox ha garantizado sus votos, pero los dos partidos siguen negociando el programa y si Vox entra en el Gobierno."
+        ],
+        "claves": [
+          "Congreso: 176 votos para ganar",
+          "PP, Vox y UPN: 186",
+          "Investidura, tras Reyes"
+        ],
+        "ahora": "La votación de las Mesas de las dos cámaras."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Diario de Madrid: cómo se constituyen las Cortes",
+          "url": "https://www.eldiariodemadrid.es/politica/constitucion-cortes-23-diciembre-2026-pp-vox-alvarez-toledo-rollan/20261223083043150128.html"
+        },
+        {
+          "nombre": "El Constitucional: el pacto PP-Vox y la alianza de la izquierda",
+          "url": "https://www.elconstitucional.es/es/nacional/congreso-iniciara-manana-nueva-legislatura-con-pacto-entre-pp-vox-alianza-izquierdas-como-protagonistas_12779_102.html"
+        },
+        {
+          "nombre": "Moncloa.com: el reparto de las Mesas",
+          "url": "https://www.moncloa.com/2026/12/21/acuerdo-pp-vox-cortes-3491416/"
+        },
+        {
+          "nombre": "Estrella Digital: cómo se elige a la presidenta",
+          "url": "https://estrelladigital.es/espana/congreso-se-constituye-alvarez-de-toledo-mesa-juramento-aforamiento-diputados/20261223103000455574.html"
+        },
+        {
+          "nombre": "ElNacional.cat: la postura de Vox",
+          "url": "https://www.elnacional.cat/es/politica/pp-cierra-acuerdo-vox-presidira-congreso-senado_1743453_102.html"
+        },
+        {
+          "nombre": "EFE (vía Infobae): temas del día",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/22/temas-del-dia-de-efe-espana-del-miercoles-23-de-diciembre-de-2026/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-23-tribuna.svg"
+    },
+    {
+      "seccion": "sociedad",
+      "titulo": "El Gordo, el 11.076, deja 808 millones en Aranda de Duero",
+      "partidos": [],
+      "resumen": "El 11.076 fue el Gordo de la Lotería de Navidad, con 400.000 euros por décimo. Se vendió casi entero en Aranda de Duero (Burgos), donde estaban 202 de las 205 series. El resto, en Cádiz, Málaga y Plasencia.",
+      "porque": "Es el premio más esperado del año, y esta vez se ha concentrado casi entero en una sola localidad.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El sorteo. El Gordo salió hacia las 11:25 en el Teatro Real de Madrid, según elDiario.es. El segundo premio fue para el 41.078, según Euronews.",
+          "El dinero. El sorteo repartió 2.870 millones de euros, 98 millones más que el año pasado.",
+          "Para cobrar. Los primeros 40.000 euros de cada décimo están exentos de impuestos y Hacienda se queda un 20% del resto: el Gordo deja 328.000 euros limpios por décimo.",
+          "Si te ha tocado. Hay tres meses para cobrar el premio. Comprueba tu décimo en la web oficial de Loterías y Apuestas del Estado."
+        ],
+        "claves": [
+          "Gordo: 11.076",
+          "202 series en Aranda",
+          "400.000 € por décimo"
+        ],
+        "ahora": "El Sorteo del Niño, el 6 de enero."
+      },
+      "fuentes": [
+        {
+          "nombre": "elDiario.es: el Gordo, en Aranda de Duero",
+          "url": "https://www.eldiario.es/loteria-de-navidad/gordo-loteria-navidad-2026-11-076_1_13740698.html"
+        },
+        {
+          "nombre": "Euronews: dónde se vendió el Gordo",
+          "url": "https://es.euronews.com/2026/12/22/la-loteria-de-navidad-2026-en-espana-segundo-premio-el-41078"
+        },
+        {
+          "nombre": "Vozpópuli: el sorteo, en directo",
+          "url": "https://www.vozpopuli.com/loterias/loteria-navidad/loteria-de-navidad-2026-en-directo-comprobar-decimos-numeros-premiados-el-gordo-pedrea-terminaciones-y-lista-de-premios.html"
+        },
+        {
+          "nombre": "Gestión: 400.000 euros por décimo",
+          "url": "https://gestion.pe/mix/respuestas/el-gordo-de-la-loteria-de-navidad-2026-en-directo-como-comprobar-numeros-premiados-del-sorteo-y-donde-ha-caido-video-nnda-nnrt-noticia/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-23-bolas.svg"
+    },
+    {
+      "seccion": "ciencia",
+      "titulo": "SpaceX atrapa por primera vez el cohete Starship entero",
+      "partidos": [],
+      "resumen": "SpaceX atrapó ayer con los brazos de su torre en Texas la nave de Starship, después de casi un día en órbita. El lunes ya había atrapado el propulsor. Es la primera vez que recupera las dos partes del cohete en el mismo vuelo.",
+      "porque": "Reutilizar el cohete entero puede abaratar mucho los viajes al espacio.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El lunes. El vuelo 16 despegó por la noche, hora española, y unos 6,5 minutos después la torre atrapó el propulsor Super Heavy. Era la cuarta vez que lo lograba, según Astro Vanguardia.",
+          "En órbita. La nave subió a unos 275 kilómetros y soltó 24 satélites Starlink.",
+          "El martes. La nave encendió su motor para volver, atravesó la atmósfera y la torre la atrapó hacia las 20:46, hora peninsular.",
+          "Lo que viene. Elon Musk dijo que las dos partes volverán a volar. SpaceX prepara además sus primeros lanzamientos de Starship desde Florida a principios de 2027."
+        ],
+        "claves": [
+          "Doble captura, por primera vez",
+          "24 satélites en órbita",
+          "Cuarta captura del propulsor"
+        ],
+        "ahora": "El primer lanzamiento desde Florida, en 2027."
+      },
+      "fuentes": [
+        {
+          "nombre": "Astro Vanguardia: la doble captura",
+          "url": "https://astrovanguardia.com.ar/lanzamientos/starship-vuelo-16-atrapan-al-propulsor-y-a-la-nave-en-una-misma-mision/"
+        },
+        {
+          "nombre": "La Unión: la maniobra histórica",
+          "url": "https://www.launion.digital/mundo/spacex-lanzo-exito-starship-16-atrapo-propulsor-ahora-va-una-maniobra-historica-n248422"
+        },
+        {
+          "nombre": "El Planeta: la captura del propulsor",
+          "url": "https://elplaneta.com/2026/12/22/ciencia/starship-vuelo-16-propulsor-atrapado-nave-captura-martes/"
+        },
+        {
+          "nombre": "Espacio Tech: los 24 satélites",
+          "url": "https://www.espaciotech.net/2026/12/22/vuelo-16-spacex-recupero-el-super-heavy-desplego-24-satelites-y-esta-a-punto-de-completar-la-mision-mas-ambiciosa-de-starship"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-23-torre.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "La economía española creció un 0,7% en verano, más de lo que se pensaba",
+      "partidos": [],
+      "resumen": "El INE ha revisado al alza el crecimiento del PIB del tercer trimestre: fue del 0,7%, una décima más de lo que calculó en octubre. En un año, la economía crece un 2,7%.",
+      "porque": "El PIB mide cuánto produce el país, y es la principal señal de cómo va la economía.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Qué cambia. En octubre, el INE había estimado un 0,6%. La revisión se explica sobre todo por la aceleración del gasto público, según Europa Press.",
+          "Quién tira. La demanda interna aportó seis décimas al crecimiento, y el sector exterior, una.",
+          "Lo que preocupa. La inversión moderó su crecimiento hasta el 0,7%. El Español habla de primeros síntomas de desaceleración.",
+          "Los precios. A precios corrientes, el PIB creció un 6,1% en un año: parte del aumento se debe a la inflación."
+        ],
+        "claves": [
+          "PIB: +0,7% trimestral",
+          "+2,7% anual",
+          "Revisado una décima al alza"
+        ],
+        "ahora": "El dato del cuarto trimestre, a finales de enero."
+      },
+      "fuentes": [
+        {
+          "nombre": "Europa Press (vía Infobae): el PIB creció un 0,7%",
+          "url": "https://www.infobae.com/america/agencias/2026/12/23/el-pib-crecio-un-07-en-verano-una-decima-mas-de-lo-esperado-tras-acelerarse-el-gasto-publico/"
+        },
+        {
+          "nombre": "Vozpópuli: el INE eleva el dato",
+          "url": "https://www.vozpopuli.com/economia/macroeconomia/el-ine-eleva-una-decima-el-crecimiento-del-pib-del-tercer-trimestre-hasta-el-07.html"
+        },
+        {
+          "nombre": "El Español: primeros síntomas de desaceleración",
+          "url": "https://www.elespanol.com/invertia/economia/macroeconomia/20261223/ine-confirma-pib-crecio-tercer-trimestre-pese-primeros-sintomas-desaceleracion/1003744504935_0.html"
+        },
+        {
+          "nombre": "INE: el avance de octubre",
+          "url": "https://www.ine.es/dyngs/Prensa/avCNTR3T26.htm"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-23-barras.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "EE. UU. aprueba vetar los chips más avanzados a China y Nvidia se hunde",
+      "partidos": [],
+      "resumen": "El Congreso de EE. UU. aprobó por unanimidad una ley que prohíbe vender a China los chips de inteligencia artificial más avanzados. Nvidia cayó un 4% en bolsa y arrastró a Wall Street. Falta la firma de Donald Trump, que ha advertido de que puede hundir la bolsa.",
+      "porque": "Los chips son la pieza clave de la carrera por la inteligencia artificial entre EE. UU. y China.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "La ley. Los chips Blackwell de Nvidia no podrán venderse a empresas en China, y otros solo con licencia. Además, habrá que verificar dónde acaba cada chip exportado, según Moncloa.com. La Cámara la aprobó por 331 votos a 0.",
+          "La bolsa. El Nasdaq cayó un 1,08% y el S&P 500, un 0,42%. La agencia S&P rebajó además la nota de Nvidia por posibles violaciones de los controles, según CNBC.",
+          "China. La asociación china de la industria de semiconductores pidió a su Gobierno represalias, según EFE.",
+          "En España. El IBEX 35 fue por libre y subió un 0,84%, hasta 19.300 puntos, según Herqles."
+        ],
+        "claves": [
+          "331 votos a 0",
+          "Nvidia: −4%",
+          "Falta la firma de Trump"
+        ],
+        "ahora": "Si Trump firma la ley."
+      },
+      "fuentes": [
+        {
+          "nombre": "Capital: qué incluye la ley de chips",
+          "url": "https://capital.es/actualidad/el-congreso-de-eeuu-aprueba-controles-a-los-chips-avanzados-destinados-a-china/243997"
+        },
+        {
+          "nombre": "Moncloa.com: Trump y la bolsa",
+          "url": "https://www.moncloa.com/2026/12/23/trump-control-exportaciones-chips-bolsa-3492345"
+        },
+        {
+          "nombre": "CNBC (en inglés): el cierre de Wall Street",
+          "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+        },
+        {
+          "nombre": "EFE (vía Yahoo): la patronal china pide represalias",
+          "url": "https://es-us.noticias.yahoo.com/noticias-23-diciembre-2026-ma%C3%B1ana-060041838.html"
+        },
+        {
+          "nombre": "Herqles: el IBEX 35 se desmarca",
+          "url": "https://herqles.com/2026/12/22/analisis-mercados-22-de-diciembre-de-2026/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-23-chip.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "Empieza esta noche la tregua de Navidad entre Rusia y Ucrania",
+      "partidos": [],
+      "resumen": "El alto el fuego de Navidad entre Rusia y Ucrania empieza esta noche, a las 22:01 hora peninsular (00:01 en Moscú), y durará 48 horas. Es la primera de las tres treguas anunciadas para las fiestas.",
+      "porque": "Es la primera pausa pactada en los combates en mucho tiempo, aunque los ataques han seguido hasta el último momento.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Las fechas. Navidad: del 24 al 26 de diciembre. Año Nuevo: del 31 de diciembre al 2 de enero. Navidad ortodoxa: del 6 al 8 de enero, según Agencia Fe.",
+          "Quién la pidió. Rusia anunció las treguas después de una petición de Donald Trump.",
+          "Hasta el último momento. Ataques rusos mataron ayer a seis personas en Zaporiyia, en el sureste de Ucrania, según Infobae.",
+          "Ucrania. Usó con éxito por primera vez un misil balístico de fabricación propia, según EFE."
+        ],
+        "claves": [
+          "Hoy, 22:01 (hora española)",
+          "48 horas",
+          "Tres treguas en total"
+        ],
+        "ahora": "Si se respeta la tregua."
+      },
+      "fuentes": [
+        {
+          "nombre": "Infobae: Zaporiyia, a un día de la tregua",
+          "url": "https://www.infobae.com/america/mundo/2026/12/22/rusia-bombardea-una-ciudad-del-sureste-de-ucrania-y-mata-a-seis-personas-a-un-dia-de-la-tregua-navidena/"
+        },
+        {
+          "nombre": "Agencia Fe: las tres treguas",
+          "url": "https://www.agenciafe.com/nota/405069-Rusia-anuncio-una-tregua-con-Ucrania-por-las-fiestas-de-fin-de-ao"
+        },
+        {
+          "nombre": "Herqles: la tregua, confirmada",
+          "url": "https://herqles.com/2026/12/15/tregua-navidad-rusia-ucrania-confirmada/"
+        },
+        {
+          "nombre": "EFE (vía Infobae): el misil ucraniano",
+          "url": "https://www.infobae.com/america/agencias/2026/12/23/miercoles-23-de-diciembre-de-2026-0200-gmt/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-23-velas.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "La ONU tendrá una secretaria general interina por falta de acuerdo",
+      "partidos": [],
+      "resumen": "El Consejo de Seguridad de la ONU propuso el lunes por aclamación a la guyanesa Catherine Pollard como secretaria general interina, del 1 de enero al 28 de febrero. No hay acuerdo para elegir al sucesor de António Guterres.",
+      "porque": "Muestra el bloqueo entre las grandes potencias, que tienen derecho de veto.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Quién es. Catherine Pollard, de 66 años, es guyanesa. Su mandato iría del 1 de enero al 28 de febrero, según 7dias. Ámbito califica la decisión de histórica.",
+          "El bloqueo. El Consejo ha fracasado al menos once veces en elegir al sucesor de Guterres, cuyo mandato termina el 31 de diciembre.",
+          "Lo que falta. La Asamblea General, con 193 países, tiene que ratificar el nombramiento.",
+          "Después. El Consejo de Seguridad deberá seguir buscando un secretario general para un mandato completo."
+        ],
+        "claves": [
+          "Catherine Pollard",
+          "Del 1 de enero al 28 de febrero",
+          "Once votaciones fallidas"
+        ],
+        "ahora": "La votación en la Asamblea General."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Impacto Latino): Pollard, propuesta por aclamación",
+          "url": "https://impactolatino.com/consejo-de-seguridad-propone-a-catherine-pollard-como-secretaria-general-interina-de-onu/"
+        },
+        {
+          "nombre": "7dias: el mandato hasta el 28 de febrero",
+          "url": "https://7dias.com.do/2026/12/22/consejo-de-onu-propone-a-catherine-pollard-como-secretaria-general-interina/"
+        },
+        {
+          "nombre": "Ámbito: una decisión histórica",
+          "url": "https://www.ambito.com/mundo/historico-la-onu-tuvo-que-designar-un-secretario-general-interino-la-falta-acuerdo-las-potencias-n6358483"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-23-globo.svg"
+    },
+    {
+      "seccion": "sociedad",
+      "titulo": "Arranca la operación salida de Navidad: casi 24 millones de viajes por carretera",
+      "partidos": [],
+      "resumen": "Hoy empieza la primera fase de la operación especial de Navidad de la DGT, que durará hasta el domingo. En todas las fiestas se esperan 23,9 millones de desplazamientos de largo recorrido por carretera.",
+      "porque": "Son los días con más tráfico del invierno, y conviene planificar el viaje.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Las fechas. La primera fase va del 23 al 27 de diciembre, según la DGT. Habrá más fases en Año Nuevo y Reyes.",
+          "Este puente. EFE calcula 6,3 millones de desplazamientos solo en estos días, con el tráfico más intenso a partir de las 15:00 de hoy.",
+          "El combustible. La gasolina está en su precio más bajo desde enero, y la rebaja fiscal a los carburantes se ha prorrogado hasta finales de enero, según EFE.",
+          "Antes de salir. Consulta el estado de las carreteras en la web de la DGT o en el teléfono 011."
+        ],
+        "claves": [
+          "23,9 millones de viajes",
+          "1ª fase: 23-27 de diciembre",
+          "Hoy, desde las 15:00"
+        ],
+        "ahora": "El balance de tráfico de Navidad."
+      },
+      "fuentes": [
+        {
+          "nombre": "DGT: la operación especial de Navidad",
+          "url": "https://www.dgt.es/comunicacion/notas-de-prensa/20261217-operacion-especial-navidad-2026-2027/"
+        },
+        {
+          "nombre": "La Moncloa: el dispositivo de Navidad",
+          "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/Paginas/2026/171226-operacion-especial-navidad.aspx"
+        },
+        {
+          "nombre": "Motor16: las horas críticas",
+          "url": "https://www.motor16.com/comerciales/operacion-salida-navidad-dgt-flotas/"
+        },
+        {
+          "nombre": "EFE (vía Infobae): temas del día",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/22/temas-del-dia-de-efe-espana-del-miercoles-23-de-diciembre-de-2026/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-23-carretera.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "Kenia vence al ébola tras 42 días sin contagios",
+      "partidos": [],
+      "resumen": "El Ministerio de Salud de Kenia declaró hoy el fin del brote de ébola que comenzó en octubre, tras 42 días seguidos sin nuevos casos. Hubo nueve casos confirmados y dos muertes.",
+      "porque": "El ébola es muy contagioso y mortal; contener un brote tan rápido es un éxito sanitario.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El origen. El brote empezó en octubre con la llegada de un viajero infectado desde la República Democrática del Congo, según EFE.",
+          "Por qué 42 días. Es el doble del periodo máximo de incubación del virus: si pasa ese tiempo sin casos, el brote se da por terminado.",
+          "El virus. Era la variante Bundibugyo del ébola, según Capital FM.",
+          "En el Congo. El brote sigue activo en la República Democrática del Congo."
+        ],
+        "claves": [
+          "42 días sin casos",
+          "9 casos, 2 muertes",
+          "Sigue activo en el Congo"
+        ],
+        "ahora": "La evolución del brote en el Congo."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Yahoo): Kenia vence al ébola",
+          "url": "https://es-us.noticias.yahoo.com/kenia-vence-%C3%A9bola-rep%C3%BAblica-democr%C3%A1tica-084200813.html"
+        },
+        {
+          "nombre": "Capital FM (en inglés): nueve casos y dos muertes",
+          "url": "https://capitalfm.africa/kenya-declared-ebola-free-after-42-days-without-new-infections/"
+        },
+        {
+          "nombre": "TRT World (en inglés): el brote en el Congo",
+          "url": "https://www.trtworld.com/article/c380cf5aed03"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-23-escudo.svg"
+    },
+    {
+      "seccion": "deportes",
+      "titulo": "Cristiano, a nueve goles de los 1.000, juega hoy la final de la Supercopa de Arabia",
+      "partidos": [],
+      "resumen": "El Al Nassr de Cristiano Ronaldo juega hoy a las 17:00 (hora peninsular) la final de la Supercopa de Arabia Saudí contra el Al Ahli, en Kuwait. El portugués suma 991 goles oficiales, a nueve de su objetivo de los 1.000.",
+      "porque": "Es uno de los últimos partidos del año y Cristiano persigue una cifra que nadie ha alcanzado en partidos oficiales.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El camino. El Al Nassr ganó 2-0 al Al Kholood en la semifinal, según World Soccer Talk.",
+          "El precedente. El Al Ahli ya ganó al Al Nassr la final de la edición de 2025, en los penaltis.",
+          "Sin títulos. Cristiano todavía no ha ganado un gran título oficial desde que llegó a Arabia Saudí.",
+          "Baloncesto. El Valencia Basket visita hoy al Zalgiris Kaunas en la Euroliga, según EFE."
+        ],
+        "claves": [
+          "Final hoy, 17:00",
+          "991 goles",
+          "Al Nassr-Al Ahli"
+        ],
+        "ahora": "El resultado de la final."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): agenda deportiva",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/22/miercoles-23-de-diciembre-de-2026/"
+        },
+        {
+          "nombre": "World Soccer Talk (en inglés): el camino a la final",
+          "url": "https://worldsoccertalk.com/news/cristiano-ronaldo-can-distance-himself-from-thomas-muller-as-al-nassr-reach-saudi-super-cup-final-but-lionel-messis-lead-is-safe/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-23-contador.svg"
+    }
+  ],
+  "bulo": {
+    "titulo": "El código de barras de la carne dice si procede de Castilla y León",
+    "texto": "Es falso. El código de barras no indica la provincia de origen de un producto. Los números que circulan son los códigos que usa el INE para las provincias, que no aparecen en las etiquetas.",
+    "verificador": "Maldita.es",
+    "url": "https://maldita.es/desinfo/20261222/los-codigos-de-barras-incluyen-digitos-provinciales-que-permiten-saber-si-la-carne-procede-de-castilla-y-leon/",
+    "nota": "Los dos primeros dígitos indican el país donde se registró la empresa distribuidora, no el origen del producto. Para saber de dónde es la carne, mira la etiqueta."
+  }
+}
