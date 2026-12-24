@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23",
+  "actualizado": "2026-12-24",
   "votacion": "2026-11-29T09:00:00+01:00",
   "porque": {
     "titulo": "Por qué votamos ahora",
@@ -866,6 +866,31 @@
     }
   },
   "diario": [
+    {
+      "fecha": "2026-12-24",
+      "titulo": "Álvarez de Toledo preside el Congreso y Rollán repite en el Senado",
+      "partidos": [
+        "pp",
+        "vox",
+        "psoe",
+        "erc"
+      ],
+      "texto": "Cayetana Álvarez de Toledo (PP) fue elegida presidenta del Congreso con 186 votos (PP, Vox y UPN), frente a los 157 de Francina Armengol (PSOE). Pedro Rollán (PP) fue reelegido presidente del Senado con 156 votos. La Mesa del Congreso queda con tres miembros del PP, dos de Vox, tres del PSOE y uno de ERC. El Rey hará las consultas el 28 y 29 de diciembre, y la investidura se prevé para la semana del 11 de enero.",
+      "fuentes": [
+        {
+          "nombre": "El Debate: 186 votos para Álvarez de Toledo",
+          "url": "https://www.eldebate.com/espana/20261223/cayetana-alvarez-toledo-elegida-nueva-presidenta-congreso-186-votos-favor_494754.html"
+        },
+        {
+          "nombre": "El Español: el discurso y los próximos pasos",
+          "url": "https://elespanol.com/espana/politica/20261224/discurso-alvarez-toledo-paso-frente-abascal-cohesionan-nueva-mayoria-reto-formar-gobierno/1003744506082_0.html"
+        },
+        {
+          "nombre": "El Progreso: Rollán, reelegido en el Senado",
+          "url": "https://www.elprogreso.es/espana/directo-arranca-xvi-legislatura-constitucion-congreso-senado/202612230831162022775.html"
+        }
+      ]
+    },
     {
       "fecha": "2026-12-23",
       "titulo": "Se constituyen las Cortes con el primer pacto PP-Vox para las Mesas",

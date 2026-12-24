@@ -1,0 +1,567 @@
+{
+  "fecha": "2026-12-24",
+  "numero": 37,
+  "minutos": 8,
+  "titular": "Nochebuena: el Rey habla esta noche, rige la tregua en Ucrania y la ONU tendrá por primera vez a una mujer al frente.",
+  "entradilla": "Edición especial de Nochebuena, con doce noticias en lugar de diez. Las nuevas Cortes ya echan a andar, el Rey da su mensaje de Navidad, el Papa celebra la Misa del Gallo y Rusia y Ucrania estrenan su tregua. Además, la ONU elige a su primera secretaria general, EE. UU. y China alargan su tregua comercial, el Dow Jones supera los 50.000 puntos y Cristiano por fin gana la Supercopa saudí.",
+  "dato": {
+    "seccion": "internacional",
+    "cifra": "81 años",
+    "frase": "Es lo que ha tardado la ONU en tener a una mujer al frente: la guyanesa Catherine Pollard dirigirá la organización, de forma interina, desde el 1 de enero.",
+    "detalle": "La Asamblea General la nombró ayer por aclamación para dos meses, mientras las grandes potencias siguen sin acordar quién sucede a António Guterres."
+  },
+  "audio": {
+    "url": "/assets/audio/2026-12-24.mp3",
+    "duracion": "5:08"
+  },
+  "noticias": [
+    {
+      "seccion": "espana",
+      "titulo": "Echan a andar las nuevas Cortes: Álvarez de Toledo preside el Congreso y Rollán repite en el Senado",
+      "partidos": [
+        "pp",
+        "vox",
+        "psoe",
+        "erc"
+      ],
+      "resumen": "Cayetana Álvarez de Toledo (PP) fue elegida ayer presidenta del Congreso con 186 votos, los del PP, Vox y UPN, frente a los 157 de la socialista Francina Armengol. En el Senado, Pedro Rollán (PP) fue reelegido con 156 votos. Es el primer acuerdo institucional entre el PP y Vox.",
+      "porque": "Las Mesas organizan el día a día del Parlamento, y su reparto anticipa cómo será la mayoría que quiere investir a Alberto Núñez Feijóo.",
+      "minutosMas": 2,
+      "detalle": {
+        "parrafos": [
+          "El Congreso. Álvarez de Toledo es la quinta mujer al frente de la cámara, según Telecinco. La Mesa queda con tres miembros del PP, dos de Vox, tres del PSOE y uno de ERC, según El Español. Pepa Millán, hasta ahora portavoz de Vox, pasa a ser vicepresidenta.",
+          "El Senado. Rollán, que preside la cámara desde agosto de 2023, logró la mayoría absoluta con 156 votos frente a 108 en blanco, según El Progreso. Enrique García-Máiquez (Vox) y María Jesús Montero (PSOE) son los vicepresidentes.",
+          "El discurso. Álvarez de Toledo prometió un nuevo Reglamento para aumentar el control al Gobierno, que los decretos ley dejen de ser «un atajo habitual» y que los Presupuestos lleguen cada año a las Cortes, según El Español.",
+          "Los pinganillos. El programa del PP dice que el castellano volverá a ser la lengua común de trabajo en los debates; se estudia si los grupos podrán presentar escritos en lenguas cooficiales. El PNV y ERC rechazan eliminar la traducción simultánea, según Libertad Digital.",
+          "Lo que viene. El Rey hará la ronda de consultas el lunes 28 y el martes 29, y la investidura se prevé para la semana del 11 de enero. Vox ha confirmado su apoyo y anunciará en la primera quincena de enero si entra en el Gobierno, según El Español."
+        ],
+        "claves": [
+          "Congreso: 186 votos frente a 157",
+          "Senado: 156 votos para Rollán",
+          "Investidura: semana del 11 de enero"
+        ],
+        "ahora": "Las consultas del Rey, el 28 y 29 de diciembre."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Debate: 186 votos para Álvarez de Toledo",
+          "url": "https://www.eldebate.com/espana/20261223/cayetana-alvarez-toledo-elegida-nueva-presidenta-congreso-186-votos-favor_494754.html"
+        },
+        {
+          "nombre": "Telecinco: así queda la Mesa del Congreso",
+          "url": "https://www.telecinco.es/noticias/espana/20261223/cayetana-alvarez-toledo-presidenta-congreso-diputados-pepa-millan-vicepresidenta-vicepresidentes_18_021041897.html"
+        },
+        {
+          "nombre": "El Español: el discurso y los próximos pasos",
+          "url": "https://elespanol.com/espana/politica/20261224/discurso-alvarez-toledo-paso-frente-abascal-cohesionan-nueva-mayoria-reto-formar-gobierno/1003744506082_0.html"
+        },
+        {
+          "nombre": "Libertad Digital: la reacción de los partidos",
+          "url": "https://www.libertaddigital.com/espana/politica/2026-12-23/cayetana-alvarez-de-toledo-elegida-presidenta-del-congreso-con-los-apoyos-de-pp-y-vox-7509038/"
+        },
+        {
+          "nombre": "65 y más: los 157 votos de Armengol",
+          "url": "https://www.65ymas.com/sociedad/politica/cayetana-alvarez-toledo-ya-es-nueva-presidenta-congreso_88816_102.html"
+        },
+        {
+          "nombre": "El Progreso: Rollán, reelegido en el Senado",
+          "url": "https://www.elprogreso.es/espana/directo-arranca-xvi-legislatura-constitucion-congreso-senado/202612230831162022775.html"
+        },
+        {
+          "nombre": "El Cronista: el PP preside las dos cámaras",
+          "url": "https://www.cronista.com/espana/politica-es/el-pp-ya-preside-el-congreso-y-el-senado-con-el-apoyo-de-vox-pero-feijoo-tendra-que-esperar-a-enero-para-intentar-ser-presidente/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-24-campana.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "Junts, PNV y Coalición Canaria se unen para tener grupo propio en el Senado",
+      "partidos": [
+        "junts",
+        "psoe",
+        "pp",
+        "vox"
+      ],
+      "resumen": "Junts, el PNV, Coalición Canaria y la Agrupación Socialista Gomera han acordado formar un grupo parlamentario conjunto en el Senado. Para lograrlo necesitarán que el PSOE les preste senadores, y la última palabra la tiene la Mesa de la cámara, con mayoría del PP y Vox.",
+      "porque": "Tener grupo propio da más tiempo para hablar, más iniciativas y más dinero que ir al grupo mixto.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El acuerdo. Junts dice que el pacto le da un espacio propio, pero que no cambia su identidad ni sus prioridades, según elDiario.es.",
+          "Los números. Para formar grupo hacen falta diez senadores, según ElNacional.cat. Los cuatro partidos necesitarán cesiones de senadores del PSOE, según Europa Press.",
+          "En el Congreso. El PNV y Coalición Canaria también han pactado un grupo vasco-canario, según El Debate. El plazo para formar los grupos termina el 4 de enero.",
+          "El dinero. El PP y Vox plantean recortar a la mitad la asignación económica a los grupos parlamentarios, según El Español."
+        ],
+        "claves": [
+          "Cuatro partidos, un grupo",
+          "Hacen falta diez senadores",
+          "Plazo: 4 de enero"
+        ],
+        "ahora": "La decisión de la Mesa del Senado."
+      },
+      "fuentes": [
+        {
+          "nombre": "elDiario.es: el grupo de Junts, PNV y CC en el Senado",
+          "url": "https://www.eldiario.es/politica/ultima-hora-actualidad-politica-directo_6_13755059_1127441.html"
+        },
+        {
+          "nombre": "Europa Press (vía Press Digital): dependerán del PSOE",
+          "url": "https://www.pressdigital.es/articulo/politica/2026-12-23/6144200-junts-pnv-coalicion-canaria-anuncian-acuerdo-crear-grupo-propio-senado-aunque-dependeran-psoe"
+        },
+        {
+          "nombre": "ElNacional.cat: diez senadores para tener grupo",
+          "url": "https://www.elnacional.cat/es/politica/junts-se-alia-con-pnv-coalicion-canaria-ags-tener-grupo-parlamentario-propio-en-senado_1744560_102.html"
+        },
+        {
+          "nombre": "El Debate: la constitución de las Cortes, en directo",
+          "url": "https://www.eldebate.com/espana/20261223/constitucion-congreso-senado-da-inicio-xvi-legislatura-directo_494665.html"
+        },
+        {
+          "nombre": "El Español: la jornada política, en directo",
+          "url": "https://www.elespanol.com/espana/politica/20261223/ultima-hora-politica-directo-constitucion-congreso-senado-da-inicio-xvi-legislatura-materializa-primer-acuerdo-pp-vox/1003744504855_10.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-24-columnas.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "El Rey da esta noche su mensaje de Navidad, en pleno traspaso de poderes",
+      "partidos": [],
+      "resumen": "Felipe VI pronuncia esta noche, a las 21:00, su tradicional discurso de Nochebuena, grabado de antemano y emitido por las principales televisiones. Hará balance de un año que termina con un cambio de Gobierno tras las elecciones generales.",
+      "porque": "Es el discurso más visto del año del jefe del Estado y marca el tono institucional del cierre de 2026.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Qué se espera. Repasará los principales asuntos institucionales, políticos, económicos y sociales del año, según EFE.",
+          "Las víctimas. Se espera que recuerde a los fallecidos en los accidentes ferroviarios de Adamuz (Córdoba), con 46 muertos, y Urda (Toledo), con 69.",
+          "El año. EFE destaca también la visita del Papa a España y la llegada masiva de inmigrantes a Ceuta entre los grandes acontecimientos de 2026.",
+          "El Gobierno en funciones. Pedro Sánchez mantiene hoy la videoconferencia navideña con los militares españoles desplegados en el exterior, uno de sus últimos actos oficiales antes de dejar La Moncloa."
+        ],
+        "claves": [
+          "Hoy, 21:00",
+          "Grabado y emitido en las grandes cadenas",
+          "Año de traspaso de poderes"
+        ],
+        "ahora": "Las reacciones de los partidos al mensaje."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): hoy será noticia",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/23/hoy-sera-noticia-jueves-24-de-diciembre/"
+        },
+        {
+          "nombre": "EFE (vía Infobae): temas del día",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/23/temas-del-dia-de-efe-espana-del-jueves-24-de-diciembre/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-24-microfono.svg"
+    },
+    {
+      "seccion": "sociedad",
+      "titulo": "Nochebuena tranquila: sol, sin lluvia y nieblas por la mañana",
+      "partidos": [],
+      "resumen": "Las altas presiones dominarán hoy en casi toda España, con cielos poco nubosos y sin lluvia, según la AEMET. Solo hay una baja probabilidad de algún chubasco aislado de madrugada en Baleares.",
+      "porque": "Es uno de los días con más desplazamientos del año, y el tiempo condiciona viajes y reuniones.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Las nieblas. En la mitad norte de la península, Baleares y el Estrecho habrá nubes bajas, brumas y nieblas en la primera mitad del día, según EFE.",
+          "Dónde, más densas. En la meseta norte, el interior de Galicia y las depresiones del nordeste.",
+          "En la carretera. Sigue la primera fase de la operación especial de Navidad de la DGT, hasta el domingo. Con niebla, reduce la velocidad y usa las luces antiniebla.",
+          "En la montaña. En el Pirineo de Lleida, la carretera C-28 estaba cerrada ayer por peligro de aludes, según Infobae."
+        ],
+        "claves": [
+          "Altas presiones",
+          "Sin lluvia",
+          "Nieblas matinales en el norte"
+        ],
+        "ahora": "El tiempo del día de Navidad."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): hoy será noticia",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/23/hoy-sera-noticia-jueves-24-de-diciembre/"
+        },
+        {
+          "nombre": "Infobae: todo lo que se sabe del accidente",
+          "url": "https://www.infobae.com/espana/2026/12/23/todo-lo-que-se-sabe-del-accidente-de-un-helicoptero-encargado-de-supervisar-aludes-en-el-pirineo-de-lleida-tres-muertos-tras-enredarse-en-las-ramas-de-un-arbol/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-24-niebla.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "El Papa León XIV celebra esta noche su segunda Misa del Gallo",
+      "partidos": [],
+      "resumen": "León XIV preside esta noche, a las 22:00, la Misa de Nochebuena en la basílica de San Pedro. Mañana celebrará la misa de Navidad a las 10:00 y dará la bendición «urbi et orbi» a las 12:00.",
+      "porque": "Es la celebración más seguida del mundo católico, y su mensaje de Navidad suele repasar los conflictos del planeta.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Su segunda Navidad. Es la segunda como Papa de León XIV, según el calendario facilitado por el Vaticano.",
+          "La misa del día. Por segundo año, el Papa celebrará en persona la misa del día de Navidad, algo que ningún Pontífice hacía desde 1994, según InfoCatólica.",
+          "El estilo. Según Libertad Digital, recupera el latín y el canto gregoriano en las celebraciones.",
+          "Su mensaje. En vísperas de las fiestas, el Papa describió la Navidad como la manifestación del «Dios cercano», según Europa Press.",
+          "En Ucrania. La misa coincide con la tregua de 48 horas pactada entre Rusia y Ucrania, según EFE."
+        ],
+        "claves": [
+          "Misa del Gallo: hoy, 22:00",
+          "«Urbi et orbi»: mañana, 12:00",
+          "Segunda Navidad de León XIV"
+        ],
+        "ahora": "El mensaje «urbi et orbi» de mañana."
+      },
+      "fuentes": [
+        {
+          "nombre": "Europa Press (vía Lanza): la agenda del Papa",
+          "url": "https://www.lanzadigital.com/internacional/la-misa-del-gallo-y-la-bendicion-urbi-et-orbi-marcan-la-segunda-navidad-del-papa-leon-xiv/"
+        },
+        {
+          "nombre": "InfoCatólica: la misa del día de Navidad",
+          "url": "https://infocatolica.com/?cod=56605&t=noticia"
+        },
+        {
+          "nombre": "Libertad Digital: latín y canto gregoriano",
+          "url": "https://www.libertaddigital.com/internacional/europa/2026-12-24/leon-xiv-recupera-la-solemnidad-de-la-liturgia-tradicional-para-celebrar-su-segunda-navidad-como-papa-7509493/"
+        },
+        {
+          "nombre": "Europa Press (vía Teleprensa): el «Dios cercano»",
+          "url": "https://www.teleprensa.com/nacional-3/misa-gallo-bendicion-urbi-et-orbi-marcan-segunda-navidad-papa-leon-xiv/202612231857212588090.html"
+        },
+        {
+          "nombre": "Navidad.es: horarios de la Misa del Gallo",
+          "url": "https://navidad.es/misa-del-gallo-2026-horarios-origen-donde-verla/"
+        },
+        {
+          "nombre": "EFE (vía Infobae): agenda internacional",
+          "url": "https://www.infobae.com/america/agencias/2026/12/24/jueves-24-de-diciembre-de-2026-0800-gmt/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-24-cupula.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "Rusia y Ucrania viven el primer día de la tregua de Navidad tras un día de bombardeos",
+      "partidos": [],
+      "resumen": "La tregua de Navidad entre Rusia y Ucrania está en vigor desde anoche a las 22:01 (hora peninsular) y durará 48 horas. Antes de empezar, Rusia lanzó casi un día de bombardeos que dejaron al menos seis muertos en Kiev y cortes de luz masivos.",
+      "porque": "Es la primera pausa pactada de los combates en mucho tiempo, y una prueba para las negociaciones de paz.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Los bombardeos. Además de los muertos en Kiev, uno de los ataques incendió la sede de la Cruz Roja en la capital, según AFP. Unos 330.000 hogares se quedaron sin electricidad.",
+          "Navidad a oscuras. Los ucranianos se preparan para celebrar la Navidad en medio de cortes de luz masivos, según EFE.",
+          "Las condiciones. El Kremlin avisa de represalias inmediatas y a gran escala si Kiev rompe la tregua, según Moncloa.com.",
+          "Washington. Donald Trump dijo confiar en que las dos partes la respeten plenamente, y la considera un paso importante hacia la paz.",
+          "Las próximas. Habrá otras dos treguas: del 31 de diciembre al 2 de enero, por Año Nuevo, y del 6 al 8 de enero, por la Navidad ortodoxa."
+        ],
+        "claves": [
+          "48 horas",
+          "Al menos 6 muertos en Kiev antes de empezar",
+          "Tres treguas en total"
+        ],
+        "ahora": "Si la tregua se respeta hasta mañana por la noche."
+      },
+      "fuentes": [
+        {
+          "nombre": "AFP (vía Swissinfo): comienza la tregua",
+          "url": "https://www.swissinfo.ch/spa/comienza-la-tregua-navide%C3%B1a-tras-una-andanada-de-bombardeos-rusos-contra-ucrania/92588323"
+        },
+        {
+          "nombre": "AFP (vía Yahoo): hogares sin electricidad",
+          "url": "https://es-us.noticias.yahoo.com/ucrania-rusia-inician-tregua-navide%C3%B1a-014500966.html"
+        },
+        {
+          "nombre": "Moncloa.com: el aviso del Kremlin",
+          "url": "https://www.moncloa.com/2026/12/24/tregua-navidena-ucrania-rusia-48-horas-3492859"
+        },
+        {
+          "nombre": "EFE (vía Infobae): agenda internacional",
+          "url": "https://www.infobae.com/america/agencias/2026/12/24/jueves-24-de-diciembre-de-2026-0800-gmt/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-24-bombilla.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "La ONU tendrá por primera vez a una mujer al frente",
+      "partidos": [],
+      "resumen": "La Asamblea General de la ONU nombró ayer por aclamación a la guyanesa Catherine Pollard secretaria general interina, del 1 de enero al 28 de febrero. Es la primera mujer que dirige la organización en sus 81 años de historia.",
+      "porque": "Rompe una barrera histórica, aunque de forma provisional, mientras las grandes potencias siguen sin acordar el sucesor de António Guterres.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El juramento. Pollard juró el cargo en la sede de la ONU en Nueva York, según Noticias ONU.",
+          "Las reacciones. Guterres dijo que, por primera vez en la historia, el mundo podrá decir «señora secretaria general», según RFI. El presidente de la Asamblea, Khalilur Rahman, habló de un hito para todas las mujeres y niñas.",
+          "Provisional. La resolución del Consejo de Seguridad que la propuso establece que no podrá ser candidata al cargo permanente, según Quartz.",
+          "El bloqueo. El mandato de diez años de Guterres termina el 31 de diciembre, y el Consejo de Seguridad no ha logrado ponerse de acuerdo en su sucesor."
+        ],
+        "claves": [
+          "Primera mujer en 81 años",
+          "Del 1 de enero al 28 de febrero",
+          "Nombrada por aclamación"
+        ],
+        "ahora": "La elección de un secretario general permanente."
+      },
+      "fuentes": [
+        {
+          "nombre": "elDiario.es: la Asamblea nombra a Pollard",
+          "url": "https://www.eldiario.es/internacional/asamblea-onu-nombra-secretaria-general-interina-catherine-pollard_1_13757372.html"
+        },
+        {
+          "nombre": "Noticias ONU: primera mujer al frente",
+          "url": "https://news.un.org/es/story/2026/12/1542331"
+        },
+        {
+          "nombre": "Excélsior: un hito para mujeres y niñas",
+          "url": "https://www.excelsior.com.mx/internacional/catherine-pollard-primera-mujer-secretaria-general-onu"
+        },
+        {
+          "nombre": "Infobae: 81 años de historia",
+          "url": "https://www.infobae.com/america/mundo/2026/12/23/catherine-pollard-asumio-como-la-primera-mujer-al-frente-de-la-onu-en-medio-del-bloqueo-para-elegir-sucesor-de-antonio-guterres/"
+        },
+        {
+          "nombre": "RFI (vía Acento): las palabras de Guterres",
+          "url": "https://acento.com.do/rfi/onu-la-asamblea-general-designa-a-la-guyanesa-catherine-pollard-como-secretaria-general-interina-9813251.html"
+        },
+        {
+          "nombre": "Quartz: no podrá ser candidata",
+          "url": "https://es.qz.com/un-appoints-catherine-pollard-caretaker-secretary-general-122326"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-24-cristal.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "EE. UU. y China alargan seis meses su tregua comercial",
+      "partidos": [],
+      "resumen": "Donald Trump anunció ayer un acuerdo con China para prorrogar hasta el 10 de julio de 2027 la tregua comercial que expiraba el 10 de enero. Llega en plena tensión por la ley del Congreso que veta la venta a China de los chips más avanzados.",
+      "porque": "Son las dos mayores economías del mundo: una guerra de aranceles encarecería productos y frenaría el crecimiento en todas partes.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El anuncio. El secretario del Tesoro, Scott Bessent, y el representante comercial, Jamieson Greer, confirmaron la prórroga del llamado Acuerdo de Busan, según EFE.",
+          "Qué incluye. Los dos países mantienen bajos los aranceles y flexibilizan las restricciones a las exportaciones, según AP.",
+          "Los chips. Trump no ha dicho si firmará la ley de chips aprobada por el Congreso. «Ya veremos», respondió, según Reuters. Tiene hasta el 1 de enero para firmarla o vetarla, según Imagen Radio.",
+          "China. Pekín amenazó con represalias por esa ley, según Telemundo."
+        ],
+        "claves": [
+          "Tregua hasta el 10 de julio de 2027",
+          "Aranceles bajos",
+          "Ley de chips: plazo, 1 de enero"
+        ],
+        "ahora": "Si Trump firma o veta la ley de chips."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): prórroga de la tregua comercial",
+          "url": "https://www.infobae.com/america/agencias/2026/12/23/estados-unidos-y-china-acuerdan-extender-seis-meses-la-tregua-comercial/"
+        },
+        {
+          "nombre": "Telemundo: un anuncio por sorpresa",
+          "url": "https://www.telemundo.com/noticias/noticias-telemundo/estados-unidos/eeuu-y-china-prorrogan-tregua-comercial-por-seis-meses-rcna616220"
+        },
+        {
+          "nombre": "AP (vía Proceso): aranceles y exportaciones",
+          "url": "https://www.proceso.com.mx/internacional/2026/12/23/eu-y-china-acuerdan-extender-su-tregua-comercial-dice-gobierno-de-trump-386002.html"
+        },
+        {
+          "nombre": "Reuters (vía Yahoo Finanzas): «Ya veremos»",
+          "url": "https://es.finance.yahoo.com/noticias/trump-responde-veremos-ser-consultado-103725102.html"
+        },
+        {
+          "nombre": "Imagen Radio: el plazo para firmar o vetar",
+          "url": "https://www.imagenradio.com.mx/finanzas/que-pasara-si-veta-trump-ley-que-restringe-exportaciones-chips-ia-china"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-24-contenedores.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "El Dow Jones supera por primera vez los 50.000 puntos y el IBEX 35 suma cinco días al alza",
+      "partidos": [],
+      "resumen": "Wall Street cerró ayer en verde, impulsado por la recuperación de las tecnológicas, y el Dow Jones terminó por encima de los 50.000 puntos por primera vez. En Madrid, el IBEX 35 subió un 0,85%, hasta 19.464,3 puntos, su quinta subida seguida.",
+      "porque": "Las bolsas reflejan la confianza de los inversores en las empresas y en la economía.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Wall Street. El Dow Jones ganó un 0,65%, hasta 50.106,46 puntos; el S&P 500, un 0,82%, y el Nasdaq, un 1,14%, según El Tiempo Latino. Los chips rebotaron tras la caída del martes.",
+          "La inflación. El PCE, el indicador de precios que más vigila la Reserva Federal, subió al 3,8% en noviembre, por encima del 3,7% esperado, según Noticias SIN. La subyacente, sin energía ni alimentos, llegó al 3,4%, su nivel más alto desde 2023, según TheStreet.",
+          "El IBEX 35. Técnicas Reunidas (+3,51%) lideró las subidas, y Rovi fue el único valor en rojo, según ElNacional.cat. El rally de Navidad del índice ya suma un 4,4%, según El Boletín.",
+          "Europa. El DAX alemán subió un 1,41% y el Euro Stoxx 50, un 1,11%, según El Boletín."
+        ],
+        "claves": [
+          "Dow Jones: 50.106 puntos",
+          "IBEX 35: +0,85%",
+          "Inflación PCE: 3,8%"
+        ],
+        "ahora": "La última semana bursátil del año."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Unitel): Wall Street cierra en verde",
+          "url": "https://unitel.bo/noticias/agencias/wall-street-cierra-en-verde-impulsado-por-las-tecnologicas-pese-al-repunte-de-la-inflacion-NA25706496"
+        },
+        {
+          "nombre": "El Tiempo Latino: el Dow Jones supera los 50.000",
+          "url": "https://eltiempolatino.com/2026/12/23/mercados/s-p-500-gana-0-8-y-dow-jones-supera-los-50-000-puntos-325-mientras-nasdaq-repunta-1-1-con-el-rebote-de-los-chips/"
+        },
+        {
+          "nombre": "Vista P Global (en inglés): primer cierre sobre 50.000",
+          "url": "https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/"
+        },
+        {
+          "nombre": "Noticias SIN: el PCE, en el 3,8%",
+          "url": "https://noticiassin.com/economia/2026/12/23/wall-street-cierra-en-verde-pese-al-repunte-de-la-inflacion-2195146/"
+        },
+        {
+          "nombre": "TheStreet (en inglés): la inflación subyacente",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-23"
+        },
+        {
+          "nombre": "Capital: cinco sesiones al alza",
+          "url": "https://capital.es/economia/mercados-e-inversion/el-ibex-cierra-con-una-subida-del-0-85-y-encadena-cinco-sesiones-al-alza/244471/"
+        },
+        {
+          "nombre": "ElNacional.cat: los valores que más subieron",
+          "url": "https://www.elnacional.cat/oneconomia/es/mercados/ibex-35-sube-085-quinto-dia-consecutivo-sin-alcanzar-19500-puntos_1744641_102.html"
+        },
+        {
+          "nombre": "El Boletín: el rally de Navidad del IBEX 35",
+          "url": "https://www.elboletin.com/el-ibex-35-sube-un-085-y-eleva-al-44-su-rally-de-navidad/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-24-velas-bolsa.svg"
+    },
+    {
+      "seccion": "sociedad",
+      "titulo": "Mueren tres personas al estrellarse un helicóptero de control de aludes en el Pirineo",
+      "partidos": [],
+      "resumen": "Un helicóptero que trabajaba en la prevención de aludes se estrelló ayer en Alt Àneu (Lleida), cerca del Port de la Bonaigua. Murieron sus tres ocupantes: el piloto y dos técnicas del centro de predicción de aludes de la Val d'Aran.",
+      "porque": "Estos equipos trabajan para que las carreteras de montaña sean seguras en invierno.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Qué hacían. Reconocían el manto de nieve y provocaban avalanchas controladas para poder reabrir la carretera C-28, cerrada por peligro de aludes, según Infobae.",
+          "Las víctimas. La nivóloga Montse Bacardit, la técnica Sara Orgué y el piloto Alex Tella, según Desnivel.",
+          "La hipótesis. La primera hipótesis apunta a que el dispositivo que usan para provocar aludes pudo enredarse en un árbol, según Mundiario.",
+          "El lugar. Una zona de fuerte pendiente, de difícil acceso y con aludes habituales."
+        ],
+        "claves": [
+          "Tres muertos",
+          "Alt Àneu (Lleida)",
+          "Control de aludes en la C-28"
+        ],
+        "ahora": "La investigación sobre las causas."
+      },
+      "fuentes": [
+        {
+          "nombre": "Infobae: todo lo que se sabe del accidente",
+          "url": "https://www.infobae.com/espana/2026/12/23/todo-lo-que-se-sabe-del-accidente-de-un-helicoptero-encargado-de-supervisar-aludes-en-el-pirineo-de-lleida-tres-muertos-tras-enredarse-en-las-ramas-de-un-arbol/"
+        },
+        {
+          "nombre": "Desnivel: las tres víctimas",
+          "url": "https://www.desnivel.com/esqui/tres-personas-fallecidas-entre-ellas-la-nivologa-montse-bacardit-en-un-accidente-de-helicoptero-durante-las-labores-de-control-de-aludes/"
+        },
+        {
+          "nombre": "Mundiario: la hipótesis inicial",
+          "url": "https://mundiario.com/sociedad/mueren-tres-personas-estrellarse-helicoptero-que-trabajaba-prevencion-aludes-lleida/20261223233206460234.html"
+        },
+        {
+          "nombre": "Herqles: el control de aludes",
+          "url": "https://herqles.com/2026/12/23/accidente-helicoptero-pirineo-lleida-tres-muertos/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-24-montanas.svg"
+    },
+    {
+      "seccion": "ciencia",
+      "titulo": "Caminata espacial en Nochebuena para reparar la Estación Espacial Internacional",
+      "partidos": [],
+      "resumen": "Astronautas de la NASA salen hoy al exterior de la Estación Espacial Internacional para reparar uno de sus dos circuitos de refrigeración, que se apagó el lunes. Habrá una segunda caminata el sábado 26.",
+      "porque": "La refrigeración mantiene a salvo a los astronautas y los equipos de la estación.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "La avería. Uno de los dos circuitos externos que regulan la temperatura se apagó de forma inesperada. El otro funciona con normalidad, según la NASA.",
+          "La reparación. Los astronautas sustituirán una bomba averiada, según Cinco Radio.",
+          "Sin riesgo. La NASA asegura que la tripulación está a salvo y que la temperatura dentro de la estación, de unos 22 grados, no cambiará.",
+          "Por qué importa. Recuperar los dos circuitos devuelve a la estación un sistema de respaldo ante futuras averías. Será la caminata espacial estadounidense número 102, según El Sumario."
+        ],
+        "claves": [
+          "Hoy y el sábado 26",
+          "Bomba averiada",
+          "Tripulación a salvo"
+        ],
+        "ahora": "Si la primera caminata logra cambiar la bomba."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): dos caminatas espaciales",
+          "url": "https://www.infobae.com/america/agencias/2026/12/22/la-nasa-realizara-dos-caminatas-espaciales-para-reparar-falla-de-refrigeracion-de-la-eei/"
+        },
+        {
+          "nombre": "Cinco Radio: jueves 24 y sábado 26",
+          "url": "https://cincoradio.com.mx/la-nasa-programa-dos-caminatas-espaciales-para-reparar-sistema-de-refrigeracion-en-la-eei/"
+        },
+        {
+          "nombre": "La Nación (vía Yahoo): 22 grados dentro",
+          "url": "https://es-us.noticias.yahoo.com/nasa-prepara-caminatas-espaciales-emergencia-152752258.html"
+        },
+        {
+          "nombre": "El Sumario: la caminata número 102",
+          "url": "https://elsumario.com/nasa-hara-dos-caminatas-espaciales-para-reparar-falla-en-la-estacion-espacial/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-24-estacion.svg"
+    },
+    {
+      "seccion": "deportes",
+      "titulo": "Cristiano gana su primera Supercopa saudí y se queda a ocho goles de los 1.000",
+      "partidos": [],
+      "resumen": "El Al Nassr ganó ayer 3-1 al Al Ahli en la final de la Supercopa de Arabia Saudí, en Kuwait. Cristiano Ronaldo marcó de penalti y suma 992 goles oficiales en su carrera.",
+      "porque": "Es el primer título de Cristiano en este torneo, que se le resistía, y está cada vez más cerca de una cifra nunca vista.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Los goles. Rakan Al Ghamdi adelantó al Al Nassr en el minuto 9; Ivan Toney empató de penalti en el 59; Cristiano marcó el 1-2, también de penalti, en el 72, y Sadio Mané sentenció en el 88, según Revista Mercado.",
+          "La revancha. El Al Ahli le había ganado la final del año pasado en los penaltis. Es la tercera Supercopa del Al Nassr y la primera de Cristiano.",
+          "El susto. Cristiano provocó el penalti que transformó, pero salió lesionado, según La Nación.",
+          "Hacia los 1.000. Le faltan ocho goles para llegar a los mil."
+        ],
+        "claves": [
+          "Al Ahli 1-3 Al Nassr",
+          "992 goles",
+          "Primera Supercopa de Cristiano"
+        ],
+        "ahora": "El alcance de su lesión."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Imparcial: su primera Supercopa saudí",
+          "url": "https://www.elimparcial.com/deporte/2026/12/23/cristiano-ronaldo-conquista-por-primera-vez-la-supercopa-de-arabia-saudita-con-al-nassr-y-queda-a-ocho-goles-de-los-mil-en-su-carrera/"
+        },
+        {
+          "nombre": "Revista Mercado: los goles de la final",
+          "url": "https://revistamercado.do/empresas/sport-business/al-ahli-vs-al-nassr-final-supercopa-saudi-cristiano-ronaldo-gol-992/"
+        },
+        {
+          "nombre": "La Nación: salió lesionado",
+          "url": "https://www.lanacion.com.ar/deportes/futbol/cristiano-ronaldo-provoco-y-convirtio-un-penal-quedo-a-ocho-goles-de-los-mil-y-conquisto-un-nuevo-nid23122026/"
+        },
+        {
+          "nombre": "EFE (vía La Hora): a ocho goles de los mil",
+          "url": "https://lahora.gt/secciones-para-ti/deportes/agenciaefe/2026/12/23/a-ocho-goles-de-los-mil-cristiano-ronaldo-le-da-la-victoria-al-al-nassr-en-la-final-de-la-supercopa-de-arabia-saudita/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-24-copa.svg"
+    }
+  ],
+  "bulo": {
+    "titulo": "Inmigrantes quemaron un árbol de Navidad en Europa",
+    "texto": "Es falso. El vídeo del árbol en llamas se grabó en México, no en Europa, y el fuego fue accidental. Ocurrió el 17 de diciembre en la Facultad de Artes Visuales de la Universidad Autónoma de Nuevo León.",
+    "verificador": "Maldita.es",
+    "url": "https://maldita.es/malditobulo/20261223/mercados-navidenos-europa-desinformaciones/",
+    "nota": "Según la universidad, el fuego empezó al encender las luces del árbol: unas chispas prendieron las partículas de una máquina de nieve artificial. Nadie estaba cerca del árbol."
+  }
+}

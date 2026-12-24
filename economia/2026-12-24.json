@@ -1,0 +1,383 @@
+{
+  "fecha": "2026-12-24",
+  "numero": 29,
+  "minutos": 12,
+  "titular": "El Dow Jones supera los 50.000 puntos, el IBEX 35 encadena cinco subidas y el euro cierra su peor año desde 2015",
+  "entradilla": "Las noticias económicas del día, explicadas desde cero. Pulsa «Abrir» en cada una para la versión larga, con un glosario y lo que significa para tu bolsillo.",
+  "dato": {
+    "cifra": "50.000",
+    "frase": "Puntos que superó ayer por primera vez el Dow Jones, uno de los índices bursátiles más antiguos de Wall Street.",
+    "detalle": "Cerró en 50.106,46 puntos, tras subir un 0,65%, según El Tiempo Latino."
+  },
+  "noticias": [
+    {
+      "tema": "Divisas",
+      "titulo": "El euro se encamina a su peor año frente al dólar desde 2015",
+      "cifra": {
+        "valor": "1,069",
+        "texto": "Dólares por euro (referencia del BCE)"
+      },
+      "resumen": "El euro empezó 2026 cerca de 1,18 dólares y está alrededor de 1,07. Al 21 de diciembre perdía un 8,9% en el año, su peor resultado desde 2015, según XTB. El cambio de referencia del BCE del día 22 fue de 1,0690 dólares.",
+      "porque": "Un euro débil encarece todo lo que se paga en dólares, desde el petróleo hasta los móviles o los viajes.",
+      "teAfecta": "Si vas a comprar algo en dólares o viajar a EE. UU., hoy te cuesta casi un 9% más que en enero.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El año. El euro tendría que cerrar cerca de 1,0845 dólares para no superar la caída de 2021, del 7,7%, según XTB.",
+          "El último tramo. A finales de septiembre todavía valía 1,1355 dólares: más de la mitad de la caída del año se ha producido desde entonces.",
+          "Los tipos. El bono de EE. UU. a diez años rinde de nuevo más del 5%, según Euribor.com.es. Unos intereses más altos en dólares suelen favorecer a esa moneda."
+        ],
+        "claves": [
+          "Inicio de 2026: 1,18",
+          "Ahora: 1,07",
+          "−8,9% en el año"
+        ],
+        "glosario": [
+          {
+            "termino": "Tipo de cambio de referencia",
+            "definicion": "El valor oficial que publica cada día el BCE para el euro frente a otras monedas."
+          },
+          {
+            "termino": "Rendimiento de un bono",
+            "definicion": "El interés anual que gana quien compra deuda de un país o empresa."
+          }
+        ],
+        "ahora": "El cambio de cierre del año, el 31 de diciembre."
+      },
+      "fuentes": [
+        {
+          "nombre": "XTB: el peor año del euro desde 2015",
+          "url": "https://www.xtb.com/lat/analisis-y-noticias/analisis-de-mercado/el-euro-se-encamina-a-su-peor-ano-frente-al-dolar-desde-2015"
+        },
+        {
+          "nombre": "Swissinfo: el cambio de referencia del BCE",
+          "url": "https://www.swissinfo.ch/spa/el-euro-se-mantiene-constante-por-encima-de-la-marca-de-los-1%2c07-d%c3%b3lares/92585271"
+        },
+        {
+          "nombre": "Euribor.com.es: el bono de EE. UU., sobre el 5%",
+          "url": "https://www.euribor.com.es/2026/12/22/analisis-de-mercados-22-de-diciembre-de-2026-22-diciembre-2026/"
+        }
+      ]
+    },
+    {
+      "tema": "Bolsa",
+      "titulo": "El IBEX 35 encadena cinco días al alza y roza los 19.500 puntos",
+      "cifra": {
+        "valor": "19.464,3",
+        "texto": "Puntos al cierre del miércoles"
+      },
+      "resumen": "El IBEX 35 subió ayer un 0,85%, hasta 19.464,3 puntos, su quinta sesión seguida en positivo. Es su mejor cierre desde el 9 de diciembre, aunque en todo el mes apenas gana un 0,36%, según El Boletín.",
+      "porque": "El IBEX 35 resume el comportamiento de las 35 empresas más grandes de la bolsa española.",
+      "teAfecta": "Si tienes un fondo o un plan de pensiones con acciones españolas, ha ganado valor en esta semana de Navidad.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Los que más subieron. Técnicas Reunidas (+3,51%), Acerinox (+1,82%), Acciona (+1,79%) y Cellnex (+1,78%), según ElNacional.cat.",
+          "El único en rojo. Rovi cayó un 1,36%, y Redeia terminó sin cambios, según Europa Press.",
+          "El rally de Navidad. En estas cinco sesiones, el índice acumula una subida del 4,4%.",
+          "Europa subió más. El DAX alemán ganó un 1,41%; el Euro Stoxx 50, un 1,11%, y el CAC 40 francés, un 1,07%."
+        ],
+        "claves": [
+          "+0,85%",
+          "Cinco subidas seguidas",
+          "Rally de Navidad: +4,4%"
+        ],
+        "glosario": [
+          {
+            "termino": "Rally",
+            "definicion": "Una serie de subidas seguidas en bolsa en poco tiempo."
+          },
+          {
+            "termino": "Rally de Navidad",
+            "definicion": "La tendencia de las bolsas a subir en los últimos días del año."
+          }
+        ],
+        "ahora": "Las últimas sesiones de 2026."
+      },
+      "fuentes": [
+        {
+          "nombre": "Capital: cinco sesiones al alza",
+          "url": "https://capital.es/economia/mercados-e-inversion/el-ibex-cierra-con-una-subida-del-0-85-y-encadena-cinco-sesiones-al-alza/244471/"
+        },
+        {
+          "nombre": "El Boletín: el rally de Navidad del IBEX 35",
+          "url": "https://www.elboletin.com/el-ibex-35-sube-un-085-y-eleva-al-44-su-rally-de-navidad/"
+        },
+        {
+          "nombre": "ElNacional.cat: los valores que más subieron",
+          "url": "https://www.elnacional.cat/oneconomia/es/mercados/ibex-35-sube-085-quinto-dia-consecutivo-sin-alcanzar-19500-puntos_1744641_102.html"
+        },
+        {
+          "nombre": "Europa Press (vía Press Digital): el IBEX 35 choca con los 19.500",
+          "url": "https://www.pressdigital.es/articulo/economia/2026-12-23/6144198-ibex-35-choca-contra-19500-puntos-pero-mantiene-rally-prenavideno-085"
+        }
+      ]
+    },
+    {
+      "tema": "Wall Street",
+      "titulo": "El Dow Jones supera por primera vez los 50.000 puntos",
+      "cifra": {
+        "valor": "50.106",
+        "texto": "Puntos del Dow Jones al cierre"
+      },
+      "resumen": "Las bolsas de EE. UU. subieron ayer gracias al rebote de las tecnológicas. El Dow Jones ganó un 0,65% y cerró por primera vez por encima de los 50.000 puntos. El S&P 500 subió un 0,82%, y el Nasdaq, un 1,14%.",
+      "porque": "Wall Street es la bolsa más grande del mundo y su evolución influye en todas las demás.",
+      "teAfecta": "Si inviertes en fondos indexados globales, buena parte de tu dinero está en estas empresas.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Los cierres. El Dow Jones terminó en 50.106,46 puntos, y el S&P 500, en 7.378,44, según El Tiempo Latino.",
+          "Por qué subió. Los fabricantes de chips recuperaron parte de lo perdido el martes por la ley que veta sus ventas a China, según EFE.",
+          "Pese a la inflación. Las subidas llegaron aunque los datos de precios salieron peor de lo esperado."
+        ],
+        "claves": [
+          "Dow Jones: +0,65%",
+          "S&P 500: +0,82%",
+          "Nasdaq: +1,14%"
+        ],
+        "glosario": [
+          {
+            "termino": "Dow Jones",
+            "definicion": "Índice que sigue a 30 grandes empresas de EE. UU.; es uno de los más antiguos de Wall Street."
+          },
+          {
+            "termino": "S&P 500",
+            "definicion": "Índice con las 500 mayores empresas cotizadas de EE. UU."
+          }
+        ],
+        "ahora": "Si la ley de chips sale adelante."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Tiempo Latino: el Dow Jones supera los 50.000",
+          "url": "https://eltiempolatino.com/2026/12/23/mercados/s-p-500-gana-0-8-y-dow-jones-supera-los-50-000-puntos-325-mientras-nasdaq-repunta-1-1-con-el-rebote-de-los-chips/"
+        },
+        {
+          "nombre": "EFE (vía Unitel): Wall Street cierra en verde",
+          "url": "https://unitel.bo/noticias/agencias/wall-street-cierra-en-verde-impulsado-por-las-tecnologicas-pese-al-repunte-de-la-inflacion-NA25706496"
+        },
+        {
+          "nombre": "Vista P Global (en inglés): primer cierre sobre 50.000",
+          "url": "https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/"
+        }
+      ]
+    },
+    {
+      "tema": "Inflación",
+      "titulo": "La inflación de EE. UU. sube más de lo previsto y aleja las bajadas de tipos",
+      "cifra": {
+        "valor": "3,8%",
+        "texto": "Inflación PCE de noviembre"
+      },
+      "resumen": "El índice de precios PCE, el que más vigila la Reserva Federal, subió un 3,8% en noviembre respecto a hace un año, por encima del 3,7% esperado. La inflación subyacente llegó al 3,4%, su nivel más alto desde 2023.",
+      "porque": "Si los precios suben más, la Reserva Federal puede subir los tipos de interés, lo que encarece los préstamos en todo el mundo.",
+      "teAfecta": "Los tipos altos en EE. UU. empujan al alza los del resto del mundo y fortalecen el dólar frente al euro.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "La subyacente. A finales de 2025 estaba en el 2,9%, según TheStreet.",
+          "La Fed. El dato mantiene las expectativas de una subida de tipos en enero, según Estrategias de Inversión.",
+          "El crecimiento. La economía de EE. UU. creció a un ritmo anualizado del 4,3% en el tercer trimestre, según EFE."
+        ],
+        "claves": [
+          "PCE: 3,8%",
+          "Subyacente: 3,4%",
+          "PIB de EE. UU.: +4,3% anualizado"
+        ],
+        "glosario": [
+          {
+            "termino": "PCE",
+            "definicion": "Índice de precios del gasto de los consumidores en EE. UU.; es la medida de inflación preferida de la Reserva Federal."
+          },
+          {
+            "termino": "Inflación subyacente",
+            "definicion": "La que excluye la energía y los alimentos, que son los precios más volátiles."
+          },
+          {
+            "termino": "Tasa anualizada",
+            "definicion": "Lo que crecería la economía en un año si mantuviera durante doce meses el ritmo de un trimestre."
+          }
+        ],
+        "ahora": "La reunión de la Reserva Federal de enero."
+      },
+      "fuentes": [
+        {
+          "nombre": "Noticias SIN: el PCE, en el 3,8%",
+          "url": "https://noticiassin.com/economia/2026/12/23/wall-street-cierra-en-verde-pese-al-repunte-de-la-inflacion-2195146/"
+        },
+        {
+          "nombre": "TheStreet (en inglés): la inflación subyacente",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-23"
+        },
+        {
+          "nombre": "Estrategias de Inversión: el PCE y la Fed",
+          "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-eeuu/dow-jones-sp-500-y-nasdaq-suben-al-cierre-tras-n-981645"
+        },
+        {
+          "nombre": "EFE (vía Unitel): Wall Street cierra en verde",
+          "url": "https://unitel.bo/noticias/agencias/wall-street-cierra-en-verde-impulsado-por-las-tecnologicas-pese-al-repunte-de-la-inflacion-NA25706496"
+        }
+      ]
+    },
+    {
+      "tema": "Comercio",
+      "titulo": "EE. UU. y China prorrogan su tregua comercial hasta julio de 2027",
+      "cifra": {
+        "valor": "6 meses",
+        "texto": "Ampliación de la tregua"
+      },
+      "resumen": "EE. UU. y China han acordado alargar hasta el 10 de julio de 2027 la tregua comercial que terminaba el 10 de enero. Los dos países mantienen bajos los aranceles y suavizan las restricciones a las exportaciones.",
+      "porque": "Una guerra comercial entre las dos mayores economías encarecería miles de productos en todo el mundo.",
+      "teAfecta": "Muchos productos que compras, de la electrónica a la ropa, se fabrican en China o tienen piezas de allí: menos aranceles, precios más estables.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El anuncio. Lo confirmaron el secretario del Tesoro, Scott Bessent, y el representante comercial, Jamieson Greer, según EFE.",
+          "El contexto. Donald Trump y Xi Jinping se reunieron la semana pasada en la cumbre del G20, según AP.",
+          "La tensión. El Congreso de EE. UU. aprobó una ley que veta la venta a China de los chips más avanzados. Trump tiene hasta el 1 de enero para firmarla o vetarla."
+        ],
+        "claves": [
+          "Hasta el 10 de julio de 2027",
+          "Aranceles bajos",
+          "Ley de chips, pendiente"
+        ],
+        "glosario": [
+          {
+            "termino": "Arancel",
+            "definicion": "Impuesto que se paga por importar un producto de otro país."
+          },
+          {
+            "termino": "Tregua comercial",
+            "definicion": "Acuerdo temporal para no subir aranceles ni imponer nuevas restricciones."
+          }
+        ],
+        "ahora": "La decisión de Trump sobre la ley de chips."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Infobae): prórroga de la tregua comercial",
+          "url": "https://www.infobae.com/america/agencias/2026/12/23/estados-unidos-y-china-acuerdan-extender-seis-meses-la-tregua-comercial/"
+        },
+        {
+          "nombre": "AP (vía Proceso): aranceles y exportaciones",
+          "url": "https://www.proceso.com.mx/internacional/2026/12/23/eu-y-china-acuerdan-extender-su-tregua-comercial-dice-gobierno-de-trump-386002.html"
+        },
+        {
+          "nombre": "Telemundo: un anuncio por sorpresa",
+          "url": "https://www.telemundo.com/noticias/noticias-telemundo/estados-unidos/eeuu-y-china-prorrogan-tregua-comercial-por-seis-meses-rcna616220"
+        },
+        {
+          "nombre": "Imagen Radio: el plazo para firmar o vetar",
+          "url": "https://www.imagenradio.com.mx/finanzas/que-pasara-si-veta-trump-ley-que-restringe-exportaciones-chips-ia-china"
+        }
+      ]
+    },
+    {
+      "tema": "Empleo",
+      "titulo": "Los sueldos suben diez veces más que la productividad",
+      "cifra": {
+        "valor": "3,5%",
+        "texto": "Productividad por hora en diez años"
+      },
+      "resumen": "Entre 2015 y 2025, la productividad real por hora trabajada en España creció un 3,5%, mientras la remuneración nominal por hora subió cerca de un 37%, unos 7,2 euros más por hora. Lo dice el informe de competitividad regional del Consejo General de Economistas y Banco Sabadell.",
+      "porque": "A la larga, los sueldos solo pueden subir de forma sostenida si cada hora de trabajo produce más.",
+      "teAfecta": "Si la productividad no mejora, las empresas tienen menos margen para subir sueldos sin subir precios.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "La comparación. La productividad creció a un ritmo medio del 0,3% al año, frente al 0,5% de la UE, según Europa Press. Ojo: los sueldos se miden en términos nominales, con inflación, y la productividad en términos reales.",
+          "Las que más producen. Solo cinco comunidades superan la productividad media europea: País Vasco (+18%), Madrid (+17,3%), Navarra (+8,6%), Aragón (+3,0%) y Cataluña (+0,9%), según Forbes.",
+          "Las que menos. Canarias (−25,7%), Castilla-La Mancha (−22,3%), Andalucía (−21,3%) y Murcia (−20,5%).",
+          "La competitividad. El índice regional del informe creció un 1,5% en 2025, cinco décimas menos que antes."
+        ],
+        "claves": [
+          "Productividad: +3,5% en 10 años",
+          "Sueldos por hora: +37%",
+          "Solo 5 comunidades, sobre la media de la UE"
+        ],
+        "glosario": [
+          {
+            "termino": "Productividad",
+            "definicion": "Lo que se produce por cada hora trabajada."
+          },
+          {
+            "termino": "Nominal y real",
+            "definicion": "Una cifra nominal incluye la subida de los precios; una real la descuenta."
+          },
+          {
+            "termino": "Coste laboral unitario",
+            "definicion": "Lo que cuesta a una empresa el trabajo necesario para producir una unidad."
+          }
+        ],
+        "ahora": "Si la productividad acelera en 2027."
+      },
+      "fuentes": [
+        {
+          "nombre": "Forbes: la competitividad regional",
+          "url": "https://forbes.es/ultima-hora/1095037/la-competitividad-regional-modera-su-crecimiento-en-2025-al-15-con-brechas-territoriales-segun-economistas/"
+        },
+        {
+          "nombre": "Europa Press (vía Press Digital): Galicia y Canarias",
+          "url": "https://www.pressdigital.es/articulo/economia/2026-12-22/6141896-competitividad-regional-modera-crecimiento-2025-15-brechas-territoriales-segun-economistas"
+        },
+        {
+          "nombre": "Empresa Exterior: el informe del Consejo General de Economistas",
+          "url": "https://empresaexterior.com/el-consejo-general-de-economistas-constata-una-nueva-desaceleracion-de-la-competitividad-regional-en-espana-al-15/"
+        },
+        {
+          "nombre": "Infobae: salarios y productividad",
+          "url": "https://www.infobae.com/espana/2026/12/22/los-salarios-suben-diez-veces-mas-que-la-productividad-en-espana-y-la-brecha-economica-entre-comunidades-se-enquista/"
+        }
+      ]
+    },
+    {
+      "tema": "Lotería",
+      "titulo": "Tienes hasta marzo para cobrar tu décimo: si no, el dinero va a Hacienda",
+      "cifra": {
+        "valor": "212 millones",
+        "texto": "Premios de Navidad sin cobrar desde 2012"
+      },
+      "resumen": "Los premios de la Lotería de Navidad caducan a los tres meses del sorteo. Para este año, el plazo acaba el 22 de marzo de 2027, según Forbes. Desde 2012, se han quedado sin cobrar casi 212 millones de euros en premios de este sorteo, según The Objective.",
+      "porque": "Cada año se pierden millones por décimos olvidados en un cajón.",
+      "teAfecta": "Revisa todos tus décimos y participaciones, incluso los compartidos o el reintegro de 20 euros.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Qué pasa con ese dinero. No se vuelve a sortear ni va a ningún bote: pasa íntegro al Tesoro Público.",
+          "Cuánto se pierde. Unos 16,3 millones de euros al año de media, según The Objective.",
+          "Los premios. El sorteo repartió 2.870 millones de euros, desde los 20 euros del reintegro hasta los 400.000 euros por décimo del Gordo, según Infobae."
+        ],
+        "claves": [
+          "Plazo: tres meses",
+          "Hasta el 22 de marzo",
+          "212 millones perdidos desde 2012"
+        ],
+        "glosario": [
+          {
+            "termino": "Reintegro",
+            "definicion": "Premio que devuelve lo jugado: 20 euros por décimo en este sorteo."
+          },
+          {
+            "termino": "Tesoro Público",
+            "definicion": "La caja del Estado, que gestiona sus ingresos y pagos."
+          }
+        ],
+        "ahora": "El Sorteo del Niño, el 6 de enero."
+      },
+      "fuentes": [
+        {
+          "nombre": "Forbes: si me toca el Gordo, ¿qué hago?",
+          "url": "https://forbes.es/actualidad/1094425/loteria-navidad-premio-no-reclamado-bizum/"
+        },
+        {
+          "nombre": "Infobae: los premios no reclamados",
+          "url": "https://www.infobae.com/espana/2026/12/23/que-pasa-con-los-premios-no-reclamados-de-la-loteria-de-navidad-de-2026/"
+        },
+        {
+          "nombre": "The Objective: 212 millones sin cobrar",
+          "url": "https://theobjective.com/economia/2026-12-16/loteria-navidad-acumula-212-millones-premios-nadie-ha-reclamado/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,19 @@
 {
   "ediciones": [
     {
+      "fecha": "2026-12-24",
+      "numero": 37,
+      "resumen": "Edición de Nochebuena: nuevas Cortes, mensaje del Rey, tregua en Ucrania, la ONU elige a su primera secretaria general y el Dow Jones supera los 50.000",
+      "secciones": [
+        "espana",
+        "economia",
+        "internacional",
+        "sociedad",
+        "ciencia",
+        "deportes"
+      ]
+    },
+    {
       "fecha": "2026-12-23",
       "numero": 36,
       "resumen": "Nuevas Cortes, el Gordo en Aranda, Starship, PIB, ley de chips y tregua en Ucrania",

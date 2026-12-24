@@ -1,6 +1,11 @@
 {
   "ediciones": [
     {
+      "fecha": "2026-12-24",
+      "numero": 29,
+      "titular": "El Dow Jones supera los 50.000 puntos, el IBEX 35 encadena cinco subidas y el euro cierra su peor año desde 2015"
+    },
+    {
       "fecha": "2026-12-23",
       "numero": 28,
       "titular": "El IBEX 35 sube mientras Wall Street cae por los chips; la economía creció un 0,7% en verano"
