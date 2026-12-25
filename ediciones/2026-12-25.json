@@ -1,0 +1,456 @@
+{
+  "fecha": "2026-12-25",
+  "numero": 38,
+  "minutos": 6,
+  "titular": "El Rey pide no dejar a los jóvenes «un país enfadado y dividido» y el Papa reclama un «despertar» por los niños en guerra.",
+  "entradilla": "¡Feliz Navidad! Hoy, el mensaje del Rey y las reacciones de los partidos, el «urbi et orbi» del Papa, el final de la tregua en Ucrania, el misil ruso derribado en Finlandia y la amenaza de Irán sobre el petróleo. Además, la primera huelga nacional de repartidores, la bolsa encadena seis subidas, la deuda baja del 100% del PIB y la NBA celebra la Navidad sin Doncic.",
+  "dato": {
+    "seccion": "sociedad",
+    "cifra": "33 horas",
+    "frase": "Es lo que dura la primera huelga nacional de repartidores de Glovo, Uber Eats y Just Eat, que empezó a medianoche y acaba mañana a las 9:00.",
+    "detalle": "Habrá un segundo paro igual en Año Nuevo, del 1 de enero a las 00:00 al 2 de enero a las 9:00."
+  },
+  "audio": {
+    "url": "/assets/audio/2026-12-25.mp3",
+    "duracion": "5:11"
+  },
+  "noticias": [
+    {
+      "seccion": "espana",
+      "titulo": "El Rey pide respeto y concordia para la nueva legislatura: «No merecéis heredar un país enfadado y dividido»",
+      "partidos": [],
+      "resumen": "Felipe VI centró su mensaje de Nochebuena en las tragedias del año y en un llamamiento a frenar la polarización ante el nuevo ciclo político. Habló también de vivienda, poder adquisitivo, inmigración e inteligencia artificial.",
+      "porque": "Es el discurso más visto del jefe del Estado y llega justo antes de la ronda de consultas para la investidura.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Las tragedias. Empezó recordando los accidentes ferroviarios de Adamuz y Urda, el asalto masivo a la frontera de Ceuta y los incendios forestales, según Don Porqué.",
+          "Los jóvenes. Se dirigió a ellos: no merecen heredar un país enfadado y dividido, sino una España cohesionada, según El Debate.",
+          "La economía. Expresó su preocupación por la brecha económica y por la sensación de deterioro del Estado de bienestar, pese al crecimiento y la creación de empleo. También alertó sobre la crisis de la vivienda.",
+          "Otros temas. Advirtió del impacto de la inteligencia artificial en el empleo, la privacidad y las libertades, y pidió una política migratoria que respete la ley, la dignidad de los inmigrantes y su integración, según La Región.",
+          "El símbolo. El hilo del discurso fue «El abrazo», el cuadro de Juan Genovés que simbolizó la reconciliación durante la Transición, según EFE."
+        ],
+        "claves": [
+          "Llamamiento a la concordia",
+          "Vivienda, IA e inmigración",
+          "«El abrazo», de Genovés"
+        ],
+        "ahora": "Las consultas del Rey para la investidura, el lunes y el martes."
+      },
+      "fuentes": [
+        {
+          "nombre": "La Región: el mensaje del Rey, en frases",
+          "url": "https://www.laregion.es/espana/mensaje-navidad-felipe-vi-frases_1_20261224-4543107.html"
+        },
+        {
+          "nombre": "El Debate: las frases clave",
+          "url": "https://www.eldebate.com/espana/casa-real/20261224/frases-clave-mensaje-rey_494777.html"
+        },
+        {
+          "nombre": "Demócrata: el discurso íntegro",
+          "url": "https://www.democrata.es/politica/discurso-rey-navidad-2026-integro/"
+        },
+        {
+          "nombre": "Don Porqué: el «abrazo» de Genovés",
+          "url": "https://donporque.com/mensaje-navidad-rey-2026-claves/"
+        },
+        {
+          "nombre": "EFE (vía Infobae): hoy será noticia",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/24/hoy-sera-noticia-viernes-25-de-diciembre/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-25-abrazo.svg"
+    },
+    {
+      "seccion": "espana",
+      "titulo": "El PP y el PSOE respaldan el discurso del Rey; ERC, IU, BNG y Frente Amplio lo critican",
+      "partidos": [
+        "pp",
+        "psoe",
+        "erc",
+        "fa"
+      ],
+      "resumen": "El PP y el PSOE apoyaron el mensaje de Navidad del Rey, mientras ERC, Izquierda Unida, el BNG y Frente Amplio lo criticaron. ERC y el BNG han anunciado que no acudirán a la ronda de consultas para la investidura.",
+      "porque": "Las reacciones anticipan el clima en el que arranca la nueva legislatura.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "A favor. Alberto Núñez Feijóo calificó el discurso de «lúcido y reconfortante» y consideró certero el diagnóstico del Rey, según Moncloa.com.",
+          "En contra. Gabriel Rufián (ERC) ironizó con que el arranque parecía «un vídeo de Idealista» y recordó que «El abrazo» alude a los presos políticos del franquismo. Antonio Maíllo (IU) dijo que no hay abrazo que tape la corrupción, según Fuentes Informadas.",
+          "Más críticas. La portavoz del PNV, Maribel Vaquero, lo resumió como «lo de siempre», y el líder de Podemos Euskadi criticó que el Rey hablara de vivienda «desde un palacio», según EFE.",
+          "Las consultas. El Rey abrirá el lunes la ronda de contactos con los partidos para proponer un candidato a la investidura."
+        ],
+        "claves": [
+          "PP y PSOE, a favor",
+          "ERC, IU, BNG y Frente Amplio, en contra",
+          "ERC y BNG no irán a las consultas"
+        ],
+        "ahora": "La ronda de consultas del lunes 28 y el martes 29."
+      },
+      "fuentes": [
+        {
+          "nombre": "Moncloa.com: quién respalda y quién critica el discurso",
+          "url": "https://www.moncloa.com/2026/12/25/reacciones-discurso-navidad-rey-partidos-3493601/"
+        },
+        {
+          "nombre": "Fuentes Informadas: las reacciones de los partidos",
+          "url": "https://fuentesinformadas.com/reacciones-discurso-del-rey-navidad-2026"
+        },
+        {
+          "nombre": "EFE (vía Infobae): temas del día",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/25/temas-del-dia-de-efe-espana-del-viernes-25-de-diciembre-1330-horas/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-25-bocadillos.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "El Papa pide un «despertar» de las conciencias por los niños de Ucrania, Gaza y Sudán",
+      "partidos": [],
+      "resumen": "León XIV dedicó su mensaje de Navidad «urbi et orbi» a los niños que sufren las guerras y pidió recuperar «la conciencia de lo que significa ser humanos». Lo pronunció desde el balcón central de la basílica de San Pedro.",
+      "porque": "Es el mensaje más seguido del mundo católico y un llamamiento a la paz en plenas fiestas.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El lema. Tomó una frase de san Agustín: «¡Despierta, hombre; por ti Dios se hizo hombre!», según el texto publicado por el Vaticano.",
+          "Los niños. Habló de la oscuridad y el frío que sufren los niños en las guerras, y nombró de forma explícita a Ucrania, Gaza y Sudán.",
+          "El derecho humanitario. Denunció sus graves violaciones en los conflictos armados, según RTVC.",
+          "La plaza. Por la mañana presidió la misa de Navidad en San Pedro. Más de 30.000 personas escucharon su mensaje, según el Diario de Yucatán.",
+          "El cierre. Terminó pidiendo paz «a nuestros corazones, a nuestras familias, a nuestros países y al mundo entero»."
+        ],
+        "claves": [
+          "«Despierta, hombre»",
+          "Ucrania, Gaza y Sudán",
+          "Más de 30.000 personas"
+        ],
+        "ahora": "El mensaje del Papa por la Jornada Mundial de la Paz, el 1 de enero."
+      },
+      "fuentes": [
+        {
+          "nombre": "Vaticano: el mensaje «urbi et orbi»",
+          "url": "https://www.vatican.va/content/leo-xiv/es/messages/urbi/documents/20261225-urbi-et-orbi-natale.html"
+        },
+        {
+          "nombre": "RTVC: el sufrimiento de los niños en las guerras",
+          "url": "https://rtvc.es/mensaje-navidad-papa-leon-xiv-urbi-et-orbi-25-diciembre-2026/"
+        },
+        {
+          "nombre": "Diario de Yucatán: más de 30.000 personas",
+          "url": "https://www.yucatan.com.mx/mundo/2026/12/25/papa-leon-xiv-en-misa-de-navidad-este-fue-su-mensaje-durante-la-bendicion-urbi-et-orbi.html"
+        },
+        {
+          "nombre": "Tu Diario Huánuco: las claves del mensaje",
+          "url": "https://tudiariohuanuco.pe/internacional/urbi-et-orbi-2026-claves-mensaje-navidad-leon-xiv-peru/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-25-logia.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "Acaba esta noche la tregua de Navidad en Ucrania, entre acusaciones de violaciones",
+      "partidos": [],
+      "resumen": "La tregua de 48 horas entre Rusia y Ucrania termina hoy a las 22:01 (hora peninsular). Las dos partes se acusan de violarla, aunque no ha habido grandes ataques. Rusia no ha respondido a la propuesta de Ucrania de alargarla.",
+      "porque": "Es la primera pausa pactada en los combates en mucho tiempo, y su balance pesa en las negociaciones de paz.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Las acusaciones. El Ministerio de Defensa ruso acusa a Ucrania de haber violado la tregua 3.556 veces, según AFP. El Estado Mayor ucraniano contabiliza 101 ofensivas rusas, según Libertad Digital.",
+          "La versión del Kremlin. Su portavoz, Dmitri Peskov, aseguró que el alto el fuego «está funcionando» pese a algunas infracciones, según EFE.",
+          "La versión de Kiev. Volodímir Zelenski denunció violaciones rusas, aunque los dos países coinciden en que no hubo ataques de gran envergadura, según KCH FM.",
+          "¿Más tiempo? Zelenski propuso alargar la tregua, y varios líderes europeos lo piden, pero Moscú no ha dado señales de aceptarlo.",
+          "Las próximas. Habrá otras dos treguas: del 31 de diciembre al 2 de enero y del 6 al 8 de enero."
+        ],
+        "claves": [
+          "Termina hoy, 22:01",
+          "Acusaciones cruzadas",
+          "Sin grandes ataques"
+        ],
+        "ahora": "Si se reanudan los combates tras la tregua."
+      },
+      "fuentes": [
+        {
+          "nombre": "AFP (vía Swissinfo): denuncias antes del final",
+          "url": "https://www.swissinfo.ch/spa/ucrania-y-rusia-denuncian-violaciones-horas-antes-del-fin-de-la-tregua-navide%C3%B1a/92595664"
+        },
+        {
+          "nombre": "EFE (vía Infobae): el Kremlin dice que se respeta",
+          "url": "https://www.infobae.com/america/agencias/2026/12/25/el-kremlin-insiste-en-que-la-tregua-por-navidad-catolica-se-esta-respetando/"
+        },
+        {
+          "nombre": "Libertad Digital: cientos de violaciones",
+          "url": "https://www.libertaddigital.com/internacional/europa/2026-12-25/ucrania-y-rusia-se-acusan-mutuamente-de-cientos-de-violaciones-de-la-tregua-de-navidad-7509751/"
+        },
+        {
+          "nombre": "KCH FM: la tregua resiste",
+          "url": "https://kchcomunicacion.com/2026/12/25/tregua-navidena-en-ucrania-resiste-pese-a-quejas-de-violaciones/"
+        },
+        {
+          "nombre": "Examedia: Zelenski propone alargarla",
+          "url": "https://www.examedia.com.ar/portada/post/88494335"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-25-reloj.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "Finlandia derriba un misil de crucero «muy probablemente» ruso",
+      "partidos": [],
+      "resumen": "El objeto que entró el miércoles en el espacio aéreo finlandés desde Rusia y fue derribado era «muy probablemente» un misil de crucero ruso Kh-101 con explosivos, según el presidente de Finlandia, Alexander Stubb. Descarta, por ahora, que fuera un ataque deliberado.",
+      "porque": "Es el primer derribo de este tipo en la región nórdico-báltica, en plena tensión entre Rusia y la OTAN.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El derribo. Dos cazas F/A-18 Hornet lo interceptaron sobre una zona boscosa y deshabitada de Pyhäjärvi, sin heridos, según El Español.",
+          "El arma. Es un misil que Rusia ha usado en ataques contra ciudades e instalaciones energéticas de Ucrania. Habría sido lanzado desde un avión, según Libertad Digital.",
+          "¿Deliberado? Stubb dijo que nada permite pensar que fuera un ataque dirigido contra Finlandia y que el país no se enfrenta a una amenaza militar directa, según AFP.",
+          "La protesta. La ministra de Exteriores, Elina Valtonen, convocó al embajador ruso y le pidió explicaciones por una violación del espacio aéreo «grave e inusual»."
+        ],
+        "claves": [
+          "Misil Kh-101",
+          "Derribado por dos F/A-18",
+          "Embajador ruso, convocado"
+        ],
+        "ahora": "La respuesta de Rusia a Finlandia."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Español: el primer derribo de este tipo en la región",
+          "url": "https://www.elespanol.com/mundo/europa/20261225/finlandia-derriba-misil-crucero-probablemente-ruso-descarta-ahora-ataque-deliberado/1003744507409_0.html"
+        },
+        {
+          "nombre": "AFP (vía Yahoo): «nada indica que sea deliberado»",
+          "url": "https://es-us.noticias.yahoo.com/finlandia-sospecha-artefacto-derribado-misil-141657813.html"
+        },
+        {
+          "nombre": "El Litoral: el embajador ruso, convocado",
+          "url": "https://www.ellitoral.com/internacionales/finlandia-kh-101-rusia-misildecrucero-alexanderstubb-pyhajarvi-petteriorpo-helsinki-otan-espacioaereo_0_F5ohkjUDzT.html"
+        },
+        {
+          "nombre": "Libertad Digital: lanzado desde una aeronave",
+          "url": "https://www.libertaddigital.com/defensa/2026-12-25/finlandia-derriba-un-misil-de-crucero-kh-101-ruso-y-convoca-al-embajador-ante-este-incidente-excepcional-7509772/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-25-radar.svg"
+    },
+    {
+      "seccion": "internacional",
+      "titulo": "Irán amenaza con paralizar el petróleo de Oriente Medio si vuelve a ser atacado",
+      "partidos": [],
+      "resumen": "La Guardia Revolucionaria iraní amenazó con paralizar durante dos o tres años la producción de petróleo y gas de todo Oriente Medio si se reanudan los ataques aéreos contra Irán. Responde a Donald Trump, que dice contemplar una nueva ofensiva, aunque no la considera urgente.",
+      "porque": "Oriente Medio produce buena parte del petróleo del mundo: cualquier amenaza a su suministro puede encarecer la energía.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "La cifra. Según la Guardia Revolucionaria, se pararía la producción diaria de 25 millones de barriles de petróleo y 2.000 millones de metros cúbicos de gas natural en la región, según EFE.",
+          "El mensaje. Iba dirigido al pueblo estadounidense con motivo de la Navidad, según el Diario de Santiago.",
+          "Más amenazas. Avisó de consecuencias «devastadoras» para las economías occidentales y de que las inversiones de EE. UU. en inteligencia artificial quedarían «reducidas a cenizas», según El Nacional.",
+          "Washington. Trump asegura que contempla nuevos ataques, pero no considera urgente una ofensiva."
+        ],
+        "claves": [
+          "Amenaza de 2 o 3 años",
+          "25 millones de barriles al día",
+          "Trump: no es urgente"
+        ],
+        "ahora": "Cómo reaccionan los mercados al reabrir el lunes."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Yahoo): la amenaza de Irán",
+          "url": "https://es-us.noticias.yahoo.com/ir%C3%A1n-amenaza-paralizar-producci%C3%B3n-regional-091143225.html"
+        },
+        {
+          "nombre": "EFE (vía Mundo UR): 25 millones de barriles",
+          "url": "https://mundour.com/2026/12/25/iran-amenazo-con-paralizar-la-produccion-regional-de-petroleo-y-gas-si-es-atacado-de-nuevo/"
+        },
+        {
+          "nombre": "Diario de Santiago: un mensaje por Navidad",
+          "url": "https://www.diariodesantiago.es/mundo/iran-amenaza-con-paralizar-durante-anos-la-produccion-de-petroleo-y-gas-de-oriente-medio-si-vuelve-a-ser-atacado/"
+        },
+        {
+          "nombre": "El Nacional: las inversiones en IA",
+          "url": "https://www.elnacional.com/2026/12/iran-amenaza-con-paralizar-la-produccion-regional-de-petroleo-y-gas-si-es-atacado-de-nuevo/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-25-barril.svg"
+    },
+    {
+      "seccion": "sociedad",
+      "titulo": "Primera huelga nacional de repartidores: Glovo, Uber Eats y Just Eat paran 33 horas en Navidad",
+      "partidos": [],
+      "resumen": "Los repartidores de Glovo, Uber Eats y Just Eat y de sus subcontratas están llamados hoy a la primera huelga estatal del sector, convocada por CCOO y a la que se ha sumado CGT. Dura desde las 00:00 hasta las 9:00 de mañana, y habrá otra igual en Año Nuevo.",
+      "porque": "Es la primera vez que el reparto a domicilio para en toda España, y coincide con los días de más pedidos.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Qué piden. Cobrar el kilometraje real, pluses por nocturnidad y peligrosidad y el fin de las sanciones automáticas del algoritmo, según El Cotidiano. Reclaman también un convenio propio: denuncian que muchas empresas aplican uno caducado desde 2006.",
+          "Las denuncias. CCOO ha denunciado ante la Inspección de Trabajo a Glovo, Uber Eats y una veintena de subcontratas por presuntas maniobras para obstaculizar la huelga, según El Boletín.",
+          "El seguimiento. A media mañana no había datos oficiales de seguimiento ni respuesta pública de las plataformas, según Infomigrante.",
+          "A los clientes. Los sindicatos piden no hacer pedidos durante los paros."
+        ],
+        "claves": [
+          "Hasta mañana a las 9:00",
+          "Otro paro el 1 de enero",
+          "Convenio caducado desde 2006"
+        ],
+        "ahora": "El seguimiento de la huelga y la respuesta de las plataformas."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Boletín: la primera huelga nacional de los riders",
+          "url": "https://www.elboletin.com/los-riders-estrenan-su-primera-huelga-nacional-en-navidad-contra-la-precariedad-laboral-de-glovo-uber-eats-y-just-eat/"
+        },
+        {
+          "nombre": "El Mira: un convenio caducado desde 2006",
+          "url": "https://www.elmira.es/articulo/andalucia/repartidores-glovo-uber-eats-just-eat-convocan-66-horas-huelga-navidad-ano-nuevo/20261225102418637495.html"
+        },
+        {
+          "nombre": "El Cotidiano: qué reclaman",
+          "url": "https://elcotidiano.es/los-repartidores-de-glovo-uber-eats-y-just-eat-en-huelga-hasta-las-900-del-sabado/"
+        },
+        {
+          "nombre": "Infomigrante: sin datos oficiales de seguimiento",
+          "url": "https://infomigrante.es/2026/12/25/huelga-repartidores-glovo-25-diciembre-que-reclaman/"
+        },
+        {
+          "nombre": "Gasteiz Berri: CCOO y CGT piden no hacer pedidos",
+          "url": "https://gasteizberri.com/2026/12/huelga-repartidores-glovo-vitoria-25-diciembre/"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-25-mochila.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "El IBEX 35 cierra Nochebuena con seis subidas seguidas, su mejor racha desde agosto",
+      "partidos": [],
+      "resumen": "El IBEX 35 subió un 0,35% en la sesión corta de Nochebuena, hasta 19.532,3 puntos, y suma seis días al alza. En Wall Street, el Dow Jones ganó un 0,86% y cerró en 50.539 puntos. Hoy las bolsas están cerradas y vuelven el lunes 28.",
+      "porque": "Las subidas reflejan el optimismo de los inversores tras la prórroga de la tregua comercial entre EE. UU. y China.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Los que más subieron. Banco Sabadell (+1,61%), Grifols (+1,24%) y Banco Santander (+1%), según The Objective.",
+          "Hacia los 20.000. Al IBEX 35 le faltan 467,7 puntos, un 2,4%, para volver a los 20.000, y solo le quedan cuatro sesiones en el año, según PC Bolsa.",
+          "Wall Street. El S&P 500 subió un 0,71%, hasta 7.431 puntos, su mejor cierre en seis semanas, y el Nasdaq, un 0,63%. Fue su segunda semana seguida de ganancias, según El Boletín.",
+          "El calendario. La bolsa española vuelve a abrir el lunes 28, y el 31 de diciembre también tendrá sesión corta, hasta las 14:00."
+        ],
+        "claves": [
+          "IBEX 35: 19.532,3",
+          "Seis subidas seguidas",
+          "Dow Jones: 50.539"
+        ],
+        "ahora": "Si el IBEX 35 cierra el año por encima de los 20.000."
+      },
+      "fuentes": [
+        {
+          "nombre": "The Objective: el IBEX 35 supera los 19.500",
+          "url": "https://theobjective.com/economia/2026-12-24/bolsa-cierra-nochebuena-19500-puntos/"
+        },
+        {
+          "nombre": "Herqles: la mejor racha desde agosto",
+          "url": "https://herqles.com/2026/12/24/analisis-mercados-24-de-diciembre-de-2026/"
+        },
+        {
+          "nombre": "El Folio: la bolsa vuelve el 28 de diciembre",
+          "url": "https://elfolio.es/ibex-35-nochebuena-2026/"
+        },
+        {
+          "nombre": "PC Bolsa: lo que le falta para los 20.000",
+          "url": "https://pcbolsa.com/Noticia/14970/El-Ibex-35-llega-a-Nochebuena-con-una-racha-que-no-vivia-desde-agosto-esto-es-lo-que-le-falta-para-volver-a-los-20000"
+        },
+        {
+          "nombre": "El Boletín: dos semanas de subidas en Wall Street",
+          "url": "https://www.elboletin.com/wall-street-encadena-dos-semanas-de-ganancias-al-calor-de-las-tecnologicas-y-la-tregua-entre-eeuu-y-china/"
+        },
+        {
+          "nombre": "TheStreet (en inglés): el mejor cierre en seis semanas",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-24"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-25-escalera.svg"
+    },
+    {
+      "seccion": "economia",
+      "titulo": "La deuda pública bajará del 100% del PIB por primera vez desde 2020",
+      "partidos": [],
+      "resumen": "La deuda pública se situará por debajo del 100% del PIB al cierre de 2026, por primera vez desde 2020, según el Tesoro. En octubre ya estaba en el 98,9%, según el Banco de España.",
+      "porque": "Cuanta menos deuda en relación con lo que produce el país, menos dinero se va en intereses y más margen hay ante una crisis.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "Por qué baja. El dato es un porcentaje: baja porque la economía crece más deprisa que la deuda, aunque la deuda sigue aumentando en euros.",
+          "Los tipos. El BCE ha subido los tipos 75 puntos básicos este año, hasta el 2,75%. Aun así, la prima de riesgo española se ha mantenido relativamente estable, según el Tesoro.",
+          "2027. El Tesoro prevé emitir 307.089 millones de euros en deuda el año que viene, un 7% más que en 2026, sobre todo por el mayor volumen de vencimientos.",
+          "La comparación. Al cierre de 2025, la deuda española era del 100,7% del PIB, frente al 87,4% de la media de la zona euro, según el Banco de España."
+        ],
+        "claves": [
+          "Por debajo del 100% del PIB",
+          "Octubre: 98,9%",
+          "2027: 307.089 millones en emisiones"
+        ],
+        "ahora": "El dato de deuda de cierre de año."
+      },
+      "fuentes": [
+        {
+          "nombre": "La Moncloa: la estrategia del Tesoro para 2027",
+          "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/economia-comercio-empresa/Paginas/2026/211226-tesoro-demanda-estrategia.aspx"
+        },
+        {
+          "nombre": "Banco de España: la deuda de octubre",
+          "url": "https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/NotasInformativas/26/presbe2026-121.pdf"
+        },
+        {
+          "nombre": "Banco de España: la deuda al cierre de 2025",
+          "url": "https://www.bde.es/wbe/es/publicaciones/informacion-estadistica/notas-estadisticas/la-evolucion-de-la-deuda-publica-en-espana-en-2025.html"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-25-deuda.svg"
+    },
+    {
+      "seccion": "deportes",
+      "titulo": "La NBA celebra su tradicional jornada de Navidad, sin Doncic en el reencuentro con LeBron",
+      "partidos": [],
+      "resumen": "La NBA juega hoy cinco partidos en su tradicional jornada navideña. El más esperado, Lakers-76ers a las 23:00 (hora peninsular), llega sin Luka Doncic, baja por una contusión en el cuádriceps derecho.",
+      "porque": "La jornada de Navidad es uno de los grandes escaparates de la NBA, con sus figuras en el centro.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El reencuentro. Es el primer duelo de los Lakers contra LeBron James desde que se fue a los 76ers el verano pasado, tras ocho temporadas y el anillo de 2020, según EFE.",
+          "La lesión. Doncic se lesionó el miércoles ante los Denver Nuggets. Es el máximo anotador de la temporada, con 36 puntos por partido.",
+          "Su temporada. Ha jugado 25 de los 30 partidos de los Lakers, que han ganado cuatro de los cinco que han jugado sin él, según Solobasket.",
+          "Los premios. Para optar al MVP hay que jugar al menos 65 partidos: Doncic aún podría perderse 11 más, según Basquetplus."
+        ],
+        "claves": [
+          "Cinco partidos de Navidad",
+          "Lakers-76ers, 23:00",
+          "Doncic, baja"
+        ],
+        "ahora": "El regreso de Doncic."
+      },
+      "fuentes": [
+        {
+          "nombre": "Solobasket: Doncic se pierde el duelo con LeBron",
+          "url": "https://www.solobasket.com/nba/doncic-baja-navidad-lebron-76ers-lakers"
+        },
+        {
+          "nombre": "La Brújula 24: cinco partidos de Navidad",
+          "url": "https://www.labrujula24.com/notas/2026/12/25/navidad-a-puro-basquet-la-nba-ofrece-cinco-partidos-con-sus-grandes-figuras-n537055/"
+        },
+        {
+          "nombre": "EFE (vía La Verdad): 36 puntos de media",
+          "url": "https://www.laverdadpa.com/doncic-se-pierde-por-lesion-en-el-cuadriceps-el-reencuentro-con-lebron-en-dia-de-navidad/"
+        },
+        {
+          "nombre": "Basquetplus: la regla de los 65 partidos",
+          "url": "https://basquetplus.com/nba-los-angeles-lakers-luka-doncic-navidad-baja"
+        }
+      ],
+      "ilustracion": "assets/ilustraciones/2026-12-25-canasta.svg"
+    }
+  ],
+  "bulo": {
+    "titulo": "Una cucharilla en la botella de cava evita que pierda el gas",
+    "texto": "Es falso. Por muchas veces que lo hayas visto, ningún cubierto impide que una bebida con burbujas se quede sin gas. Lo comprobó un experimento con 26 botellas descorchadas y conservadas de distintas formas.",
+    "verificador": "Maldita.es",
+    "url": "https://maldita.es/malditaciencia/20261224/maldita-nochebuena-mitos-y-bulos-para-que-no-te-la-cuelen-en-las-cenas/",
+    "nota": "Lo que sí ayuda es cerrar bien la botella y guardarla en la nevera."
+  }
+}

@@ -1,6 +1,18 @@
 {
   "ediciones": [
     {
+      "fecha": "2026-12-25",
+      "numero": 38,
+      "resumen": "Edición de Navidad: el mensaje del Rey, el «urbi et orbi» del Papa, fin de la tregua en Ucrania y huelga de repartidores",
+      "secciones": [
+        "espana",
+        "economia",
+        "internacional",
+        "sociedad",
+        "deportes"
+      ]
+    },
+    {
       "fecha": "2026-12-24",
       "numero": 37,
       "resumen": "Edición de Nochebuena: nuevas Cortes, mensaje del Rey, tregua en Ucrania, la ONU elige a su primera secretaria general y el Dow Jones supera los 50.000",

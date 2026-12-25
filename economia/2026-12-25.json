@@ -1,0 +1,340 @@
+{
+  "fecha": "2026-12-25",
+  "numero": 30,
+  "minutos": 10,
+  "titular": "Bolsas cerradas por Navidad tras seis subidas del IBEX 35; la deuda baja del 100% del PIB e Irán amenaza el petróleo",
+  "entradilla": "Las noticias económicas del día, explicadas desde cero. Pulsa «Abrir» en cada una para la versión larga, con un glosario y lo que significa para tu bolsillo.",
+  "dato": {
+    "cifra": "98,9%",
+    "frase": "Es la deuda pública española en relación con el PIB en octubre, según el Banco de España.",
+    "detalle": "El Tesoro prevé que cierre 2026 por debajo del 100% por primera vez desde 2020."
+  },
+  "noticias": [
+    {
+      "tema": "Divisas",
+      "titulo": "El euro se mantiene en torno a 1,07 dólares",
+      "cifra": {
+        "valor": "1,0695",
+        "texto": "Dólares por euro (referencia del BCE del día 24)"
+      },
+      "resumen": "El cambio de referencia del BCE del 24 de diciembre fijó el euro en 1,0695 dólares, un 0,16% más que el día anterior, según Kosovarja. Hoy, festivo, el BCE no publica cambio y los mercados de divisas apenas se mueven.",
+      "porque": "Un euro débil encarece todo lo que se paga en dólares, del petróleo a los viajes.",
+      "teAfecta": "Si compras en webs que cobran en dólares, cada euro te da unos 1,07 dólares, frente a casi 1,18 a principios de año.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El año. El euro se encamina a su peor año frente al dólar desde 2015, según XTB.",
+          "Hoy. Por la Navidad, los mercados están cerrados y el BCE no publica tipo de cambio de referencia.",
+          "Lo que viene. Los mercados vuelven a la actividad normal el lunes 28."
+        ],
+        "claves": [
+          "1,0695 dólares",
+          "+0,16% el día 24",
+          "Peor año desde 2015"
+        ],
+        "glosario": [
+          {
+            "termino": "Tipo de cambio de referencia",
+            "definicion": "El valor oficial que publica cada día laborable el BCE para el euro frente a otras monedas."
+          },
+          {
+            "termino": "Divisa",
+            "definicion": "Moneda de otro país."
+          }
+        ],
+        "ahora": "El cambio de cierre del año, el 31 de diciembre."
+      },
+      "fuentes": [
+        {
+          "nombre": "Kosovarja: el cambio de referencia del BCE",
+          "url": "https://www.kosovarja-ks.com/es/tipo-cambio-25-diciembre-2026/"
+        },
+        {
+          "nombre": "Infobae: el euro frente al dólar",
+          "url": "https://www.infobae.com/espana/2026/12/25/cotizacion-del-euro-frente-al-dolar-hoy-25-de-diciembre/"
+        },
+        {
+          "nombre": "XTB: el peor año del euro desde 2015",
+          "url": "https://www.xtb.com/lat/analisis-y-noticias/analisis-de-mercado/el-euro-se-encamina-a-su-peor-ano-frente-al-dolar-desde-2015"
+        }
+      ]
+    },
+    {
+      "tema": "Bolsa",
+      "titulo": "El IBEX 35 supera los 19.500 puntos y encadena seis subidas",
+      "cifra": {
+        "valor": "19.532,3",
+        "texto": "Puntos al cierre de Nochebuena"
+      },
+      "resumen": "En la sesión corta de Nochebuena, que terminó a las 14:00, el IBEX 35 subió un 0,35%, hasta 19.532,3 puntos. Son seis sesiones seguidas al alza, su mejor racha desde agosto.",
+      "porque": "El IBEX 35 resume la evolución de las 35 mayores empresas de la bolsa española.",
+      "teAfecta": "Si tienes un fondo o un plan de pensiones con acciones españolas, ha ganado valor en la última semana.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "La sesión. Abrió en 19.509,4 puntos y llegó a un máximo de 19.539,9, según El Periódico de Ceuta.",
+          "Los que más subieron. Banco Sabadell (+1,61%), Grifols (+1,24%) y Banco Santander (+1%), según The Objective.",
+          "El motivo. El optimismo tras la prórroga de la tregua comercial entre EE. UU. y China, en una jornada con muy poca actividad, según Europa Press.",
+          "Lo que falta. Le quedan 467,7 puntos para los 20.000, un 2,4%, y cuatro sesiones en el año, según PC Bolsa."
+        ],
+        "claves": [
+          "+0,35%",
+          "Seis subidas seguidas",
+          "A 467,7 puntos de los 20.000"
+        ],
+        "glosario": [
+          {
+            "termino": "Sesión reducida",
+            "definicion": "Día en que la bolsa cierra antes de lo habitual, como en Nochebuena y Nochevieja."
+          },
+          {
+            "termino": "Racha alcista",
+            "definicion": "Varios días seguidos de subidas."
+          }
+        ],
+        "ahora": "La vuelta de la bolsa, el lunes 28."
+      },
+      "fuentes": [
+        {
+          "nombre": "The Objective: el IBEX 35 supera los 19.500",
+          "url": "https://theobjective.com/economia/2026-12-24/bolsa-cierra-nochebuena-19500-puntos/"
+        },
+        {
+          "nombre": "El Periódico de Ceuta: apertura, máximo y cierre",
+          "url": "https://www.elperiodicodeceuta.es/cierre-ibex-35-24-de-diciembre-de-2026/"
+        },
+        {
+          "nombre": "Europa Press (vía Catalunya Press): seis jornadas al alza",
+          "url": "https://www.catalunyapress.es/articulo/economia/2026-12-24/6145168-ibex-35-encadena-seis-jornadas-alza-afianza-encima-19500-puntos"
+        },
+        {
+          "nombre": "PC Bolsa: lo que le falta para los 20.000",
+          "url": "https://pcbolsa.com/Noticia/14970/El-Ibex-35-llega-a-Nochebuena-con-una-racha-que-no-vivia-desde-agosto-esto-es-lo-que-le-falta-para-volver-a-los-20000"
+        },
+        {
+          "nombre": "Herqles: la mejor racha desde agosto",
+          "url": "https://herqles.com/2026/12/24/analisis-mercados-24-de-diciembre-de-2026/"
+        }
+      ]
+    },
+    {
+      "tema": "Wall Street",
+      "titulo": "Wall Street cierra Nochebuena en máximos de seis semanas",
+      "cifra": {
+        "valor": "50.539",
+        "texto": "Puntos del Dow Jones al cierre"
+      },
+      "resumen": "En una sesión recortada que terminó a la 1 de la tarde (hora de Nueva York), el Dow Jones subió un 0,86%, hasta 50.539 puntos; el S&P 500, un 0,71%, y el Nasdaq, un 0,63%. Hoy Wall Street está cerrado.",
+      "porque": "Wall Street es la bolsa más grande del mundo y su evolución influye en todas las demás.",
+      "teAfecta": "Si inviertes en fondos indexados globales, buena parte de tu dinero está en estas empresas.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El S&P 500. Cerró en 7.431 puntos, su mejor cierre en seis semanas, aunque sigue casi un 5% por debajo de su récord, según CNBC.",
+          "Subidas generalizadas. De las 500 empresas del índice, 438 subieron y solo 60 bajaron, según TheStreet.",
+          "La semana. El Dow Jones acumula una subida del 1,95%, el S&P 500, del 1,78%, y el Nasdaq, del 1,2%, según El Tiempo Latino."
+        ],
+        "claves": [
+          "Dow Jones: +0,86%",
+          "S&P 500: 7.431 puntos",
+          "Cerrado el 25"
+        ],
+        "glosario": [
+          {
+            "termino": "Rally de Papá Noel",
+            "definicion": "Tendencia de las bolsas a subir en los últimos días del año y los primeros de enero."
+          },
+          {
+            "termino": "Máximo histórico",
+            "definicion": "El nivel más alto que ha alcanzado nunca un índice."
+          }
+        ],
+        "ahora": "La reapertura, el lunes 28."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Boletín: dos semanas de subidas en Wall Street",
+          "url": "https://www.elboletin.com/wall-street-encadena-dos-semanas-de-ganancias-al-calor-de-las-tecnologicas-y-la-tregua-entre-eeuu-y-china/"
+        },
+        {
+          "nombre": "El Tiempo Latino: el Dow Jones sube 433 puntos",
+          "url": "https://eltiempolatino.com/2026/12/24/mercados/dow-jones-sube-433-puntos-hasta-50-539-en-nochebuena-s-p-500-0-71-y-nasdaq-0-63-avanzan-con-la-tregua-con-china/"
+        },
+        {
+          "nombre": "CNBC (en inglés): sesión recortada por Navidad",
+          "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+        },
+        {
+          "nombre": "TheStreet (en inglés): el mejor cierre en seis semanas",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-24"
+        },
+        {
+          "nombre": "Rosario Finanzas: Wall Street, cerrado el 25",
+          "url": "https://rosariofinanzas.ar/noticias/como-operara-wall-street-el-24-y-25-de-diciembre-s-p-500-nasdaq-y-dow-jones-con-jornada-reducida"
+        }
+      ]
+    },
+    {
+      "tema": "Deuda",
+      "titulo": "La deuda pública bajará del 100% del PIB por primera vez desde 2020",
+      "cifra": {
+        "valor": "98,9%",
+        "texto": "Deuda sobre el PIB en octubre"
+      },
+      "resumen": "El Tesoro prevé que la deuda pública cierre 2026 por debajo del 100% del PIB, por primera vez desde 2020. En octubre ya estaba en el 98,9%, según el Banco de España.",
+      "porque": "Cuanta menos deuda en relación con lo que produce el país, menos dinero se va en intereses y más margen hay ante una crisis.",
+      "teAfecta": "Los intereses de la deuda se pagan con impuestos: si pesa menos, hay más margen para servicios públicos.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "En euros sigue subiendo. La deuda aumentó en 51.400 millones de euros entre diciembre y octubre, según el Banco de España. El porcentaje baja porque el PIB crece más deprisa.",
+          "Los tipos. El BCE ha subido los tipos 75 puntos básicos este año, hasta el 2,75%, pero la prima de riesgo española se ha mantenido relativamente estable, según el Tesoro.",
+          "2027. El Tesoro emitirá 307.089 millones de euros en deuda, un 7% más, sobre todo para devolver la que vence.",
+          "En Europa. La media de la zona euro estaba en el 87,4% del PIB al cierre de 2025."
+        ],
+        "claves": [
+          "Por debajo del 100% del PIB",
+          "Octubre: 98,9%",
+          "307.089 millones en emisiones en 2027"
+        ],
+        "glosario": [
+          {
+            "termino": "Deuda pública",
+            "definicion": "Lo que deben todas las administraciones del país: Estado, comunidades, ayuntamientos y Seguridad Social."
+          },
+          {
+            "termino": "Prima de riesgo",
+            "definicion": "Lo que paga España de más que Alemania por endeudarse a diez años."
+          },
+          {
+            "termino": "Punto básico",
+            "definicion": "Una centésima de punto porcentual: 75 puntos básicos son 0,75 puntos."
+          }
+        ],
+        "ahora": "El dato de deuda de cierre de 2026."
+      },
+      "fuentes": [
+        {
+          "nombre": "La Moncloa: la estrategia del Tesoro para 2027",
+          "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/economia-comercio-empresa/Paginas/2026/211226-tesoro-demanda-estrategia.aspx"
+        },
+        {
+          "nombre": "Banco de España: la deuda de octubre",
+          "url": "https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/NotasInformativas/26/presbe2026-121.pdf"
+        },
+        {
+          "nombre": "Banco de España: la deuda al cierre de 2025",
+          "url": "https://www.bde.es/wbe/es/publicaciones/informacion-estadistica/notas-estadisticas/la-evolucion-de-la-deuda-publica-en-espana-en-2025.html"
+        }
+      ]
+    },
+    {
+      "tema": "Energía",
+      "titulo": "Irán amenaza con paralizar el petróleo y el gas de Oriente Medio",
+      "cifra": {
+        "valor": "25 millones",
+        "texto": "Barriles diarios que dice que pararía"
+      },
+      "resumen": "La Guardia Revolucionaria iraní amenazó con paralizar durante dos o tres años la producción de petróleo y gas de Oriente Medio si se reanudan los ataques aéreos contra Irán, después de que Donald Trump dijera que contempla una nueva ofensiva.",
+      "porque": "Una interrupción del suministro de Oriente Medio dispararía los precios de la energía en todo el mundo.",
+      "teAfecta": "El precio del petróleo influye en lo que pagas por la gasolina, la calefacción y el transporte de casi todo lo que compras.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "La amenaza. Dice que se pararía la producción diaria de 25 millones de barriles de petróleo y 2.000 millones de metros cúbicos de gas natural, según EFE.",
+          "El tono. Habló de consecuencias «devastadoras» para las economías occidentales.",
+          "Washington. Trump contempla nuevos ataques, pero no considera urgente una ofensiva.",
+          "Los mercados. Están cerrados por Navidad: la reacción llegará cuando reabran el lunes."
+        ],
+        "claves": [
+          "Amenaza de 2 o 3 años",
+          "25 millones de barriles al día",
+          "Trump: no es urgente"
+        ],
+        "glosario": [
+          {
+            "termino": "Barril",
+            "definicion": "Unidad de medida del petróleo: unos 159 litros."
+          },
+          {
+            "termino": "Guardia Revolucionaria",
+            "definicion": "Cuerpo militar de élite de Irán, distinto del ejército regular."
+          }
+        ],
+        "ahora": "El precio del petróleo al reabrir los mercados."
+      },
+      "fuentes": [
+        {
+          "nombre": "EFE (vía Yahoo): la amenaza de Irán",
+          "url": "https://es-us.noticias.yahoo.com/ir%C3%A1n-amenaza-paralizar-producci%C3%B3n-regional-091143225.html"
+        },
+        {
+          "nombre": "EFE (vía Mundo UR): 25 millones de barriles",
+          "url": "https://mundour.com/2026/12/25/iran-amenazo-con-paralizar-la-produccion-regional-de-petroleo-y-gas-si-es-atacado-de-nuevo/"
+        },
+        {
+          "nombre": "Diario de Santiago: un mensaje por Navidad",
+          "url": "https://www.diariodesantiago.es/mundo/iran-amenaza-con-paralizar-durante-anos-la-produccion-de-petroleo-y-gas-de-oriente-medio-si-vuelve-a-ser-atacado/"
+        },
+        {
+          "nombre": "El Nacional: las inversiones en IA",
+          "url": "https://www.elnacional.com/2026/12/iran-amenaza-con-paralizar-la-produccion-regional-de-petroleo-y-gas-si-es-atacado-de-nuevo/"
+        }
+      ]
+    },
+    {
+      "tema": "Empleo",
+      "titulo": "Los repartidores van a la huelga por cobrar el kilometraje y tener convenio propio",
+      "cifra": {
+        "valor": "66 horas",
+        "texto": "De huelga entre Navidad y Año Nuevo"
+      },
+      "resumen": "Los repartidores de Glovo, Uber Eats y Just Eat están en huelga desde la medianoche hasta mañana a las 9:00, y repetirán en Año Nuevo. En total, 66 horas de paro en los días de más pedidos.",
+      "porque": "El reparto a domicilio es uno de los sectores que más ha crecido y uno de los que tiene condiciones laborales más discutidas.",
+      "teAfecta": "Si pides comida a domicilio hoy o el 1 de enero, puede haber retrasos o menos repartidores disponibles.",
+      "minutosMas": 1,
+      "detalle": {
+        "parrafos": [
+          "El kilometraje. Reclaman cobrar el trayecto real, incluido el que hacen hasta el restaurante, según Gasteiz Berri.",
+          "El convenio. Denuncian que muchas empresas aplican un convenio caducado desde 2006, según El Mira.",
+          "El algoritmo. Piden el fin de las sanciones automáticas que impone la aplicación, según El Cotidiano.",
+          "Las denuncias. CCOO ha llevado a la Inspección de Trabajo a Glovo, Uber Eats y una veintena de subcontratas por presuntamente obstaculizar la huelga."
+        ],
+        "claves": [
+          "66 horas de huelga",
+          "Kilometraje real",
+          "Convenio propio"
+        ],
+        "glosario": [
+          {
+            "termino": "Convenio colectivo",
+            "definicion": "Acuerdo entre empresas y sindicatos que fija sueldos, horarios y condiciones de un sector."
+          },
+          {
+            "termino": "Subcontrata",
+            "definicion": "Empresa a la que otra encarga parte de su trabajo; en el reparto, la que contrata a los repartidores."
+          }
+        ],
+        "ahora": "El segundo paro, el 1 de enero."
+      },
+      "fuentes": [
+        {
+          "nombre": "El Boletín: la primera huelga nacional de los riders",
+          "url": "https://www.elboletin.com/los-riders-estrenan-su-primera-huelga-nacional-en-navidad-contra-la-precariedad-laboral-de-glovo-uber-eats-y-just-eat/"
+        },
+        {
+          "nombre": "El Mira: un convenio caducado desde 2006",
+          "url": "https://www.elmira.es/articulo/andalucia/repartidores-glovo-uber-eats-just-eat-convocan-66-horas-huelga-navidad-ano-nuevo/20261225102418637495.html"
+        },
+        {
+          "nombre": "El Cotidiano: qué reclaman",
+          "url": "https://elcotidiano.es/los-repartidores-de-glovo-uber-eats-y-just-eat-en-huelga-hasta-las-900-del-sabado/"
+        },
+        {
+          "nombre": "Gasteiz Berri: CCOO y CGT piden no hacer pedidos",
+          "url": "https://gasteizberri.com/2026/12/huelga-repartidores-glovo-vitoria-25-diciembre/"
+        }
+      ]
+    }
+  ]
+}

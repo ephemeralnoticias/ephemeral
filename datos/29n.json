@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24",
+  "actualizado": "2026-12-25",
   "votacion": "2026-11-29T09:00:00+01:00",
   "porque": {
     "titulo": "Por qué votamos ahora",
@@ -866,6 +866,27 @@
     }
   },
   "diario": [
+    {
+      "fecha": "2026-12-25",
+      "titulo": "ERC y BNG no acudirán a las consultas del Rey para la investidura",
+      "partidos": [
+        "erc",
+        "pp",
+        "psoe",
+        "fa"
+      ],
+      "texto": "Tras el mensaje de Navidad del Rey, el PP y el PSOE lo respaldaron, y ERC, IU, BNG y Frente Amplio lo criticaron. ERC y el BNG han anunciado que no acudirán a la ronda de consultas para la investidura, que el Rey abre el lunes 28.",
+      "fuentes": [
+        {
+          "nombre": "Moncloa.com: quién respalda y quién critica el discurso",
+          "url": "https://www.moncloa.com/2026/12/25/reacciones-discurso-navidad-rey-partidos-3493601/"
+        },
+        {
+          "nombre": "Fuentes Informadas: las reacciones de los partidos",
+          "url": "https://fuentesinformadas.com/reacciones-discurso-del-rey-navidad-2026"
+        }
+      ]
+    },
     {
       "fecha": "2026-12-24",
       "titulo": "Álvarez de Toledo preside el Congreso y Rollán repite en el Senado",
